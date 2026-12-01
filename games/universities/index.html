@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全台大專校院大挑戰</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+  /*
+   * Visual idea: a Taiwanese exam answer card. Everything "printed" (rules,
+   * labels, empty bubbles) uses the card's drop-out red; everything the
+   * players mark (found schools, counts, feed) uses pencil/pen inks.
+   */
+  :root {
+    --desk: #e7eaee;
+    --paper: #fdfdfb;
+    --print: #d43d57;
+    --print-soft: #f2bcc6;
+    --print-wash: #fdf0f2;
+    --graphite: #2a2d34;
+    --graphite-soft: #6c707a;
+    --ballpoint: #2448c4;
+    --green-ink: #0d7d63;
+    --sea: #e5ebf0;
+    --land: #fffefc;
+    --ok: #0d7d63;
+    /* Ming (serif) like the printed exam paper, for titles and numbers. */
+    --serif: "Noto Serif TC", "PMingLiU", "MingLiU", serif;
+    --sans: "Noto Sans TC", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: var(--desk);
+    color: var(--graphite);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+  }
+  button, input { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--print); outline-offset: 2px; }
+
+  /* ---------- header: the admission ticket strip ---------- */
+  .ticket {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    align-items: stretch;
+    margin: 14px 18px 12px;
+    background: var(--paper);
+    border: 1.5px solid var(--print);
+    border-radius: 4px;
+  }
+  .ticket .title { padding: 10px 16px; border-right: 1.5px solid var(--print); }
+  .ticket h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: 28px;
+    line-height: 1.15;
+    letter-spacing: 0.06em;
+  }
+  .ticket .sub { margin: 2px 0 0; font-size: 13px; color: var(--print); }
+  .ticket .field { display: flex; flex-direction: column; justify-content: center; padding: 6px 18px; min-width: 120px; }
+  .ticket .field + .field { border-left: 1.5px solid var(--print); }
+  .field-label { font-size: 12px; color: var(--print); }
+  .field-value { font-family: var(--serif); font-size: 22px; font-weight: 900; font-variant-numeric: tabular-nums; line-height: 1.2; }
+  .status { font-size: 14px; font-weight: 500; display: flex; align-items: center; gap: 6px; line-height: 1.6; }
+  .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--graphite-soft); }
+  .status.on::before { background: var(--green-ink); }
+  .status.off::before { background: var(--print); }
+
+  main {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 400px;
+    gap: 14px;
+    padding: 0 18px 18px;
+  }
+
+  /* ---------- map sheet ---------- */
+  .map-wrap {
+    position: relative;
+    background: var(--sea);
+    border-radius: 4px;
+    overflow: hidden;
+    min-height: 420px;
+  }
+  #map { width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+  #map:active { cursor: grabbing; }
+  .county { fill: var(--land); stroke: var(--print-soft); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .dot { fill: var(--land); stroke: var(--print); stroke-width: 1.1; vector-effect: non-scaling-stroke; cursor: default; }
+  .dot.found { stroke: var(--land); stroke-width: 1.2; }
+  .dot.found.university { fill: var(--graphite); }
+  .dot.found.tech { fill: var(--ballpoint); }
+  .dot.found.junior { fill: var(--green-ink); }
+  .dot.revealed { fill: var(--land); stroke: var(--graphite-soft); stroke-dasharray: 2 2; }
+  .ripple { fill: none; stroke: var(--print); vector-effect: non-scaling-stroke; pointer-events: none; }
+  .label {
+    font-family: var(--sans);
+    font-weight: 700;
+    fill: var(--graphite);
+    paint-order: stroke;
+    stroke: var(--land);
+    stroke-linejoin: round;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  .label.show { opacity: 1; }
+  .label.revealed { fill: var(--graphite-soft); font-weight: 500; }
+  .label.crowded { opacity: 0; }
+  .inset-frame { fill: var(--sea); stroke: var(--print); stroke-width: 1; stroke-dasharray: 4 3; }
+  .away { opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+  .inset-title { font-size: 12px; fill: var(--print); font-family: var(--serif); }
+
+  .regions {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    background: var(--paper);
+    border: 1.5px solid var(--print);
+    border-radius: 4px;
+  }
+  .regions button {
+    border: 0;
+    background: none;
+    padding: 5px 11px;
+    font-size: 14px;
+    cursor: pointer;
+    color: var(--print);
+  }
+  .regions button + button { border-left: 1px solid var(--print-soft); }
+  .regions button[aria-pressed="true"] { background: var(--print); color: var(--paper); }
+  .zoom {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    background: var(--paper);
+    border: 1.5px solid var(--print);
+    border-radius: 4px;
+  }
+  .zoom button {
+    width: 36px;
+    height: 34px;
+    border: 0;
+    background: none;
+    font-size: 18px;
+    color: var(--print);
+    cursor: pointer;
+  }
+  .zoom button + button { border-top: 1px solid var(--print-soft); }
+
+  /* the "graded" slip shown on each correct answer */
+  .toast {
+    position: absolute;
+    /* Below the region buttons so the two never overlap. */
+    top: 58px;
+    left: 50%;
+    transform: translate(-50%, -12px);
+    opacity: 0;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 18px 10px 12px;
+    background: var(--paper);
+    border: 1.5px solid var(--print-soft);
+    border-radius: 4px;
+    transition: opacity 0.2s, transform 0.2s;
+    max-width: calc(100% - 28px);
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+  .toast svg { flex: none; width: 40px; height: 40px; }
+  .toast .check { fill: none; stroke: var(--print); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 60; stroke-dashoffset: 60; }
+  .toast.show .check { animation: draw 0.35s 0.05s ease-out forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  .toast > div { min-width: 0; }
+  .toast-name {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: 26px;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .toast-who { font-size: 13px; color: var(--graphite-soft); }
+
+  .tip {
+    position: absolute;
+    pointer-events: none;
+    background: var(--graphite);
+    color: var(--paper);
+    font-size: 13px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    white-space: nowrap;
+    transform: translate(-50%, calc(-100% - 10px));
+    display: none;
+  }
+  .tip.show { display: block; }
+  .tip small { display: block; color: #c9ccd3; font-size: 12px; }
+
+  .map-status {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 24px;
+    color: var(--graphite-soft);
+    background: var(--sea);
+  }
+  .map-status.error { color: var(--print); }
+
+  /* ---------- answer card ---------- */
+  .card {
+    background: var(--paper);
+    border: 1.5px solid var(--print);
+    border-radius: 4px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+  }
+  .card > section { padding: 14px 18px; }
+  .card > section + section { border-top: 1px solid var(--print-soft); }
+  .card h2 {
+    margin: 0 0 10px;
+    font-family: var(--serif);
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--print);
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .card h2 .count { margin-left: auto; font-family: var(--sans); font-size: 13px; font-weight: 500; color: var(--graphite-soft); }
+
+  .score { display: flex; align-items: center; gap: 10px; }
+  .digits { display: flex; }
+  .digits span {
+    width: 40px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+    border: 1.5px solid var(--print);
+    font-family: var(--serif);
+    font-size: 36px;
+    font-weight: 900;
+    font-variant-numeric: tabular-nums;
+  }
+  .digits span + span { border-left: 0; }
+  .score .of { font-size: 15px; color: var(--graphite-soft); line-height: 1.4; }
+  .score .of b { color: var(--graphite); font-size: 18px; }
+
+  form { display: flex; margin-top: 14px; }
+  #guessInput {
+    flex: 1;
+    min-width: 0;
+    font-size: 18px;
+    padding: 10px 12px;
+    border: 1.5px solid var(--print);
+    border-right: 0;
+    border-radius: 4px 0 0 4px;
+    background: #fff;
+  }
+  #guessInput::placeholder { color: #a7abb3; }
+  #guessInput:focus { outline: none; box-shadow: inset 0 0 0 2px var(--print-soft); }
+  #guessInput.shake { animation: shake 0.3s; }
+  @keyframes shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+  .btn {
+    border: 1.5px solid var(--print);
+    background: var(--print);
+    color: var(--paper);
+    font-weight: 700;
+    padding: 10px 16px;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+  }
+  .btn.plain { background: var(--paper); color: var(--print); border-radius: 4px; }
+  .btn.solid { border-radius: 4px; }
+  .btn:disabled { opacity: 0.4; cursor: default; }
+  .feedback { min-height: 1.5em; margin-top: 8px; font-size: 15px; font-weight: 500; }
+  .feedback.ok { color: var(--ok); }
+  .feedback.no { color: var(--print); }
+  .hint { margin: 4px 0 0; font-size: 13px; color: var(--graphite-soft); line-height: 1.6; }
+  kbd { font: inherit; font-size: 12px; border: 1px solid var(--print-soft); border-radius: 3px; padding: 0 4px; }
+
+  /* bubbles: one per school, like the rows on an answer card */
+  .block + .block { margin-top: 12px; }
+  .block-head { display: flex; align-items: center; gap: 8px; font-size: 14px; margin-bottom: 6px; }
+  .block-head .ink { width: 10px; height: 13px; border-radius: 50%; }
+  .block-head .num { margin-left: auto; font-variant-numeric: tabular-nums; color: var(--graphite-soft); }
+  .ink.university, .bubble.found.university { background: var(--graphite); }
+  .ink.tech, .bubble.found.tech { background: var(--ballpoint); }
+  .ink.junior, .bubble.found.junior { background: var(--green-ink); }
+  .bubbles { display: grid; grid-template-columns: repeat(auto-fill, 12px); gap: 5px 4px; }
+  .bubble {
+    width: 12px;
+    height: 16px;
+    border: 1.2px solid var(--print-soft);
+    border-radius: 50%;
+    transition: background-color 0.25s;
+  }
+  .bubble.found { border-color: transparent; }
+  .bubble.revealed { border-color: var(--graphite-soft); border-style: dashed; }
+  .bubble.latest { animation: mark 0.5s ease-out; }
+  @keyframes mark { from { transform: scale(1.8); } }
+
+  .feed { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+  .feed li { display: grid; grid-template-columns: 5.5em 1fr auto; gap: 8px; font-size: 14px; align-items: baseline; }
+  .feed .who { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed .what { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed .mark { font-size: 13px; }
+  .feed .correct .mark { color: var(--print); font-weight: 700; }
+  .feed .already .mark, .feed .wrong .mark { color: var(--graphite-soft); }
+  .feed .wrong .what { color: var(--graphite-soft); text-decoration: line-through; }
+  .empty { margin: 0; font-size: 13px; color: var(--graphite-soft); }
+
+  .ranking { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .ranking li { display: grid; grid-template-columns: 1.4em 1fr auto; gap: 8px; align-items: center; font-size: 14px; }
+  .ranking .pos { color: var(--print); font-family: var(--serif); font-weight: 700; font-size: 16px; }
+  .ranking .bar { grid-column: 2 / 4; height: 4px; background: var(--print-wash); }
+  .ranking .bar span { display: block; height: 100%; background: var(--graphite); }
+
+  .actions { display: flex; gap: 8px; }
+  .actions .btn { flex: 1; }
+  details summary { cursor: pointer; font-family: var(--serif); font-weight: 700; color: var(--print); font-size: 16px; }
+  .counties { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; font-size: 13px; margin-top: 10px; }
+  .counties span { display: flex; justify-content: space-between; }
+  .counties .done { color: var(--ok); font-weight: 700; }
+  .missed { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 13px; color: var(--graphite-soft); }
+
+  /* ---------- report: the score notice ---------- */
+  .overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(42, 45, 52, 0.5);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 10;
+  }
+  .overlay.show { display: flex; }
+  .report {
+    position: relative;
+    background: var(--paper);
+    border: 1.5px solid var(--print);
+    border-radius: 4px;
+    width: min(440px, 100%);
+    padding: 22px 24px 20px;
+  }
+  .report h2 { margin: 0; font-family: var(--serif); font-size: 24px; color: var(--print); letter-spacing: 0.1em; }
+  .report .meta { margin: 2px 96px 28px 0; font-size: 13px; color: var(--graphite-soft); }
+  .report table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+  .report th, .report td { border: 1px solid var(--print-soft); padding: 6px 10px; text-align: left; }
+  .report th { color: var(--print); font-weight: 500; background: var(--print-wash); }
+  .report td.n { text-align: right; }
+  .report .rank { margin: 14px 0 16px; font-family: var(--serif); font-size: 20px; font-weight: 700; }
+  .stamp {
+    position: absolute;
+    top: 14px;
+    right: 20px;
+    width: 86px;
+    height: 86px;
+    border: 3px solid var(--print);
+    border-radius: 50%;
+    color: var(--print);
+    display: grid;
+    place-content: center;
+    text-align: center;
+    transform: rotate(-12deg);
+    font-family: var(--serif);
+    line-height: 1;
+  }
+  .stamp b { font-size: 38px; }
+  .stamp span { font-size: 14px; margin-top: 2px; }
+  .report .actions { flex-wrap: wrap; }
+  .copy-note { margin: 8px 0 0; font-size: 13px; min-height: 1.4em; color: var(--graphite-soft); }
+
+  @media (max-width: 900px) {
+    .ticket { grid-template-columns: 1fr 1fr; margin: 10px 12px; }
+    .ticket .title { grid-column: 1 / -1; border-right: 0; border-bottom: 1.5px solid var(--print); }
+    .ticket .field + .field { border-left: 1.5px solid var(--print); }
+    .ticket .field:nth-child(2) { border-left: 0; }
+    main { grid-template-columns: 1fr; grid-template-rows: 60vh auto; padding: 0 12px 12px; }
+    .card { overflow: visible; }
+    .regions { left: 12px; right: auto; top: auto; bottom: 12px; flex-wrap: wrap; max-width: calc(100% - 76px); }
+    .toast { top: 14px; }
+  }
+  @media (max-width: 480px) {
+    .ticket h1 { font-size: 22px; }
+    .digits span { width: 34px; height: 46px; font-size: 30px; }
+    .regions button { padding: 4px 8px; font-size: 13px; }
+    .toast-name { font-size: 20px; }
+    .toast svg { width: 30px; height: 30px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .toast .check { stroke-dashoffset: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="ticket">
+  <div class="title">
+    <h1>全台大專校院大挑戰</h1>
+    <p class="sub">教育部 114 學年度名錄，大學、科大、專科共 139 所</p>
+  </div>
+  <div class="field">
+    <span class="field-label">作答時間</span>
+    <span class="field-value" id="timer">00:00</span>
+  </div>
+  <div class="field">
+    <span class="field-label">Discord</span>
+    <span class="status" id="discordStatus">連線中</span>
+  </div>
+</header>
+
+<main>
+  <div class="map-wrap" id="mapWrap">
+    <svg id="map" role="img" aria-label="台灣大專校院地圖"></svg>
+    <div class="regions" id="regions" role="group" aria-label="快速切換區域"></div>
+    <div class="zoom">
+      <button id="zoomIn" title="放大" aria-label="放大">+</button>
+      <button id="zoomOut" title="縮小" aria-label="縮小">−</button>
+    </div>
+    <div class="toast" id="toast" aria-hidden="true">
+      <svg viewBox="0 0 40 40"><path class="check" d="M7 21 L16 30 L34 9"/></svg>
+      <div>
+        <div class="toast-name" id="toastName"></div>
+        <div class="toast-who" id="toastWho"></div>
+      </div>
+    </div>
+    <div class="tip" id="tip"></div>
+    <div class="map-status" id="mapStatus">地圖載入中</div>
+  </div>
+
+  <div class="card">
+    <section>
+      <div class="score">
+        <div class="digits" id="digits" aria-hidden="true"><span>0</span><span>0</span><span>0</span></div>
+        <div class="of">已劃記 <b id="foundCount">0</b> 所<br>共 <span id="totalCount">139</span> 所，<span id="pctCount">0%</span></div>
+      </div>
+      <form id="guessForm" autocomplete="off">
+        <input id="guessInput" type="text" placeholder="輸入校名或簡稱" aria-label="輸入校名或簡稱" disabled>
+        <button type="submit" class="btn" id="guessButton" disabled>作答</button>
+      </form>
+      <div id="feedback" class="feedback" role="status"></div>
+      <p class="hint">全名、簡稱都算，例如臺大、北科、朝陽科大、馬偕護專，台和臺都可以。按 <kbd>/</kbd> 回到輸入框。</p>
+    </section>
+
+    <section>
+      <h2>劃記區</h2>
+      <div id="blocks"></div>
+    </section>
+
+    <section>
+      <h2>本場排行</h2>
+      <ol class="ranking" id="ranking"></ol>
+      <p class="empty" id="rankingEmpty">第一個答對的人會出現在這裡。</p>
+    </section>
+
+    <section>
+      <h2>即時作答</h2>
+      <ul class="feed" id="feed"></ul>
+      <p class="empty" id="feedEmpty">還沒有人作答。Discord 或這裡輸入的答案都會列在這裡。</p>
+    </section>
+
+    <section class="actions">
+      <button class="btn plain" id="revealBtn" disabled>公布解答</button>
+      <button class="btn solid" id="submitBtn" disabled>交卷</button>
+    </section>
+
+    <section>
+      <details>
+        <summary>各縣市進度</summary>
+        <div class="counties" id="counties"></div>
+      </details>
+    </section>
+
+    <section id="missedSection" hidden>
+      <h2>沒找到的 <span class="count" id="missedCount"></span></h2>
+      <div class="missed" id="missed"></div>
+    </section>
+  </div>
+</main>
+
+<div class="overlay" id="reportOverlay" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="report">
+    <h2 id="reportTitle">成績通知單</h2>
+    <p class="meta" id="rpMeta"></p>
+    <div class="stamp" aria-hidden="true"><b id="rpLevel">0</b><span>級分</span></div>
+    <table>
+      <thead><tr><th>類別</th><th>找到</th><th>總數</th></tr></thead>
+      <tbody id="rpRows"></tbody>
+    </table>
+    <p class="rank" id="rpRank"></p>
+    <div class="actions">
+      <button class="btn plain" id="rpCopy">複製成績</button>
+      <button class="btn plain" id="rpReveal">看沒找到的</button>
+      <button class="btn solid" id="rpRestart">再考一次</button>
+    </div>
+    <p class="copy-note" id="copyNote" role="status"></p>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="/shared/gamekit.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

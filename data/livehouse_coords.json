@@ -1,0 +1,806 @@
+{
+  "LH-C-001": {
+    "lat": 24.1766372,
+    "lon": 120.6232211,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/8535205363 (OSM address point: house; 安和路 117號)"
+  },
+  "LH-C-002": {
+    "lat": 24.1397402,
+    "lon": 120.6811917,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/8528996928 (OSM address point: house; 中山路 108號)"
+  },
+  "LH-C-003": {
+    "lat": 24.1466427,
+    "lon": 120.6776383,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/8528996806 (OSM address point: house; 篤行路 13號)"
+  },
+  "LH-C-004": {
+    "lat": 24.1766372,
+    "lon": 120.6232211,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/8535205363 (OSM address point: house; 安和路 117號)"
+  },
+  "LH-C-005": {
+    "lat": 24.0775573,
+    "lon": 120.5375254,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/12258845906 (OSM address point: house; 中華路 266號)"
+  },
+  "LH-C-006": {
+    "lat": 24.437948,
+    "lon": 118.40807,
+    "precision": "area",
+    "source": "OSM hamlet 塔后 (金湖鎮新湖里, 金門縣) via Nominatim search 金湖鎮 塔后; no OSM object or address point for 塔后43號 or the venue, so the hamlet centre is used"
+  },
+  "LH-C-007": {
+    "lat": 24.686533,
+    "lon": 120.91266,
+    "precision": "area",
+    "source": "OSM administrative boundary 頭份市 (苗栗縣) via Nominatim; the row has no street address (門牌未查到) and name searches (Nominatim, Photon) found nothing, so the district centre is used"
+  },
+  "LH-C-008": {
+    "lat": 23.9747002,
+    "lon": 121.609638,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/245736460 (OSM name match: 花聲客廳; 福建街 )"
+  },
+  "LH-C-009": {
+    "lat": 23.9824634,
+    "lon": 121.6067072,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/13325447983 (OSM address point: house; 林森路 403號)"
+  },
+  "LH-C-010": {
+    "lat": 24.1998776,
+    "lon": 120.6856415,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/8535389196 (OSM address point: house; 崇德路三段 835號)"
+  },
+  "LH-C-011": {
+    "lat": 23.990856,
+    "lon": 121.6038284,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/13325436101 (OSM address point: house; 國聯二路 40號)"
+  },
+  "LH-C-012": {
+    "lat": 23.9787444,
+    "lon": 121.6059476,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/13325442760 (OSM address point: house; 光復街 81之1號)"
+  },
+  "LH-C-013": {
+    "lat": 24.0768285,
+    "lon": 120.5459539,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/12258877218 (OSM address point: house; 公園路一段 58號)"
+  },
+  "LH-C-014": {
+    "lat": 24.1453142,
+    "lon": 120.6641617,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/8535013762 (OSM address point: house; 向上路一段79巷 56號)"
+  },
+  "LH-C-015": {
+    "lat": 24.1468999,
+    "lon": 120.6674259,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/8535023754 (OSM address point: house; 向上路一段 22號)"
+  },
+  "LH-C-016": {
+    "lat": 24.1427744,
+    "lon": 120.676125,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/8528998655 (OSM address point: house; 民族路 194號)"
+  },
+  "LH-C-017": {
+    "lat": 24.1396746,
+    "lon": 120.6804157,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/8529000139 (OSM address point: house; 市府路 36號)"
+  },
+  "LH-C-018": {
+    "lat": 24.1766845,
+    "lon": 120.622158,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10114877267 (OSM name match: GALAXY; 安和二街 168)"
+  },
+  "LH-C-019": {
+    "lat": 24.1534668,
+    "lon": 120.6626549,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/8535004641 (OSM address point: house; 中興街263巷 5號)"
+  },
+  "LH-C-020": {
+    "lat": 24.154146,
+    "lon": 120.6575052,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/8534948412 (OSM address point: house; 忠明南路 90號)"
+  },
+  "LH-C-021": {
+    "lat": 23.5682507,
+    "lon": 119.5758655,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/12264281236 (OSM address point: house; 新店路 197號)"
+  },
+  "LH-G-001": {
+    "lat": 25.1407642,
+    "lon": 121.7582518,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/12309878534 (OSM address point: house; 中正路 103號)"
+  },
+  "LH-G-002": {
+    "lat": 24.9582266,
+    "lon": 121.2175488,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11192385663 (OSM address point: house; 中央西路二段 30號)"
+  },
+  "LH-G-003": {
+    "lat": 24.8225517,
+    "lon": 121.0300956,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/13913907209 (OSM name match: 杯貝咖啡空間; 自強北路 93)"
+  },
+  "LH-G-004": {
+    "lat": 24.8195653,
+    "lon": 121.0205486,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/12541257348 (OSM address point: house; 福興東路一段 197號)"
+  },
+  "LH-G-005": {
+    "lat": 22.874155,
+    "lon": 121.22636,
+    "precision": "area",
+    "source": "OSM village node 都蘭 (東河鄉, 臺東縣) via Nominatim search 都蘭 臺東縣 東河鄉; no OSM object or address point for 都蘭138-1號 or the venue, so the village centre is used"
+  },
+  "LH-G-006": {
+    "lat": 25.143931,
+    "lon": 121.49784,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10911111993 (OSM address point: house; 中和街 433號)"
+  },
+  "LH-G-007": {
+    "lat": 25.0418185,
+    "lon": 121.5443819,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10828386885 (OSM address point: house; 忠孝東路四段 15號)"
+  },
+  "LH-G-008": {
+    "lat": 25.0520089,
+    "lon": 121.5458364,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10831520111 (OSM address point: house; 南京東路三段 285號)"
+  },
+  "LH-G-009": {
+    "lat": 25.0281414,
+    "lon": 121.5658279,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10830324666 (OSM address point: house; 莊敬路391巷 12號)"
+  },
+  "LH-G-010": {
+    "lat": 25.0221066,
+    "lon": 121.5273496,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10826585279 (OSM address point: house; 師大路102巷 18號)"
+  },
+  "LH-G-011": {
+    "lat": 25.0415825,
+    "lon": 121.5547565,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10830310043 (OSM address point: house; 忠孝東路四段 289號)"
+  },
+  "LH-N-001": {
+    "lat": 25.0450055,
+    "lon": 121.5294132,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/12110041225 (OSM name match: Legacy傳 音樂展演空間; 八德路一段 1)"
+  },
+  "LH-N-002": {
+    "lat": 25.0360015,
+    "lon": 121.5673635,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10784867088 (OSM address point: house; 松壽路 11號)"
+  },
+  "LH-N-003": {
+    "lat": 25.0450535,
+    "lon": 121.5056957,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10907795101 (OSM address point: house; 武昌街二段 77號)"
+  },
+  "LH-N-004": {
+    "lat": 25.0527147,
+    "lon": 121.5984226,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/558011738 (OSM object at same house number: 北流表演廳; 市民大道八段 99)"
+  },
+  "LH-N-005": {
+    "lat": 25.0527147,
+    "lon": 121.5984226,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/558011738 (OSM object at same house number: 北流表演廳; 市民大道八段 99)"
+  },
+  "LH-N-006": {
+    "lat": 25.0107819,
+    "lon": 121.5366719,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/3632296284 (OSM name match: THE WALL 公館; 羅斯福路四段 200)"
+  },
+  "LH-N-007": {
+    "lat": 25.0342656,
+    "lon": 121.5174376,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/4637537195 (OSM name match: Revolver; 羅斯福路一段 1之1)"
+  },
+  "LH-N-008": {
+    "lat": 25.020462,
+    "lon": 121.5336634,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/738835404 (OSM name match: 女巫店; 新生南路三段56巷 7)"
+  },
+  "LH-N-009": {
+    "lat": 25.0134308,
+    "lon": 121.530543,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10778159307 (OSM address point: house; 思源街 1號)"
+  },
+  "LH-N-010": {
+    "lat": 25.0421736,
+    "lon": 121.5060809,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10907789575 (OSM address point: house; 西寧南路 177號)"
+  },
+  "LH-N-011": {
+    "lat": 25.0427841,
+    "lon": 121.5074677,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10907806044 (OSM address point: house; 漢中街 116號)"
+  },
+  "LH-N-012": {
+    "lat": 25.0451854,
+    "lon": 121.5311102,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/139190958 (OSM object at same house number: 三創生活園區; 市民大道三段 2)"
+  },
+  "LH-N-013": {
+    "lat": 25.0356567,
+    "lon": 121.566204,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/2594845878 (OSM address point: ATT4FUN; 松壽路 12)"
+  },
+  "LH-N-014": {
+    "lat": 25.0468857,
+    "lon": 121.5826121,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10830186803 (OSM address point: house; 忠孝東路六段 21號)"
+  },
+  "LH-N-015": {
+    "lat": 25.0433762,
+    "lon": 121.5575202,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/6134996995 (OSM name match: CORNER MAX 大角落多功能展演館; 光復南路 102)"
+  },
+  "LH-N-016": {
+    "lat": 25.0444023,
+    "lon": 121.5384995,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10826534574 (OSM address point: house; 市民大道三段 198號)"
+  },
+  "LH-N-017": {
+    "lat": 25.0461401,
+    "lon": 121.5441232,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10831530699 (OSM address point: house; 復興南路一段 39號)"
+  },
+  "LH-N-018": {
+    "lat": 25.0392181,
+    "lon": 121.5222283,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/14056910296 (OSM name match: 花漾Hana展演空間; 仁愛路一段 )"
+  },
+  "LH-N-019": {
+    "lat": 25.0457422,
+    "lon": 121.5055191,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10907772886 (OSM address point: house; 昆明街 76號)"
+  },
+  "LH-N-020": {
+    "lat": 25.035952,
+    "lon": 121.5246393,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10826572948 (OSM address point: house; 杭州南路一段 147號)"
+  },
+  "LH-N-021": {
+    "lat": 25.0435439,
+    "lon": 121.5574917,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/3525165953 (OSM address point: house; 光復南路 100)"
+  },
+  "LH-N-022": {
+    "lat": 25.0517464,
+    "lon": 121.5379105,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10828383683 (OSM address point: house; 南京東路三段 28號)"
+  },
+  "LH-N-023": {
+    "lat": 25.0476449,
+    "lon": 121.5537228,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10831551713 (OSM address point: house; 八德路三段106巷 1號)"
+  },
+  "LH-N-024": {
+    "lat": 25.0151009,
+    "lon": 121.5359728,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10774582780 (OSM address point: house; 羅斯福路四段 1號)"
+  },
+  "LH-N-025": {
+    "lat": 25.0300271,
+    "lon": 121.5199764,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10828340321 (OSM address point: house; 羅斯福路一段 94號)"
+  },
+  "LH-N-026": {
+    "lat": 25.0445207,
+    "lon": 121.5080357,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10907797288 (OSM address point: house; 武昌街二段 21號)"
+  },
+  "LH-N-027": {
+    "lat": 25.0445366,
+    "lon": 121.5113726,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10828343127 (OSM address point: house; 博愛路 80號)"
+  },
+  "LH-N-028": {
+    "lat": 25.0527147,
+    "lon": 121.5984226,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/558011738 (OSM object at same house number: 北流表演廳; 市民大道八段 99)"
+  },
+  "LH-N-029": {
+    "lat": 25.0288926,
+    "lon": 121.5256402,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/7765188405 (OSM name match: 台北月見ル君想フ; 潮州街 )"
+  },
+  "LH-N-030": {
+    "lat": 25.0501254,
+    "lon": 121.5254376,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10830263675 (OSM address point: house; 林森北路107巷 10號)"
+  },
+  "LH-N-031": {
+    "lat": 25.0819718,
+    "lon": 121.5928971,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10907326600 (OSM address point: house; 成功路四段61巷8弄 6號)"
+  },
+  "LH-N-032": {
+    "lat": 25.0162529,
+    "lon": 121.4744844,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/8813868895 (OSM name match: 狀態音樂; 中山路二段 101)"
+  },
+  "LH-N-033": {
+    "lat": 25.0578624,
+    "lon": 121.4991362,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/642814026 (OSM name match: 時藝劇場; 正義南路86巷 )"
+  },
+  "LH-N-034": {
+    "lat": 24.9725127,
+    "lon": 121.5305511,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/12081351403 (OSM address point: house; 中央路 157號)"
+  },
+  "LH-N-035": {
+    "lat": 25.08182,
+    "lon": 121.4811007,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/12083405250 (OSM address point: house; 重陽一街 38號)"
+  },
+  "LH-N-036": {
+    "lat": 24.9912645,
+    "lon": 121.3020957,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/9787257234 (OSM name match: ThERE 音樂展演空間; 復興路 454)"
+  },
+  "LH-N-037": {
+    "lat": 24.8007509,
+    "lon": 120.9768483,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/197895864 (OSM name match: 風livehouse; 東大路一段 1)"
+  },
+  "LH-N-038": {
+    "lat": 24.8018249,
+    "lon": 120.9687306,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11194485588 (OSM address point: house; 林森路 32號)"
+  },
+  "LH-N-039": {
+    "lat": 25.0506985,
+    "lon": 121.5501221,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/244001544 (OSM name match: 臺北小巨蛋; 敦化北路 )"
+  },
+  "LH-N-040": {
+    "lat": 25.0516338,
+    "lon": 121.5993892,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/12329376 (OSM name match: 臺北流行音樂中心; 向陽路 )"
+  },
+  "LH-N-041": {
+    "lat": 25.0597821,
+    "lon": 121.4494133,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/13813343526 (OSM name match: Zepp New Taipei; 新北大道四段 3)"
+  },
+  "LH-N-042": {
+    "lat": 25.0424051,
+    "lon": 121.5595809,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/442195153 (OSM name match: 臺北大巨蛋; 忠孝東路四段地下通廊 )"
+  },
+  "LH-N-043": {
+    "lat": 25.0335834,
+    "lon": 121.56077,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/136814399 (OSM name match: 臺北國際會議中心; 信義路五段 1)"
+  },
+  "LH-N-044": {
+    "lat": 25.0563626,
+    "lon": 121.617342,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10830166777 (OSM address point: house; 經貿二路 1號)"
+  },
+  "LH-N-045": {
+    "lat": 25.0344562,
+    "lon": 121.3835369,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11190990578 (OSM address point: house; 文化一路 250號)"
+  },
+  "LH-N-046": {
+    "lat": 25.0648936,
+    "lon": 121.4476357,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/232226575 (OSM name match: 新北市工商展覽中心; 五工六路 )"
+  },
+  "LH-N-047": {
+    "lat": 25.0009753,
+    "lon": 121.2003927,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/109839411 (OSM name match: 樂天桃園棒球場; 領航北路一段 1)"
+  },
+  "LH-N-048": {
+    "lat": 25.0031764,
+    "lon": 121.2004892,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/747024873 (OSM name match: 桃園會展中心; 領航北路一段 )"
+  },
+  "LH-N-049": {
+    "lat": 25.0408386,
+    "lon": 121.4517008,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/230984631 (OSM name match: 新莊體育館; 公園路 )"
+  },
+  "LH-N-050": {
+    "lat": 25.0151009,
+    "lon": 121.5359728,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10774582780 (OSM address point: house; 羅斯福路四段 1號)"
+  },
+  "LH-N-051": {
+    "lat": 25.0207433,
+    "lon": 121.5466848,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10826622773 (OSM address point: house; 敦南街76巷 28號)"
+  },
+  "LH-N-052": {
+    "lat": 25.1162216,
+    "lon": 121.536529,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10910734458 (OSM address point: house; 忠誠路二段 101號)"
+  },
+  "LH-N-053": {
+    "lat": 25.0399868,
+    "lon": 121.5602911,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/189788192 (OSM name match: 國父紀念館; 仁愛路四段 505)"
+  },
+  "LH-N-054": {
+    "lat": 25.0618017,
+    "lon": 121.5254269,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/13315727598 (OSM name match: Sappho Live Jazz; 林森北路 500)"
+  },
+  "LH-N-055": {
+    "lat": 25.0214096,
+    "lon": 121.5276597,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/5628329250 (OSM address point: house; 羅斯福路三段 171)"
+  },
+  "LH-N-056": {
+    "lat": 25.0579464,
+    "lon": 121.5479281,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10831514995 (OSM address point: house; 民生東路三段 131號)"
+  },
+  "LH-N-057": {
+    "lat": 25.0260688,
+    "lon": 121.5501928,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10826515753 (OSM address point: house; 安和路二段 211號)"
+  },
+  "LH-N-058": {
+    "lat": 25.021409,
+    "lon": 121.5276986,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/7768973646 (OSM name match: Oldie Goodie Live Bar; 師大路 )"
+  },
+  "LH-N-059": {
+    "lat": 25.047678,
+    "lon": 121.534572,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10094329036 (OSM address point: house; 松江路25巷 40)"
+  },
+  "LH-N-060": {
+    "lat": 25.0516334,
+    "lon": 121.5364137,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10826438022 (OSM address point: house; 建國北路一段 156號)"
+  },
+  "LH-N-061": {
+    "lat": 25.0361183,
+    "lon": 121.4995112,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10907788914 (OSM address point: house; 西園路一段 145號)"
+  },
+  "LH-N-062": {
+    "lat": 25.0573432,
+    "lon": 121.5098301,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10908250165 (OSM address point: house; 迪化街一段 117號)"
+  },
+  "LH-N-063": {
+    "lat": 25.0454023,
+    "lon": 121.5032669,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10907795022 (OSM address point: house; 康定路 19號)"
+  },
+  "LH-N-064": {
+    "lat": 25.0343934,
+    "lon": 121.5566692,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10828402027 (OSM address point: house; 延吉街 259號)"
+  },
+  "LH-N-065": {
+    "lat": 25.1364166,
+    "lon": 121.5112838,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/10911093086 (OSM address point: house; 溫泉路 103之1號)"
+  },
+  "LH-S-001": {
+    "lat": 22.6183516,
+    "lon": 120.2858955,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/203315637 (OSM name match: Live Warehouse; 大義街 2之5)"
+  },
+  "LH-S-002": {
+    "lat": 22.6308694,
+    "lon": 120.296442,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11082713486 (OSM address point: house; 六合二路 145號)"
+  },
+  "LH-S-003": {
+    "lat": 22.6352393,
+    "lon": 120.3026099,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11082643432 (OSM address point: house; 中山一路 276號)"
+  },
+  "LH-S-004": {
+    "lat": 22.6160456,
+    "lon": 120.2924343,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/444746708 (OSM object at same house number: 鯨魚03館; 海邊路 15之3)"
+  },
+  "LH-S-005": {
+    "lat": 22.6215159,
+    "lon": 120.3516897,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11081045753 (OSM address point: house; 平等路 152號)"
+  },
+  "LH-S-006": {
+    "lat": 22.9970216,
+    "lon": 120.2003493,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11060941004 (OSM address point: house; 西門路二段 314號)"
+  },
+  "LH-S-007": {
+    "lat": 22.999129,
+    "lon": 120.21273,
+    "precision": "area",
+    "source": "OSM address point 北門路二段16號 (house node, 臺南文化創意產業園區); OSM places this address in 北區 while the row address says 東區, so precision is downgraded to area pending a check of the row's district"
+  },
+  "LH-S-008": {
+    "lat": 22.9994376,
+    "lon": 120.1946438,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11060983392 (OSM address point: house; 民族路三段 190號)"
+  },
+  "LH-S-009": {
+    "lat": 23.4796272,
+    "lon": 120.456738,
+    "precision": "area",
+    "source": "OSM road/district segments via Nominatim: 中正路 西區嘉義市 (median of 3 hits)"
+  },
+  "LH-S-010": {
+    "lat": 22.6790859,
+    "lon": 120.4820499,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/12262229836 (OSM address point: house; 勝利路 161號)"
+  },
+  "LH-S-011": {
+    "lat": 22.6727851,
+    "lon": 120.4928365,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/12261817181 (OSM address point: house; 林森路 64號)"
+  },
+  "LH-S-012": {
+    "lat": 22.6179971,
+    "lon": 120.2885824,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11082673815 (OSM address point: house; 真愛路 1號)"
+  },
+  "LH-S-013": {
+    "lat": 22.6686073,
+    "lon": 120.3019101,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/5663918 (OSM name match: 高雄巨蛋; 博愛二路 757)"
+  },
+  "LH-S-014": {
+    "lat": 22.7028535,
+    "lon": 120.2936331,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/199139767 (OSM name match: 高雄國家體育場; 世運大道 100)"
+  },
+  "LH-S-015": {
+    "lat": 22.7587723,
+    "lon": 120.3136401,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/17784667 (OSM name match: R23糖倉會展中心; 糖廠路 24)"
+  },
+  "LH-S-016": {
+    "lat": 22.6234647,
+    "lon": 120.2804866,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11082674073 (OSM address point: house; 七賢三路 43號)"
+  },
+  "LH-S-017": {
+    "lat": 22.6270135,
+    "lon": 120.313418,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11082808824 (OSM address point: house; 五福一路 111號)"
+  },
+  "LH-S-018": {
+    "lat": 22.6303667,
+    "lon": 120.2996241,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11403184169 (OSM name match: 馬沙里斯爵士酒館; 中正四路 71)"
+  },
+  "LH-S-019": {
+    "lat": 22.6285502,
+    "lon": 120.2970505,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11082713093 (OSM address point: house; 新盛二街 75號)"
+  },
+  "LH-S-020": {
+    "lat": 22.6460191,
+    "lon": 120.2977607,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11082569364 (OSM address point: house; 十全二路 188號)"
+  },
+  "LH-S-021": {
+    "lat": 22.6179971,
+    "lon": 120.2885824,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11082673815 (OSM address point: house; 真愛路 1號)"
+  },
+  "LH-S-022": {
+    "lat": 22.6179971,
+    "lon": 120.2885824,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11082673815 (OSM address point: house; 真愛路 1號)"
+  },
+  "LH-S-023": {
+    "lat": 22.6332679,
+    "lon": 120.2999395,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11082637878 (OSM address point: house; 民主路 26號)"
+  },
+  "LH-S-024": {
+    "lat": 22.6328849,
+    "lon": 120.3167773,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11082648173 (OSM address point: house; 和平一路 285號)"
+  },
+  "LH-S-025": {
+    "lat": 22.6176953,
+    "lon": 120.2965481,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11082758603 (OSM address point: house; 成功一路 234號)"
+  },
+  "LH-S-026": {
+    "lat": 22.9817998,
+    "lon": 120.1877753,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/3414389552 (OSM name match: 老拓音樂餐廳; 惠南街 )"
+  },
+  "LH-S-027": {
+    "lat": 22.998893,
+    "lon": 120.20764,
+    "precision": "area",
+    "source": "OSM address point 公園路128號 (house node, 北區, 臺南市) via Nominatim structured search; the exact 128之26號 point is not in OSM and the row has no district, so only the base number is matched"
+  },
+  "LH-S-028": {
+    "lat": 22.9910696,
+    "lon": 120.197583,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11060941097 (OSM address point: house; 西門路二段25巷 1號)"
+  },
+  "LH-S-029": {
+    "lat": 23.001654,
+    "lon": 120.1941534,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/11060964996 (OSM address point: house; 臨安路一段 234號)"
+  },
+  "LH-S-030": {
+    "lat": 22.998893,
+    "lon": 120.20764,
+    "precision": "area",
+    "source": "OSM address point 公園路128號 (house node, 北區, 臺南市) via Nominatim structured search; the exact 128-32號 point is not in OSM and the row has no district, so only the base number is matched"
+  },
+  "LH-S-031": {
+    "lat": 23.4482069,
+    "lon": 120.4416152,
+    "precision": "area",
+    "source": "OSM road/district segments via Nominatim: 湖子內路 西區嘉義市 (median of 2 hits)"
+  },
+  "LH-S-032": {
+    "lat": 23.4769411,
+    "lon": 120.4256284,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/9897705482 (OSM name match: BLACK i 黑眼圈; 四維路 )"
+  },
+  "LH-S-033": {
+    "lat": 22.6733761,
+    "lon": 120.490242,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/12261744904 (OSM address point: house; 林森路 121號)"
+  },
+  "LH-S-034": {
+    "lat": 22.0028432,
+    "lon": 120.7417443,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/12262813583 (OSM address point: house; 恆西路 12號)"
+  },
+  "LH-S-035": {
+    "lat": 21.9616804,
+    "lon": 120.7622,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/5229440600 (OSM address point: house; 南灣路 272)"
+  },
+  "LH-U-101": {
+    "lat": 22.6078119,
+    "lon": 120.2984642,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/6464911 (OSM name match: 高雄展覽館; 成功二路 39)"
+  },
+  "LH-U-102": {
+    "lat": 24.9951325,
+    "lon": 121.3230549,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/18583899 (OSM name match: 桃園巨蛋; 三民路一段 1號)"
+  }
+}

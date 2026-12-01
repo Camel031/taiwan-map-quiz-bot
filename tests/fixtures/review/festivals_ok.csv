@@ -1,0 +1,10 @@
+id,name,aliases,genre,main_venue,city,first_year,last_year,status,sources,uncertain,keep,notes
+FE-001,Test Rock Fest,Rock Fest|測試搖滾祭,rock,Test Park,臺北市,2010,2025,active,https://example.com/rock|https://example.com/rock2,N,Y,"Quoted note, with a comma"
+FE-002,Indie Day,,indie,,新北市,2015,2024,active,http://example.com/indie,Y,Y,Empty optional columns
+FE-003,Electro Weekend,Electro|EW,electronic,Riverside Park,桃園市,2017,2023,ended,https://example.com/electro,N,N,
+FE-004,Jazz Nights,,jazz,Old Town Square,臺南市,1980,1999,ended,https://example.com/jazz,N,Y,Earliest allowed first_year
+FE-005,Indigenous Voices,,indigenous,Beach Stage,花蓮縣,2000,2026,active,https://example.com/voices,N,Y,Latest allowed last_year
+FE-006,Pop Parade,,pop,Harbor,高雄市,2020,2020,ended,https://example.com/pop,N,Y,One edition only
+FE-007,Hiphop Jam,,hiphop,Warehouse,臺中市,2018,2022,ended,https://example.com/hiphop,N,Y,
+FE-008,Mixed Bag,,mixed,Fairground,宜蘭縣,2012,2026,active,https://example.com/mixed,N,Y,
+FE-009,Other Thing,,other,,澎湖縣,2019,2019,ended,https://example.com/other,Y,N,

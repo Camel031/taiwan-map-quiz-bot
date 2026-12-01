@@ -1,0 +1,7 @@
+id,name,aliases,brand,branch,category,city,address,evidence,checked_on,sources,uncertain,keep,notes
+LH-001,Test Hall Taipei,Test Hall TPE|測試廳,Test Hall,Taipei,livehouse,臺北市,Test Road 1,"Shows listed on 2026-11-06, 2026-11-08 and 2026-11-13.",2026-11-02,https://example.com/a|https://example.com/b,N,Y,"Quoted note, with a comma"
+LH-002,Test Hall Kaohsiung,Test Hall KH,Test Hall,Kaohsiung,livehouse,高雄市,Test Road 2,Official program list shows events in 2026.,2026-11-02,http://example.com/kaohsiung,Y,Y,
+LH-003,Big Dome,,,,large_venue,新北市,,,2026-11-01,http://example.com/dome,Y,N,Empty optional columns
+LH-004,Arena Place,Arena|競技場,,,arena,臺中市,Test Road 4,Arena schedule page.,2026-10-31,https://example.com/arena,N,Y,"Note with
+a line break"
+LH-005,Bar Blue,Blue Bar|藍調酒吧,,,bar,連江縣,Test Road 5,Bar calendar page.,2026-01-01,https://example.com/bar|https://example.com/bar2|https://example.com/bar3,N,N,

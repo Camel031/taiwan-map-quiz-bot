@@ -1,0 +1,132 @@
+/*
+ * Shell page: the tab bar above every game. Greys only, so it sits above games
+ * with very different color themes without taking on any of them.
+ */
+:root {
+  --bar: #18191c;
+  --bar-text: #c8cad0;
+  --bar-hover: #2b2d32;
+  --bar-muted: #80838c;
+  --active-bg: #ffffff;
+  --active-text: #111214;
+  --stage: #f2f2f3;
+  --text: #1d1e22;
+  --muted: #565961;
+  --error: #b3261e;
+  --notice-bg: #fff3d6;
+  --notice-line: #8a5a00;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html, body { height: 100%; margin: 0; }
+body {
+  display: flex;
+  flex-direction: column;
+  /* Each game scrolls inside its own frame; the shell itself never scrolls. */
+  overflow: hidden;
+  background: var(--stage);
+  color: var(--text);
+  font-family: system-ui, "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+}
+
+/* ---------- tab bar ---------- */
+.tabs {
+  flex: none;
+  display: flex;
+  gap: 2px;
+  padding: 0 8px;
+  background: var(--bar);
+  /* Narrow screens scroll the bar sideways instead of the page. */
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.tab {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--bar-text);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.tab:hover:not(:disabled) { background: var(--bar-hover); color: #ffffff; }
+/* The current game: a white tab joined to the game below, readable on a stream. */
+.tab[aria-current="true"],
+.tab[aria-current="true"]:hover {
+  background: var(--active-bg);
+  color: var(--active-text);
+  font-weight: 700;
+}
+.tab:disabled { color: var(--bar-muted); cursor: not-allowed; }
+.tab .badge {
+  padding: 0 6px;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+}
+/* Inset ring in the tab's own text color: visible on both the dark bar and the white tab. */
+.tab:focus-visible { outline: 2px solid currentColor; outline-offset: -6px; }
+
+/* ---------- notice about the current game ---------- */
+.notice {
+  flex: none;
+  margin: 0;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--notice-line);
+  background: var(--notice-bg);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* ---------- game frames ---------- */
+.stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+.game-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  /* Hidden games keep their layout (maps measure labels), they are just not shown. */
+  visibility: hidden;
+}
+.game-frame.active { visibility: visible; }
+
+/* Loading, error and empty states of the shell itself, drawn over the frames. */
+.message {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 24px 16px;
+  background: var(--stage);
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.message.error { color: var(--error); font-weight: 600; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .tab { transition: background-color 120ms ease-out, color 120ms ease-out; }
+}

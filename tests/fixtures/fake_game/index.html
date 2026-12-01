@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>測試遊戲</title>
+<style>
+  /* Minimal game page for checking the shell; served as /fake/ by tools/dev_server.py --with-fake-game. */
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px; background: #f7f7f8; color: #1d1e22; font: 16px/1.6 system-ui, sans-serif; }
+  main { max-width: 480px; margin: 0 auto; }
+  h1 { margin: 0 0 8px; font-size: 24px; }
+  #state { margin: 0 0 16px; }
+  #state.error { color: #b3261e; font-weight: 600; }
+  dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 16px; margin: 0 0 16px; }
+  dt { color: #5b5e66; }
+  dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+  form { display: flex; gap: 8px; align-items: center; margin: 0 0 8px; }
+  input { flex: 1; min-width: 0; padding: 6px 10px; border: 1px solid #8a8d95; border-radius: 4px; font: inherit; }
+  button { padding: 6px 14px; border: 1px solid #1d1e22; border-radius: 4px; background: #fff; color: inherit; font: inherit; cursor: pointer; }
+  button:disabled { opacity: 0.5; cursor: not-allowed; }
+  :focus-visible { outline: 3px solid #1d1e22; outline-offset: 2px; }
+  #message { min-height: 1.6em; margin: 0 0 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>測試遊戲</h1>
+  <p id="state" role="status">載入中…</p>
+  <dl>
+    <dt>已解鎖</dt><dd id="found">0 / 2</dd>
+    <dt>已答對</dt><dd id="foundList">還沒有人答對</dd>
+    <dt>目前分頁</dt><dd id="active" data-active="false">否（計時暫停）</dd>
+    <dt>計時</dt><dd id="elapsed">0 秒</dd>
+    <dt>Discord</dt><dd id="discord" data-kind="">連線中</dd>
+  </dl>
+  <form id="guessForm">
+    <label for="guessInput">答案</label>
+    <input id="guessInput" autocomplete="off" disabled>
+    <button id="guessButton" disabled>送出</button>
+  </form>
+  <p id="message" aria-live="polite"></p>
+  <button type="button" id="restart">重新開始</button>
+</main>
+<script src="/shared/gamekit.js"></script>
+<script>
+(() => {
+  'use strict';
+
+  const KEY = 'fake';
+  const ANSWERS = ['甲', '乙'];
+  const SLOW_MS = 3000;
+  const $ = (id) => document.getElementById(id);
+
+  // Test switches: ?slow=1 resolves ready after 3 s, ?fail=1 rejects it. They are also
+  // read from the shell's URL, so http://127.0.0.1:18766/?ws=18765&slow=1#fake works.
+  function flag(name) {
+    const searches = [location.search];
+    try {
+      if (window.top !== window) searches.push(window.top.location.search);
+    } catch (err) {
+      console.warn('[fake] cannot read the parent URL', err);
+    }
+    return searches.some((search) => new URLSearchParams(search).get(name) === '1');
+  }
+
+  const slow = flag('slow');
+  const fail = flag('fail');
+  const answers = new Map(ANSWERS.map((name) => [GameKit.norm(name), name]));
+  const found = [];
+  let active = false;
+  let loaded = false;
+  let elapsed = 0;
+
+  function render() {
+    $('found').textContent = `${found.length} / ${ANSWERS.length}`;
+    $('foundList').textContent = found.length ? found.join('、') : '還沒有人答對';
+    $('active').textContent = active ? '是' : '否（計時暫停）';
+    $('active').dataset.active = String(active);
+    $('elapsed').textContent = `${elapsed} 秒`;
+  }
+
+  function guess(text, author) {
+    const name = answers.get(GameKit.norm(text));
+    let status;
+    let message;
+    if (!name) {
+      status = 'wrong';
+      message = `「${text}」不是答案`;
+    } else if (found.includes(name)) {
+      status = 'already';
+      message = `${name} 已經解鎖過了`;
+    } else {
+      found.push(name);
+      status = 'correct';
+      message = `${author} 解鎖 ${name}`;
+    }
+    render();
+    $('message').textContent = message;
+    return {
+      game: KEY,
+      status,
+      gained: status === 'correct' ? 1 : 0,
+      message,
+      found: found.length,
+      total: ANSWERS.length,
+    };
+  }
+
+  function setActive(on) {
+    active = Boolean(on);
+    render();
+    if (active && loaded) $('guessInput').focus();
+  }
+
+  function setDiscordStatus(text, kind) {
+    $('discord').textContent = text;
+    $('discord').dataset.kind = kind || '';
+  }
+
+  const ready = new Promise((resolve, reject) => {
+    setTimeout(() => {
+      if (fail) reject(new Error('simulated load failure (?fail=1)'));
+      else resolve();
+    }, slow ? SLOW_MS : 0);
+  });
+
+  if (slow) $('state').textContent = '載入中…（slow=1：3 秒後完成）';
+  ready.then(
+    () => {
+      loaded = true;
+      $('state').textContent = `已載入，答案是 ${ANSWERS.join('、')}`;
+      $('guessInput').disabled = false;
+      $('guessButton').disabled = false;
+      if (active) $('guessInput').focus();
+    },
+    (err) => {
+      console.error('[fake] failed to load', err);
+      $('state').textContent = `載入失敗：${err.message}`;
+      $('state').classList.add('error');
+    },
+  );
+
+  $('guessForm').addEventListener('submit', (event) => {
+    event.preventDefault();
+    const text = $('guessInput').value.trim();
+    if (!text) return;
+    guess(text, '本機');
+    $('guessInput').value = '';
+  });
+  $('restart').addEventListener('click', () => location.reload());
+
+  setInterval(() => {
+    if (active && loaded) {
+      elapsed += 1;
+      render();
+    }
+  }, 1000);
+
+  window.gameApi = { key: KEY, ready, guess, setActive, setDiscordStatus };
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,552 @@
+{
+  "FE-A-002": {
+    "kind": "kv",
+    "edition_year": 2019,
+    "image_url": "https://www.tixbar.com/wp-content/uploads/2019/03/spring-scream-concert2019-01.jpg",
+    "source_page": "https://www.tixbar.com/spring-scream-concert2019/",
+    "pos": "center 62%"
+  },
+  "FE-A-003": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://newtaipei.travel/content/images/articles/71954/articles-image-4oy0hkhazeabz8rzbixtcq.jpg",
+    "source_page": "https://newtaipei.travel/zh-tw/calendar/detail/3882"
+  },
+  "FE-A-004": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://img.shoplineapp.com/media/image_clips/692edd0220836e000cea5f79/original.jpg?1764678914=&owner_id=5a422d3ed4e3951a43002bc0",
+    "source_page": "https://www.fireonshop.com/products/2025fireball-visual-poster",
+    "pos": "center 25%"
+  },
+  "FE-A-005": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://www.taichung.gov.tw/media/1250668/2025%E6%90%96%E6%BB%BE%E5%8F%B0%E4%B8%AD%E4%B8%BB%E8%A6%96%E8%A6%BA-%E9%A6%96%E6%B3%A2%E4%B8%BB%E8%A6%96%E8%A6%BA%E6%9B%9D%E5%85%89.jpg",
+    "source_page": "https://www.taichung.gov.tw/8868/8872/9962/2994012",
+    "pos": "center 25%"
+  },
+  "FE-A-007": {
+    "kind": "kv",
+    "edition_year": 2024,
+    "image_url": "https://concentric-design.com/wp-content/uploads/2024/10/2024-10-%E8%AB%B8%E7%BE%85%E6%90%96%E6%BB%BE_1.jpg",
+    "source_page": "https://concentric-design.com/portfolio-item/graphic-2024jhuluorockfestival/"
+  },
+  "FE-A-008": {
+    "kind": "kv",
+    "edition_year": 2022,
+    "image_url": "https://www.cmcmusic.com.tw/new/wp-content/uploads/2022/01/蚵寮227.jpg",
+    "source_page": "https://www.cmcmusic.com.tw/【蚵寮漁村小搖滾】/",
+    "pos": "center 25%"
+  },
+  "FE-A-009": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://festtimetable.com/images/original/ironrose-2026-poster-1.jpg",
+    "source_page": "https://festtimetable.com/zh-TW/events/ironrose-2026/"
+  },
+  "FE-A-010": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://klctb-ws.klcg.gov.tw/001/Upload/435/relpic/12510/17284/8aa608c4-5bf0-4e48-ba5e-b23ef70f102b.jpg",
+    "source_page": "https://klctb.klcg.gov.tw/News_Content.aspx?n=7644&s=17284"
+  },
+  "FE-A-011": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://travel.taichung.gov.tw/content/images/articles/67865/articles-image-kaxlcr9k1ea0adrbgrvura.jpg",
+    "source_page": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10289",
+    "pos": "center 25%"
+  },
+  "FE-A-012": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://festtimetable.com/images/original/beerrockfestival-2026-poster-1.jpg",
+    "source_page": "https://festtimetable.com/zh-TW/events/beerrockfestival-2026/"
+  },
+  "FE-A-013": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://festtimetable.com/images/takao-rock-2026-poster-1.jpg",
+    "source_page": "https://festtimetable.com/zh-TW/events/takao-rock-2026/",
+    "pos": "center 25%"
+  },
+  "FE-A-015": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://static-assets.oen.tw/images/img-2qfOzJJ4qbZHIcgEmfCShOzUEls.jpg",
+    "source_page": "https://megaportfest.oen.tw/"
+  },
+  "FE-A-016": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://img.shoplineapp.com/media/image_clips/68d5054839eee9000e06ead2/original.png?1758790982=&owner_id=67a442598b8c0e002d24f375",
+    "source_page": "https://www.vagabondfest.com/products/2025-vagabond-poster"
+  },
+  "FE-A-017": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://www.mtv.com.tw/uploads/files/51163/conversions/%E6%B5%AE%E7%8F%BE%E7%A5%AD%E4%B8%BB%E8%A6%96%E8%A6%BA-sl.jpg?v=1763439544",
+    "source_page": "https://www.mtv.com.tw/news/newsdetail/12758",
+    "pos": "center 25%"
+  },
+  "FE-A-018": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://festtimetable.com/images/taiwan-music-festival-2026-poster-1.jpg",
+    "source_page": "https://festtimetable.com/zh-TW/events/taiwan-music-festival-2026/",
+    "pos": "center 8%"
+  },
+  "FE-A-019": {
+    "kind": "kv",
+    "edition_year": 2023,
+    "image_url": "https://blow.streetvoice.com/wp-content/uploads/2023/07/2023貴人散步音樂節主視覺海報-scaled.jpg",
+    "source_page": "https://blow.streetvoice.com/68138/",
+    "pos": "center 25%"
+  },
+  "FE-A-020": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://simplelife.streetvoice.com/2025/static/images/img-meta.jpg",
+    "source_page": "https://simplelife.streetvoice.com/2025/"
+  },
+  "FE-A-021": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://festtimetable.com/images/springwave-2025-poster-1.jpg",
+    "source_page": "https://festtimetable.com/zh-TW/events/springwave-2025/",
+    "pos": "center 25%"
+  },
+  "FE-A-022": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://festtimetable.com/images/original/windtopfest-2026-poster-1.jpg",
+    "source_page": "https://festtimetable.com/zh-TW/events/windtopfest-2026/",
+    "pos": "center 25%"
+  },
+  "FE-A-023": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://festtimetable.com/images/dawuclan-2025-poster-1.jpg",
+    "source_page": "https://festtimetable.com/zh-TW/events/dawuclan-2025/",
+    "pos": "center 25%"
+  },
+  "FE-A-025": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://assets.kktix.io/upload_images/218778/Spaceport_Carnival_2025-_kv_kktix_1200_x_630_original.png",
+    "source_page": "https://spaceport.kktix.cc/events/da7b1a7c"
+  },
+  "FE-B-001": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://ultrataiwan.com/wp-content/uploads/2026/06/ULTRA-TAIWAN-2025-Final.png",
+    "source_page": "https://ultrataiwan.com/zh-tw/previous-lineups/",
+    "pos": "center 25%"
+  },
+  "FE-B-002": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://static.wixstatic.com/media/4d1bf5_f974170bc9b744878e6331b0e98c9756~mv2.jpg",
+    "source_page": "https://www.s2otaiwan.com/"
+  },
+  "FE-B-003": {
+    "kind": "kv",
+    "edition_year": 2023,
+    "image_url": "https://assets.kktix.io/upload_images/166541/cftw_2023_KKTIX_Banner_1200_630-01_original.jpg",
+    "source_page": "https://creamfieldstw.kktix.cc/events/9d5ccfdb"
+  },
+  "FE-B-004": {
+    "kind": "kv",
+    "edition_year": 2017,
+    "image_url": "https://assets.kktix.io/upload_images/57049/KKTIX_1500x800_1_original.jpg",
+    "source_page": "https://theloop.kktix.cc/events/looptopia-29d5"
+  },
+  "FE-B-006": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://www.organikfestival.com/cdn/shop/files/banner_1200x630_0767606c-8d92-492e-8a01-8cb8452c56d0.png?v=1773516589",
+    "source_page": "https://www.organikfestival.com/zh"
+  },
+  "FE-B-007": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://tour.taitung.gov.tw/image/54863/original",
+    "source_page": "https://tour.taitung.gov.tw/zh-tw/event-calendar/details/6261",
+    "pos": "center 25%"
+  },
+  "FE-B-008": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://awaken-music-festival.com/wp-content/uploads/2025/06/2025-%E9%86%92%E9%86%92%E9%9F%B3%E6%A8%82%E7%AF%80-%E9%A6%96%E9%A0%81-%E9%9B%BB%E8%85%A6-1920x1080-BANNER_20250618-%E5%A3%93.jpg",
+    "source_page": "https://awaken-music-festival.com/zh/"
+  },
+  "FE-B-009": {
+    "kind": "kv",
+    "edition_year": 2017,
+    "image_url": "https://assets.kktix.io/upload_images/62908/Tomorrowlad_Banner_kktix_____1200x630_original.jpg",
+    "source_page": "https://mediasphere12.kktix.cc/events/tomorrowland-f5155"
+  },
+  "FE-B-010": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://www.taichungjazzfestival.tw/ogimage2026.jpg?v=0626-1",
+    "source_page": "https://www.taichungjazzfestival.tw/One/index.html"
+  },
+  "FE-B-011": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://www.tmc.taipei/files/1788340887yGRtW3r0R8.jpg",
+    "source_page": "https://www.tmc.taipei/tw/blog/show/2026TaipeiJazzFestival"
+  },
+  "FE-B-013": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://taiwanpasiwalifestival.com/wp-content/uploads/2026/07/2026banner1.png",
+    "source_page": "https://taiwanpasiwalifestival.com/"
+  },
+  "FE-B-018": {
+    "kind": "kv",
+    "edition_year": 2018,
+    "image_url": "https://static.accupass.com/userupload/1f7cef03598a4e1084237cba783ffbae.jpg",
+    "source_page": "https://www.accupass.com/event/1802230800471482220455"
+  },
+  "FE-B-019": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://festtimetable.com/images/tainanmusic-2026-poster-1.jpg",
+    "source_page": "https://festtimetable.com/zh-TW/events/tainanmusic-2026/",
+    "pos": "center 18%"
+  },
+  "FE-B-020": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://festtimetable.com/images/pingtungspringmusicfestival-2026-poster-1.jpg",
+    "source_page": "https://festtimetable.com/zh-TW/events/pingtungspringmusicfestival-2026/",
+    "pos": "center 25%"
+  },
+  "FE-B-021": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://festtimetable.com/images/original/hualiensummerfestival-2026-poster-1.jpg",
+    "source_page": "https://festtimetable.com/zh-TW/events/hualiensummerfestival-2026/"
+  },
+  "FE-B-023": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://www.tromnimedia.com/FileUploads/ArticlePhoto/20250609021201731.jpg",
+    "source_page": "https://n.yam.com/Article/20250610264049",
+    "pos": "center 25%"
+  },
+  "FE-B-024": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://www.penghu-nsa.gov.tw/FileDownload/Activities/NotSet/20260624174343914223936.jpg",
+    "source_page": "https://www.penghu-nsa.gov.tw/ActivitiesDetailC001210.aspx?Cond=88e86d51-c0cb-4a59-98cc-0e06b4f43e4d",
+    "pos": "center 25%"
+  },
+  "FE-B-025": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://www.klcg.gov.tw/wSite/public/Attachment/00906/f1749692190950.jpg",
+    "source_page": "https://www.klcg.gov.tw/tw/klcg1/3169-304006.html",
+    "pos": "center 12%"
+  },
+  "FE-B-031": {
+    "kind": "kv",
+    "edition_year": 2020,
+    "image_url": "https://akstatic.streetvoice.com/venue_activity_image/2020/09/23/f28e7f5c178049b896afce6473388c62.jpg",
+    "source_page": "https://streetvoice.com/venue/activities/1467/"
+  },
+  "FE-B-032": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://www.tromnimedia.com/FileUploads/ArticlePhoto/20260506054934187.jpg",
+    "source_page": "https://n.yam.com/Article/20260507394366",
+    "pos": "center 25%"
+  },
+  "FE-B-033": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://www.chiayiband.com.tw/ogimage.jpg?v=1013-1",
+    "source_page": "https://www.chiayiband.com.tw/2025/tw/discover/travel.html"
+  },
+  "FE-B-037": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://www.jpg.org.tw/sites/default/files/field/image/annual_project/2026%E8%87%BA%E7%81%A3%E5%9C%8B%E9%9A%9B%E6%89%93%E6%93%8A%E6%A8%82%E7%AF%80_%E4%B8%BB%E8%A6%96%E8%A6%BA_%E6%A9%AB%E5%BC%8F_CMYK_%E6%96%B0%E6%94%B9_%E4%B8%AD%E6%96%87%E6%96%B0%E5%AE%98%E7%B6%B2.jpg",
+    "source_page": "https://www.jpg.org.tw/annualproject/177"
+  },
+  "FE-B-038": {
+    "kind": "kv",
+    "edition_year": 2023,
+    "image_url": "https://songstoryworks.com/wp-content/uploads/2023/10/主視覺方型-1040X1040.jpg",
+    "source_page": "https://songstoryworks.com/music-news-hear-here2023-10/"
+  },
+  "FE-G-001": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://festtimetable.com/images/tainanmayjam-2026-poster-1.jpg",
+    "source_page": "https://festtimetable.com/zh-TW/events/tainanmayjam-2026/"
+  },
+  "FE-G-004": {
+    "kind": "kv",
+    "edition_year": 2019,
+    "image_url": "https://static.accupass.com/userupload/1fa0dafae5d64e48a6d1a8b40196eed2.jpg",
+    "source_page": "https://www.accupass.com/event/1905161734198170720780"
+  },
+  "FE-G-005": {
+    "kind": "kv",
+    "edition_year": 2016,
+    "image_url": "https://static.flyingv.asia/static/1024x768/projects/13265/5761028006339.png",
+    "source_page": "https://www.flyingv.cc/projects/13265"
+  },
+  "FE-G-006": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://www.tmc.taipei/resources/20260415133753281.jpg",
+    "source_page": "https://www.tmc.taipei/tw/blog/show/2026TAIPEIMUSICNON-STOP",
+    "pos": "center 25%"
+  },
+  "FE-G-007": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://assets.kktix.io/upload_images/239342/%E4%B8%BB%E8%A6%96%E8%A6%BA_Chillout_original.jpg",
+    "source_page": "https://pipelivemusic.kktix.cc/events/chillout2025"
+  },
+  "FE-G-008": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://assets.kktix.io/upload_images/220103/%E5%90%84%E7%89%88%E9%81%8B%E7%94%A8_1200-630_KKTIX_%E8%B4%88%E9%80%81%E7%89%88%E9%9D%A2%E4%BD%BF%E7%94%A81_original.png",
+    "source_page": "https://vagabondfest.kktix.cc/events/2025-savage-festival"
+  },
+  "FE-G-010": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://festtimetable.com/images/original/breaking-mud-fest-2026-poster-1.jpg",
+    "source_page": "https://festtimetable.com/zh-TW/articles/breaking-mud-fest-2026/",
+    "pos": "center 25%"
+  },
+  "FE-G-013": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://shop.fantimate.com/cdn/shop/files/9.___1.png?v=1779948536",
+    "source_page": "https://shop.fantimate.com/products/carnival-fever-2026-a2-poster"
+  },
+  "FE-G-015": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://assets.kktix.io/upload_images/421337/2026%E4%B8%BB%E8%A6%96%E8%A6%BA-22_original.png",
+    "source_page": "https://chihan.kktix.cc/events/1c4316ab"
+  },
+  "FE-G-016": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://assets.kktix.io/upload_images/238783/%E4%B8%BB%E8%A6%96%E8%A6%BA%E6%B5%B7%E5%A0%B1-1200x630_original.jpg",
+    "source_page": "https://kklivetw.kktix.cc/events/2025-lanpaliroad"
+  },
+  "FE-G-018": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://festtimetable.com/images/beerrockfes-2026-poster-1.jpg",
+    "source_page": "https://festtimetable.com/zh-TW/events/beerrockfes-2026/",
+    "pos": "center 25%"
+  },
+  "FE-G-020": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://static.accupass.com/eventbanner/2604290649181256863840.jpg",
+    "source_page": "https://www.accupass.com/event/2604230615371409133280"
+  },
+  "FE-G-021": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://travel.tycg.gov.tw/content/images/articles/115229/1024x768_articles-image-sosurcgdx0cxyy-gmiemcg.png",
+    "source_page": "https://travel.tycg.gov.tw/zh-tw/event/calendardetail/6669"
+  },
+  "FE-G-022": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://www.tpcmf.tycg.tw/assets/kv-landscape.png",
+    "source_page": "https://www.tpcmf.tycg.tw/"
+  },
+  "FE-G-025": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://www.penghu-nsa.gov.tw/FileDownLoad/TravelInformation/NotSet/20260515150842923770.png",
+    "source_page": "https://www.penghu-nsa.gov.tw/TravelActivityInfoDetailC001200.aspx?Cond=801454ec-a14d-40f0-8057-8e90aefe213f&Language=1028",
+    "pos": "center 25%"
+  },
+  "FE-G-029": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://www.tmc.taipei/files/1746757373QI59r8Hco4.jpg",
+    "source_page": "https://www.tmc.taipei/tw/blog/show/GLOWBALLFESTIVAL2025"
+  },
+  "FE-G-030": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://assets.kktix.io/upload_images/475394/KKTIX%E5%94%AE%E7%A5%A8%E7%B6%B2%E9%A0%81%E7%94%A8-1200x630-%E4%B8%80%E8%88%AC_original.jpg",
+    "source_page": "https://pawerlovefest.kktix.cc/events/ogklre"
+  },
+  "FE-G-031": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://ctrl.chcg.gov.tw/files/38_20251127161312710_11_20251009143640048_38_20251008172913645_%E3%80%8C%E6%BD%AE%E6%B4%BE%E9%B9%BF%E6%B8%AF%E3%80%8D%E9%9F%B3%E6%A8%82%E7%A5%AD%E6%B5%B7%E5%A0%B1(%E5%AE%9A%E7%A8%BF%E7%89%88)_tmp_tmp.jpg",
+    "source_page": "https://www.chcg.gov.tw/DTO/citytourism/07other/other01_con.aspx?topsn=7007&cate_id=7934&data_id=27824",
+    "pos": "center 25%"
+  },
+  "FE-G-033": {
+    "kind": "kv",
+    "edition_year": 2018,
+    "image_url": "https://assets.kktix.io/upload_images/85055/_______________original.jpg",
+    "source_page": "https://charitable.kktix.cc/events/love-eda811"
+  },
+  "FE-G-034": {
+    "kind": "kv",
+    "edition_year": 2020,
+    "image_url": "https://akstatic.streetvoice.com/venue_activity_image/2020/08/12/7afb678fc5964908bfbaaa59c1df6f64.jpg",
+    "source_page": "https://streetvoice.com/venue/activities/1250/"
+  },
+  "FE-G-036": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://assets.kktix.io/upload_images/284480/2026_kktix%E4%B8%BB%E8%A6%96%E8%A6%BA_original.png",
+    "source_page": "https://ncu.kktix.cc/events/ashoremusicfest2026"
+  },
+  "FE-G-037": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://static.accupass.com/eventbanner/2503050515067888205720.jpg",
+    "source_page": "https://www.accupass.com/event/2503050516481373864276"
+  },
+  "FE-G-038": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://central-fest.com/images/55/1a6/1c222650f5798674ed94c9ef5847f.png",
+    "source_page": "https://central-fest.com/s/central/page/taipei_2026"
+  },
+  "FE-U-001": {
+    "kind": "kv",
+    "edition_year": 2024,
+    "image_url": "https://akstatic.streetvoice.com/venue_activity_image/2024/03/04/6dca2d38757047a181c09a83adc8eef4.jpeg",
+    "source_page": "https://streetvoice.com/gigs/5890/"
+  },
+  "FE-U-101": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://akstatic.streetvoice.com/venue_activity_image/2025/03/21/d4092ccbd9ab4e09b2292a1f82701637.jpeg",
+    "source_page": "https://streetvoice.com/gigs/7457/"
+  },
+  "FE-U-102": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://akstatic.streetvoice.com/venue_activity_image/2025/05/07/f8b1329660064f6a8a0b68fc3531f6a7.png",
+    "source_page": "https://streetvoice.com/gigs/7686/"
+  },
+  "FE-U-103": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://tysa.com.tw/upload/events_debc1d0484.png",
+    "source_page": "https://tysa.com.tw/events_content?id=130&date=2026-08-29"
+  },
+  "FE-U-104": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://parkpark.streetvoice.com/static/images/img-meta-2025.jpg",
+    "source_page": "https://parkpark.streetvoice.com/"
+  },
+  "FE-U-105": {
+    "kind": "kv",
+    "edition_year": 2024,
+    "image_url": "https://www.tmc.taipei/datas/upload/old_data/2024/07/01_%E4%B8%BB%E8%A6%96%E8%A6%BA_%E5%85%A8%E5%8D%A1%E5%8F%B8_%E7%9B%B4%E5%BC%8F.jpg",
+    "source_page": "https://www.tmc.taipei/tw/blog/show/64177a5Ff3F0",
+    "pos": "center 25%"
+  },
+  "FE-U-106": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://www.tmc.taipei/files/1781073418ZJ6HaZc30A.jpg",
+    "source_page": "https://www.tmc.taipei/tw/blog/show/2026JAMJAMASIA"
+  },
+  "FE-U-109": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://www.ccat.tw/sites/default/files/%E4%B8%BB%E8%A6%96%E8%A6%BA%E5%8A%A0%E4%B8%8A%E5%90%88%E4%BD%9C%E5%96%AE%E4%BD%8D%E5%BE%8C_B.jpg",
+    "source_page": "https://www.ccat.tw/news/1508",
+    "pos": "center 25%"
+  },
+  "FE-U-201": {
+    "kind": "kv",
+    "edition_year": 2020,
+    "image_url": "https://assets.kktix.io/upload_images/118318/___-KK_original.JPG",
+    "source_page": "https://leadhome.kktix.cc/events/comborock2020tw"
+  },
+  "FE-U-202": {
+    "kind": "kv",
+    "edition_year": 2021,
+    "image_url": "https://assets.kktix.io/upload_images/123198/FB___original.png",
+    "source_page": "https://jurassicfestival.kktix.cc/events/0410"
+  },
+  "FE-U-203": {
+    "kind": "kv",
+    "edition_year": 2024,
+    "image_url": "https://tou-news.com/wp-content/uploads/2025/09/2024臺南城市音樂節-海報_0.png",
+    "source_page": "https://tou-news.com/archives/7573",
+    "pos": "center 25%"
+  },
+  "FE-U-204": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://akstatic.streetvoice.com/venue_activity_image/2025/10/22/d901a0ed300b45aaabc38474dbc6faac.jpeg",
+    "source_page": "https://streetvoice.com/gigs/8337/"
+  },
+  "FE-U-205": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://pingtunggogo.com.tw/storage/upload/userdata/c80b7564-069a-0a5f-65e0-c51678adcebc/202507012227496863f06534b23.jpeg",
+    "source_page": "https://pingtunggogo.com.tw/activity/97"
+  },
+  "FE-U-206": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://static-assets.oen.tw/images/img-38QEAYHTkrmLhLftnkIl8BzBYsA.jpg",
+    "source_page": "https://palirroia-project.oen.tw"
+  },
+  "FE-U-207": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://assets.kktix.io/upload_images/563281/IMG_1537_original.jpeg",
+    "source_page": "https://voicesmusicfest.kktix.cc/events/9b5e414f"
+  },
+  "FE-U-208": {
+    "kind": "kv",
+    "edition_year": 2025,
+    "image_url": "https://static.wixstatic.com/media/66b10b_8c57dc4082a24cea803167007ffd3645~mv2.jpg",
+    "source_page": "https://www.amazing-pingtung.com/ssr"
+  },
+  "FE-U-301": {
+    "kind": "kv",
+    "edition_year": 2023,
+    "image_url": "https://akstatic.streetvoice.com/venue_activity_image/2023/06/17/81858c0617114135a6fb3a73310d0063.png",
+    "source_page": "https://streetvoice.com/gigs/4552/"
+  },
+  "FE-U-303": {
+    "kind": "kv",
+    "edition_year": 2026,
+    "image_url": "https://blow.streetvoice.com/wp-content/uploads/2026/03/圖片-1.jpg",
+    "source_page": "https://blow.streetvoice.com/86496/"
+  },
+  "FE-U-304": {
+    "kind": "kv",
+    "edition_year": 2023,
+    "image_url": "https://akstatic.streetvoice.com/venue_activity_image/2023/06/16/5b1ee09456834ad09b7c0381f8fdd5b0.jpeg",
+    "source_page": "https://streetvoice.com/venue/activities/4540/"
+  },
+  "FE-U-305": {
+    "kind": "kv",
+    "edition_year": 2023,
+    "image_url": "https://imgv2.azureedge.net/wpupload/2023/04/ct0418-001.jpg",
+    "source_page": "https://turnnewsapp.com/ct-featured/291626.html"
+  }
+}

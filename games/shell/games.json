@@ -1,0 +1,5 @@
+[
+  {"key": "universities", "title": "全台大專校院", "path": "/universities/", "ready": true},
+  {"key": "livehouses", "title": "全台 live house", "path": "/livehouses/", "ready": true},
+  {"key": "festivals", "title": "全台音樂祭", "path": "/festivals/", "ready": true}
+]

@@ -1,0 +1,746 @@
+{
+  "FE-A-001": {
+    "lat": 25.0713763,
+    "lon": 121.5218319,
+    "precision": "area",
+    "source": "old 臺北市兒童育樂中心 (圓山, closed 2014 and relocated to 士林; no OSM/Wikidata object), so 圓山 area point used; https://www.openstreetmap.org/way/60793441 (Nominatim: 花博公園圓山園區 -> 圓山公園, part of 花博公園 per zh.wikipedia)"
+  },
+  "FE-A-002": {
+    "lat": 21.903944,
+    "lon": 120.850833,
+    "precision": "venue",
+    "source": "Wikidata Q101457091 P625 https://www.wikidata.org/wiki/Q101457091; 鵝鑾鼻公園; OSM node 4357667346 is within 50 m"
+  },
+  "FE-A-003": {
+    "lat": 25.0222454,
+    "lon": 121.9427549,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/371841621 (Nominatim: 福隆海水浴場)"
+  },
+  "FE-A-004": {
+    "lat": 25.0009753,
+    "lon": 121.2003927,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/109839411 (Nominatim: 桃園國際棒球場 -> 樂天桃園棒球場)"
+  },
+  "FE-A-005": {
+    "lat": 24.145301,
+    "lon": 120.64526,
+    "precision": "venue",
+    "source": "OSM relation 3403543 (文心森林公園); https://nominatim.openstreetmap.org/lookup?osm_ids=R3403543"
+  },
+  "FE-A-006": {
+    "lat": 23.476944,
+    "lon": 120.439722,
+    "precision": "venue",
+    "source": "Wikidata Q10911193 P625 https://www.wikidata.org/wiki/Q10911193"
+  },
+  "FE-A-007": {
+    "lat": 23.476944,
+    "lon": 120.439722,
+    "precision": "venue",
+    "source": "Wikidata Q10911193 P625 https://www.wikidata.org/wiki/Q10911193"
+  },
+  "FE-A-008": {
+    "lat": 22.7262252,
+    "lon": 120.2543586,
+    "precision": "area",
+    "source": "OSM way 220700963 https://www.openstreetmap.org/way/220700963 (found via Nominatim q=蚵仔寮漁港); 蚵仔寮漁港 harbour polygon centroid; main_venue is the beach south of the harbour and no OSM beach object was found (Overpass was unavailable)"
+  },
+  "FE-A-009": {
+    "lat": 25.0175527,
+    "lon": 121.2987196,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/304360932 (Nominatim: 桃園展演中心)"
+  },
+  "FE-A-010": {
+    "lat": 25.1318276,
+    "lon": 121.7402325,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/911345806 (Nominatim: 國門廣場 基隆)"
+  },
+  "FE-A-011": {
+    "lat": 24.258225,
+    "lon": 120.518904,
+    "precision": "venue",
+    "source": "OSM way 491095145 (三井 OUTLET (Taichung Port)); https://nominatim.openstreetmap.org/lookup?osm_ids=W491095145"
+  },
+  "FE-A-012": {
+    "lat": 25.056078,
+    "lon": 121.375319,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/5246005979 (Overpass: nodes named 桃園酒廠 at the brewery frontage; WD Q109413118 has no coordinates)"
+  },
+  "FE-A-013": {
+    "lat": 22.6183599,
+    "lon": 120.2921417,
+    "precision": "venue",
+    "source": "OSM relation 6459914 https://www.openstreetmap.org/relation/6459914 (found via Nominatim q=高雄流行音樂中心); Wikidata Q11150975 is about 0.3 km away"
+  },
+  "FE-A-014": {
+    "lat": 24.8502164,
+    "lon": 120.9288722,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/538479004 (Nominatim: 貝殼公園 新竹)"
+  },
+  "FE-A-015": {
+    "lat": 22.619526,
+    "lon": 120.2816179,
+    "precision": "venue",
+    "source": "OSM relation 6650290 https://www.openstreetmap.org/relation/6650290 (found via Nominatim q=駁二藝術特區 高雄); Wikidata Q10566573 agrees"
+  },
+  "FE-A-016": {
+    "lat": 22.9897502,
+    "lon": 120.1471307,
+    "precision": "venue",
+    "source": "OSM way 490360850 https://www.openstreetmap.org/way/490360850 (found via Nominatim q=安平觀夕平台); 觀夕平台 (Guanxi Platform); the festival lawn is right beside it"
+  },
+  "FE-A-017": {
+    "lat": 24.271193,
+    "lon": 120.581588,
+    "precision": "venue",
+    "source": "OSM way 353331632 (鰲峰山公園 (Qingshui)); https://nominatim.openstreetmap.org/lookup?osm_ids=W353331632"
+  },
+  "FE-A-018": {
+    "lat": 21.9447311,
+    "lon": 120.7964159,
+    "precision": "area",
+    "source": "OSM way 484637579 https://www.openstreetmap.org/way/484637579 (found via Nominatim q=大灣 恆春鎮); car park on Dawan Rd; no OSM or Wikidata object exists for 墾丁大灣遊憩區 itself, so this is a point inside the Dawan area"
+  },
+  "FE-A-019": {
+    "lat": 22.9921516,
+    "lon": 120.2059575,
+    "precision": "area",
+    "source": "OSM relation 2162125 https://www.openstreetmap.org/relation/2162125 (found via Nominatim q=中西區 臺南市); main_venue is 'Tainan urban area, many venues'; centre of the 中西區 admin boundary (historic core)"
+  },
+  "FE-A-020": {
+    "lat": 25.0446089,
+    "lon": 121.5291829,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/5177809 (Nominatim: 華山1914文化創意產業園區)"
+  },
+  "FE-A-021": {
+    "lat": 21.9222406,
+    "lon": 120.7373466,
+    "precision": "venue",
+    "source": "OSM way 301659871 https://www.openstreetmap.org/way/301659871 (found via Nominatim q=貓鼻頭公園)"
+  },
+  "FE-A-022": {
+    "lat": 24.8489485,
+    "lon": 120.9298629,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/162974882 (Nominatim: 南寮漁港 新竹市 -> 南寮舊漁港)"
+  },
+  "FE-A-023": {
+    "lat": 22.6611753,
+    "lon": 120.5051355,
+    "precision": "venue",
+    "source": "OSM relation 13805207 https://www.openstreetmap.org/relation/13805207 (found via Nominatim q=屏菸1936文化基地 屏東); Wikidata Q118121943 agrees"
+  },
+  "FE-A-024": {
+    "lat": 22.6611753,
+    "lon": 120.5051355,
+    "precision": "venue",
+    "source": "OSM relation 13805207 https://www.openstreetmap.org/relation/13805207 (found via Nominatim q=屏菸1936文化基地 屏東); Wikidata Q118121943 agrees"
+  },
+  "FE-A-025": {
+    "lat": 25.0747347,
+    "lon": 121.5390028,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/11791159 (Nominatim: 大佳河濱公園 臺北市)"
+  },
+  "FE-B-001": {
+    "lat": 25.0747347,
+    "lon": 121.5390028,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/11791159 (Nominatim: 大佳河濱公園 臺北市)"
+  },
+  "FE-B-002": {
+    "lat": 25.0747347,
+    "lon": 121.5390028,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/11791159 (Nominatim: 大佳河濱公園 臺北市)"
+  },
+  "FE-B-003": {
+    "lat": 25.0747347,
+    "lon": 121.5390028,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/11791159 (Nominatim: 大佳河濱公園 臺北市)"
+  },
+  "FE-B-004": {
+    "lat": 24.9263239,
+    "lon": 121.1784064,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/339503485 (Nominatim: 埔心牧場; no OSM object named 埔心農場)"
+  },
+  "FE-B-005": {
+    "lat": 25.0713763,
+    "lon": 121.5218319,
+    "precision": "venue",
+    "source": "ambiguous main_venue (河濱公園與花博公園): chose 花博公園 as the named venue; https://www.openstreetmap.org/way/60793441 (Nominatim: 花博公園圓山園區 -> 圓山公園, part of 花博公園 per zh.wikipedia)"
+  },
+  "FE-B-006": {
+    "lat": 25.280485,
+    "lon": 121.52169,
+    "precision": "area",
+    "source": "OSM node 3521354509 下員坑, Shimen (the venue's address is No. 15 Xiayuankeng; no OSM object for Secret Island)"
+  },
+  "FE-B-007": {
+    "lat": 22.766313,
+    "lon": 121.158755,
+    "precision": "venue",
+    "source": "OSM way 253330922 (臺東森林公園); https://nominatim.openstreetmap.org/lookup?osm_ids=W253330922"
+  },
+  "FE-B-008": {
+    "lat": 25.0516338,
+    "lon": 121.5993892,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/12329376 (Nominatim: 臺北流行音樂中心)"
+  },
+  "FE-B-009": {
+    "lat": 25.0747347,
+    "lon": 121.5390028,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/11791159 (Nominatim: 大佳河濱公園 臺北市)"
+  },
+  "FE-B-010": {
+    "lat": 24.149888,
+    "lon": 120.663653,
+    "precision": "venue",
+    "source": "OSM way 544377823 (市民廣場 park); https://nominatim.openstreetmap.org/lookup?osm_ids=W544377823"
+  },
+  "FE-B-011": {
+    "lat": 25.029663,
+    "lon": 121.535226,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/1227733215 (Overpass: name=大安森林公園; WD Q114918)"
+  },
+  "FE-B-012": {
+    "lat": 22.865536,
+    "lon": 121.231521,
+    "precision": "venue",
+    "source": "OSM node 4221372891 (都蘭鼻 (venue since 2019)); https://nominatim.openstreetmap.org/lookup?osm_ids=N4221372891"
+  },
+  "FE-B-013": {
+    "lat": 22.766313,
+    "lon": 121.158755,
+    "precision": "venue",
+    "source": "OSM way 253330922 (臺東森林公園); https://nominatim.openstreetmap.org/lookup?osm_ids=W253330922"
+  },
+  "FE-B-014": {
+    "lat": 22.539279,
+    "lon": 120.587019,
+    "precision": "venue",
+    "source": "OSM way 353029894 https://www.openstreetmap.org/way/353029894 (Overpass name~四林平地森林, out center; 林後四林平地森林園區)"
+  },
+  "FE-B-015": {
+    "lat": 22.7259477,
+    "lon": 120.4069218,
+    "precision": "venue",
+    "source": "OSM way 221985416 https://www.openstreetmap.org/way/221985416 (found via Nominatim q=義守大學); campus polygon centroid; Wikidata Q2592553 agrees"
+  },
+  "FE-B-017": {
+    "lat": 24.158161,
+    "lon": 121.623374,
+    "precision": "area",
+    "source": "OSM relation 19464893 (太魯閣國家公園管理處, which sits on the 太魯閣臺地 terrace); https://nominatim.openstreetmap.org/lookup?osm_ids=R19464893"
+  },
+  "FE-B-018": {
+    "lat": 21.9414209,
+    "lon": 120.8071644,
+    "precision": "venue",
+    "source": "OSM way 305215461 https://www.openstreetmap.org/way/305215461 (found via Nominatim q=墾丁福華渡假飯店)"
+  },
+  "FE-B-019": {
+    "lat": 23.2117149,
+    "lon": 120.0873137,
+    "precision": "venue",
+    "source": "OSM node 1798499222 https://www.openstreetmap.org/node/1798499222 (found via Nominatim q=將軍漁港); 將軍漁港 marina node, 將軍區 Tainan"
+  },
+  "FE-B-020": {
+    "lat": 22.677469,
+    "lon": 120.493752,
+    "precision": "venue",
+    "source": "Wikidata Q17024899 P625 https://www.wikidata.org/wiki/Q17024899; 屏東縣立體育館 in 屏東公園 (zh Wikipedia); the festival lawn is beside the gym"
+  },
+  "FE-B-021": {
+    "lat": 23.972543,
+    "lon": 121.611311,
+    "precision": "area",
+    "source": "OSM way 450767247 (東大門夜市, the complex containing 東大門廣場); https://nominatim.openstreetmap.org/lookup?osm_ids=W450767247"
+  },
+  "FE-B-022": {
+    "lat": 22.83079,
+    "lon": 121.185573,
+    "precision": "venue",
+    "source": "OSM way 719043233 (杉原海水浴場); https://nominatim.openstreetmap.org/lookup?osm_ids=W719043233"
+  },
+  "FE-B-023": {
+    "lat": 23.657772,
+    "lon": 120.147175,
+    "precision": "area",
+    "source": "OSM way 9407111 (三條崙漁港 next to the Sanxialun beach, no beach object in OSM); https://nominatim.openstreetmap.org/lookup?osm_ids=W9407111"
+  },
+  "FE-B-024": {
+    "lat": 23.569276,
+    "lon": 119.562388,
+    "precision": "venue",
+    "source": "OSM relation 9532608 (觀音亭海濱公園 (Guanyinting recreation area)); https://nominatim.openstreetmap.org/lookup?osm_ids=R9532608"
+  },
+  "FE-B-025": {
+    "lat": 25.1467301,
+    "lon": 121.7864324,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/14240253 (Nominatim: 碧砂漁港)"
+  },
+  "FE-B-026": {
+    "lat": 25.0446089,
+    "lon": 121.5291829,
+    "precision": "venue",
+    "source": "main_venue lists 華山1914 plus other sites; chose 華山1914; https://www.openstreetmap.org/relation/5177809 (Nominatim: 華山1914文化創意產業園區)"
+  },
+  "FE-B-028": {
+    "lat": 23.941778,
+    "lon": 120.933036,
+    "precision": "area",
+    "source": "OSM node 4178266423 (紙寮坑 hamlet in 桃米里, Puli); https://nominatim.openstreetmap.org/lookup?osm_ids=N4178266423"
+  },
+  "FE-B-029": {
+    "lat": 24.9802091,
+    "lon": 121.5749593,
+    "precision": "venue",
+    "source": "campus point; https://www.openstreetmap.org/relation/2946719 (Nominatim: 國立政治大學 臺北市)"
+  },
+  "FE-B-030": {
+    "lat": 24.9684403,
+    "lon": 121.1915503,
+    "precision": "venue",
+    "source": "campus point; https://www.openstreetmap.org/relation/18727079 (Nominatim: 國立中央大學 桃園市)"
+  },
+  "FE-B-031": {
+    "lat": 25.0189029,
+    "lon": 121.5367206,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/191358132 (Nominatim: 博雅教學館 臺灣大學)"
+  },
+  "FE-B-032": {
+    "lat": 23.4510879,
+    "lon": 120.1352919,
+    "precision": "venue",
+    "source": "OSM node 1974491355 https://www.openstreetmap.org/node/1974491355 (found via Nominatim q=東石漁人碼頭)"
+  },
+  "FE-B-033": {
+    "lat": 23.4799138,
+    "lon": 120.4495943,
+    "precision": "area",
+    "source": "OSM way 243895146 https://www.openstreetmap.org/way/243895146 (found via Nominatim q=嘉義 中央噴水池); main_venue lists several city-centre sites (中央噴水池, 市政中心, 文化局音樂廳); used the first-listed 中央噴水池 as the city-centre point"
+  },
+  "FE-B-034": {
+    "lat": 24.9653531,
+    "lon": 121.224926,
+    "precision": "area",
+    "source": "main_venue only names 中壢; https://www.openstreetmap.org/relation/1526714 (Nominatim: 中壢區 桃園市)"
+  },
+  "FE-B-035": {
+    "lat": 22.6229194,
+    "lon": 120.3423978,
+    "precision": "venue",
+    "source": "OSM way 203360692 https://www.openstreetmap.org/way/203360692 (found via Nominatim q=衛武營國家藝術文化中心); Wikidata Q14779193 is about 0.4 km away"
+  },
+  "FE-B-036": {
+    "lat": 22.9921516,
+    "lon": 120.2059575,
+    "precision": "area",
+    "source": "OSM relation 2162125 https://www.openstreetmap.org/relation/2162125 (found via Nominatim q=中西區 臺南市); main_venue is 'Tainan urban area, many venues'; centre of the 中西區 admin boundary (historic core)"
+  },
+  "FE-B-037": {
+    "lat": 25.0370518,
+    "lon": 121.5192521,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/1052759775 (Nominatim: 國家音樂廳 臺北)"
+  },
+  "FE-B-038": {
+    "lat": 22.0055654,
+    "lon": 120.7432683,
+    "precision": "venue",
+    "source": "OSM way 489038174 https://www.openstreetmap.org/way/489038174 (found via Nominatim q=西門 恆春鎮); 恆春古城 West Gate (西門); the West Gate Plaza is beside it"
+  },
+  "FE-G-001": {
+    "lat": 23.0297208,
+    "lon": 120.3409163,
+    "precision": "venue",
+    "source": "OSM relation 2877982 https://www.openstreetmap.org/relation/2877982 (found via Nominatim q=虎頭埤 新化); 虎頭埤風景區; Wikidata Q15911078 agrees"
+  },
+  "FE-G-002": {
+    "lat": 22.8878155,
+    "lon": 120.481109,
+    "precision": "venue",
+    "source": "OSM way 224101541 https://www.openstreetmap.org/way/224101541 (found via Nominatim q=旗山體育場); 高雄市立旗山體育場"
+  },
+  "FE-G-003": {
+    "lat": 24.7989889,
+    "lon": 120.9784081,
+    "precision": "venue",
+    "source": "main_venue lists several sites; chose the 2026 venue 孔廟前廣場; https://www.openstreetmap.org/way/257131834 (Nominatim: 孔廟 新竹市 -> 孔廟廣場)"
+  },
+  "FE-G-004": {
+    "lat": 23.0040358,
+    "lon": 120.2082679,
+    "precision": "venue",
+    "source": "OSM way 212324250 https://www.openstreetmap.org/way/212324250 (found via Nominatim q=321巷藝術聚落); ambiguous main_venue (321巷 and 臺南文創園區 in 2018, 海安路 in 2019); chose the first-listed 321巷藝術聚落 (the 文創園區 is about 0.7 km away)"
+  },
+  "FE-G-005": {
+    "lat": 23.826493,
+    "lon": 120.784881,
+    "precision": "area",
+    "source": "OSM way 197021857 (集集車站, latest edition (2016) was near Jiji station; 2015 Puli edition not used); https://nominatim.openstreetmap.org/lookup?osm_ids=W197021857"
+  },
+  "FE-G-006": {
+    "lat": 25.0516338,
+    "lon": 121.5993892,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/12329376 (Nominatim: 臺北流行音樂中心)"
+  },
+  "FE-G-007": {
+    "lat": 25.0109509,
+    "lon": 121.5287127,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/302249040 (Nominatim: 公館水岸廣場)"
+  },
+  "FE-G-008": {
+    "lat": 25.0141496,
+    "lon": 121.4970403,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/528943203 (Nominatim: 華中露營場)"
+  },
+  "FE-G-009": {
+    "lat": 24.9334342,
+    "lon": 121.5405806,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/503800581 (Nominatim: 文山農場 新店)"
+  },
+  "FE-G-010": {
+    "lat": 25.0413566,
+    "lon": 121.449367,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/225901789 (Nominatim: 新莊運動公園)"
+  },
+  "FE-G-011": {
+    "lat": 24.9672344,
+    "lon": 121.4467925,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/5121700733 (Nominatim: 土城彈藥庫)"
+  },
+  "FE-G-012": {
+    "lat": 24.199731,
+    "lon": 120.684085,
+    "precision": "venue",
+    "source": "OSM relation 9106109 (臺中市洲際棒球場); https://nominatim.openstreetmap.org/lookup?osm_ids=R9106109"
+  },
+  "FE-G-013": {
+    "lat": 24.111594,
+    "lon": 120.623382,
+    "precision": "venue",
+    "source": "OSM way 353385675 (烏日啤酒廠); https://nominatim.openstreetmap.org/lookup?osm_ids=W353385675"
+  },
+  "FE-G-014": {
+    "lat": 24.323518,
+    "lon": 120.695946,
+    "precision": "venue",
+    "source": "OSM way 301730802 (麗寶樂園渡假村 resort polygon centroid); https://nominatim.openstreetmap.org/lookup?osm_ids=W301730802"
+  },
+  "FE-G-015": {
+    "lat": 24.136728,
+    "lon": 120.685119,
+    "precision": "venue",
+    "source": "OSM way 1149428950 (臺中驛鐵道文化園區); https://nominatim.openstreetmap.org/lookup?osm_ids=W1149428950"
+  },
+  "FE-G-016": {
+    "lat": 24.196082,
+    "lon": 120.650438,
+    "precision": "venue",
+    "source": "OSM relation 7139001 (臺中中央公園 (Shuinan central park)); https://nominatim.openstreetmap.org/lookup?osm_ids=R7139001"
+  },
+  "FE-G-017": {
+    "lat": 22.619526,
+    "lon": 120.2816179,
+    "precision": "venue",
+    "source": "OSM relation 6650290 https://www.openstreetmap.org/relation/6650290 (found via Nominatim q=駁二藝術特區 高雄); Wikidata Q10566573 agrees"
+  },
+  "FE-G-018": {
+    "lat": 22.5950454,
+    "lon": 120.3069875,
+    "precision": "venue",
+    "source": "OSM way 205030322 https://www.openstreetmap.org/way/205030322 (found via Nominatim q=夢時代購物中心); mall footprint centroid; the plaza in front of the mall is part of the same site, about 100-150 m away"
+  },
+  "FE-G-019": {
+    "lat": 22.5950454,
+    "lon": 120.3069875,
+    "precision": "venue",
+    "source": "OSM way 205030322 https://www.openstreetmap.org/way/205030322 (found via Nominatim q=夢時代購物中心); mall footprint centroid; the plaza in front of the mall is part of the same site, about 100-150 m away"
+  },
+  "FE-G-020": {
+    "lat": 24.810147,
+    "lon": 120.977632,
+    "precision": "venue",
+    "source": "2018 edition at 新竹巨城購物中心; https://www.wikidata.org/wiki/Q10846609 (P625, Big City遠東巨城購物中心)"
+  },
+  "FE-G-021": {
+    "lat": 25.0174741,
+    "lon": 121.2994879,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/256114883 (Nominatim: 桃園藝文廣場)"
+  },
+  "FE-G-022": {
+    "lat": 25.1174502,
+    "lon": 121.2420139,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/126868456 (Nominatim: 竹圍漁港 桃園)"
+  },
+  "FE-G-023": {
+    "lat": 25.0456162,
+    "lon": 121.0750995,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/1052601117 (Nominatim: 觀音濱海遊憩區 桃園)"
+  },
+  "FE-G-024": {
+    "lat": 24.8644104,
+    "lon": 120.939752,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/324634419 (Nominatim: 竹北新月沙灣)"
+  },
+  "FE-G-025": {
+    "lat": 23.556847,
+    "lon": 119.640246,
+    "precision": "venue",
+    "source": "OSM way 418983725 (隘門沙灘); https://nominatim.openstreetmap.org/lookup?osm_ids=W418983725"
+  },
+  "FE-G-026": {
+    "lat": 23.568531,
+    "lon": 120.305289,
+    "precision": "venue",
+    "source": "OSM way 201120267 (媽祖文化大樓); https://nominatim.openstreetmap.org/lookup?osm_ids=W201120267"
+  },
+  "FE-G-027": {
+    "lat": 25.0416208,
+    "lon": 121.5150373,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/4638980 (Nominatim: 二二八和平公園)"
+  },
+  "FE-G-028": {
+    "lat": 25.0506985,
+    "lon": 121.5501221,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/244001544 (Nominatim: 臺北小巨蛋)"
+  },
+  "FE-G-029": {
+    "lat": 25.0516338,
+    "lon": 121.5993892,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/12329376 (Nominatim: 臺北流行音樂中心)"
+  },
+  "FE-G-030": {
+    "lat": 25.0516338,
+    "lon": 121.5993892,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/12329376 (Nominatim: 臺北流行音樂中心)"
+  },
+  "FE-G-031": {
+    "lat": 24.061076,
+    "lon": 120.435717,
+    "precision": "venue",
+    "source": "OSM way 171896027 (鹿港鎮立運動場); https://nominatim.openstreetmap.org/lookup?osm_ids=W171896027"
+  },
+  "FE-G-032": {
+    "lat": 24.603481,
+    "lon": 120.730376,
+    "precision": "venue",
+    "source": "OSM way 323564299 (半天寮休閒文化園區(好望角)); https://nominatim.openstreetmap.org/lookup?osm_ids=W323564299"
+  },
+  "FE-G-033": {
+    "lat": 24.146029,
+    "lon": 120.645691,
+    "precision": "venue",
+    "source": "OSM way 254001334 (圓滿戶外劇場); https://nominatim.openstreetmap.org/lookup?osm_ids=W254001334"
+  },
+  "FE-G-034": {
+    "lat": 25.143683,
+    "lon": 121.792648,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/543183971 (Overpass: name=八斗子漁港; WD Q10892194)"
+  },
+  "FE-G-035": {
+    "lat": 25.0362093,
+    "lon": 121.5138031,
+    "precision": "venue",
+    "source": "campus point; https://www.openstreetmap.org/relation/4793842 (Nominatim: 臺北市立大學 博愛校區)"
+  },
+  "FE-G-036": {
+    "lat": 24.9684403,
+    "lon": 121.1915503,
+    "precision": "venue",
+    "source": "campus point; https://www.openstreetmap.org/relation/18727079 (Nominatim: 國立中央大學 桃園市)"
+  },
+  "FE-G-037": {
+    "lat": 24.968639,
+    "lon": 121.266384,
+    "precision": "venue",
+    "source": "campus point (no separate OSM object for 二館壘球場); https://www.openstreetmap.org/relation/20216092 (Overpass: name=元智大學; WD Q8060057)"
+  },
+  "FE-G-038": {
+    "lat": 25.0597821,
+    "lon": 121.4494133,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/node/13813343526 (Nominatim: Zepp New Taipei; WD Q115804317 agrees)"
+  },
+  "FE-U-001": {
+    "lat": 25.0252486,
+    "lon": 121.5614621,
+    "precision": "venue",
+    "source": "campus point; https://www.openstreetmap.org/relation/6724277 (Nominatim: 臺北醫學大學, campus holding the gymnasium)"
+  },
+  "FE-U-101": {
+    "lat": 24.7867677,
+    "lon": 120.9972441,
+    "precision": "venue",
+    "source": "campus point (光復校區); https://www.openstreetmap.org/relation/3605537 (Nominatim: 國立陽明交通大學 新竹市, 光復校區)"
+  },
+  "FE-U-102": {
+    "lat": 24.120844,
+    "lon": 120.675714,
+    "precision": "venue",
+    "source": "OSM relation 6277679 (國立中興大學); https://nominatim.openstreetmap.org/lookup?osm_ids=R6277679"
+  },
+  "FE-U-103": {
+    "lat": 25.0242481,
+    "lon": 121.2183985,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/185227330 (Nominatim: 桃園陽光劇場 大園)"
+  },
+  "FE-U-104": {
+    "lat": 25.0713763,
+    "lon": 121.5218319,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/way/60793441 (Nominatim: 花博公園圓山園區 -> 圓山公園, part of 花博公園 per zh.wikipedia)"
+  },
+  "FE-U-105": {
+    "lat": 25.0516338,
+    "lon": 121.5993892,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/12329376 (Nominatim: 臺北流行音樂中心)"
+  },
+  "FE-U-106": {
+    "lat": 25.0516338,
+    "lon": 121.5993892,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/12329376 (Nominatim: 臺北流行音樂中心)"
+  },
+  "FE-U-107": {
+    "lat": 22.9942,
+    "lon": 120.206,
+    "precision": "venue",
+    "source": "Wikidata Q5811253 P625 https://www.wikidata.org/wiki/Q5811253; 吳園 (Wu Garden), 中西區"
+  },
+  "FE-U-108": {
+    "lat": 24.111594,
+    "lon": 120.623382,
+    "precision": "venue",
+    "source": "OSM way 353385675 (烏日啤酒廠); https://nominatim.openstreetmap.org/lookup?osm_ids=W353385675"
+  },
+  "FE-U-109": {
+    "lat": 24.138288,
+    "lon": 120.681895,
+    "precision": "area",
+    "source": "OSM way 610888607 (繼光街 segment between 民族路 and 中山路); https://nominatim.openstreetmap.org/lookup?osm_ids=W610888607"
+  },
+  "FE-U-201": {
+    "lat": 24.137767,
+    "lon": 120.692216,
+    "precision": "venue",
+    "source": "OSM way 405953516 (帝國製糖廠臺中營業所); https://nominatim.openstreetmap.org/lookup?osm_ids=W405953516"
+  },
+  "FE-U-202": {
+    "lat": 23.4863323,
+    "lon": 120.4593551,
+    "precision": "venue",
+    "source": "OSM way 281043334 https://www.openstreetmap.org/way/281043334 (found via Nominatim q=嘉義市 獄政博物館); 嘉義舊監獄 (Wikidata Q10924158 agrees); the 宿舍群 is part of the same old-prison precinct but has no separate OSM or Wikidata object"
+  },
+  "FE-U-203": {
+    "lat": 22.9875855,
+    "lon": 120.1595318,
+    "precision": "venue",
+    "source": "OSM relation 2138696 https://www.openstreetmap.org/relation/2138696 (found via Nominatim q=億載金城); Wikidata Q697518 (二鯤鯓砲臺) agrees"
+  },
+  "FE-U-204": {
+    "lat": 23.933004,
+    "lon": 120.906639,
+    "precision": "venue",
+    "source": "OSM way 292500703 (顏氏牧場); https://nominatim.openstreetmap.org/lookup?osm_ids=W292500703"
+  },
+  "FE-U-205": {
+    "lat": 22.0909264,
+    "lon": 120.7152019,
+    "precision": "venue",
+    "source": "OSM way 219490208 https://www.openstreetmap.org/way/219490208 (found via Nominatim q=海口港 車城); 海口港 harbour water body; Wikidata Q124457449 (海口漁港) agrees"
+  },
+  "FE-U-206": {
+    "lat": 23.897266,
+    "lon": 121.542001,
+    "precision": "venue",
+    "source": "OSM way 194973650 (圖書館前草地 at NDHU); https://nominatim.openstreetmap.org/lookup?osm_ids=W194973650"
+  },
+  "FE-U-207": {
+    "lat": 25.0747347,
+    "lon": 121.5390028,
+    "precision": "venue",
+    "source": "https://www.openstreetmap.org/relation/11791159 (Nominatim: 大佳河濱公園 臺北市)"
+  },
+  "FE-U-208": {
+    "lat": 21.9447311,
+    "lon": 120.7964159,
+    "precision": "area",
+    "source": "OSM way 484637579 https://www.openstreetmap.org/way/484637579 (found via Nominatim q=大灣 恆春鎮); car park on Dawan Rd; no OSM or Wikidata object exists for 墾丁大灣遊憩區 itself, so this is a point inside the Dawan area"
+  },
+  "FE-U-301": {
+    "lat": 24.1502966,
+    "lon": 120.6832861,
+    "precision": "venue",
+    "source": "Nominatim: 國立臺中科技大學三民校區 (OSM relation 6964189), https://www.openstreetmap.org/relation/6964189"
+  },
+  "FE-U-302": {
+    "lat": 21.9447311,
+    "lon": 120.7964159,
+    "precision": "area",
+    "source": "same Daiwan Bay (墾丁大灣) point as FE-A-018 in data/festival_coords.json; the pre-event is held on the 大灣草地 there. Original: OSM way 484637579 https://www.openstreetmap.org/way/484637579 (found via Nominatim q=大灣 恆春鎮); car park on Dawan Rd; no OSM or Wikidata object exists for 墾丁大灣遊憩區 itself, so this is a point inside the Dawan area"
+  },
+  "FE-U-303": {
+    "lat": 25.0446089,
+    "lon": 121.5291829,
+    "precision": "venue",
+    "source": "Nominatim: 華山文創園區 (OSM relation 5177809), https://www.openstreetmap.org/relation/5177809; 華山劇場 is inside the park"
+  },
+  "FE-U-304": {
+    "lat": 21.9779377,
+    "lon": 120.7545349,
+    "precision": "area",
+    "source": "Nominatim: Yellow House, 南灣路862巷, 恆春鎮 (OSM node 5621022322), https://www.openstreetmap.org/node/5621022322; used as the 南灣 area point because the venue changed every edition (the 2023 edition was held here)"
+  },
+  "FE-U-305": {
+    "lat": 25.0516338,
+    "lon": 121.5993892,
+    "precision": "venue",
+    "source": "Nominatim: 臺北流行音樂中心 (OSM relation 12329376), https://www.openstreetmap.org/relation/12329376"
+  },
+  "FE-U-306": {
+    "lat": 25.0416208,
+    "lon": 121.5150373,
+    "precision": "venue",
+    "source": "Nominatim: 二二八和平公園 (OSM relation 4638980), https://www.openstreetmap.org/relation/4638980; the main stage is the open-air music stage inside the park"
+  },
+  "FE-U-307": {
+    "lat": 23.5692756,
+    "lon": 119.5623884,
+    "precision": "venue",
+    "source": "Nominatim: 觀音亭海濱公園, 馬公市 (OSM relation 9532608), https://www.openstreetmap.org/relation/9532608; 馬公觀音亭園區 is the main fireworks venue"
+  }
+}

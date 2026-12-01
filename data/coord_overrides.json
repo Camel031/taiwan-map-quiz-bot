@@ -1,0 +1,12 @@
+{
+  "國立陽明交通大學": {"lat": 24.78932, "lon": 121.00052, "source": "OpenStreetMap Nominatim, 陽明交通大學(大學路), Hsinchu main campus"},
+  "開南大學": {"lat": 25.01209, "lon": 121.26863, "source": "OpenStreetMap Nominatim, 開南大學 (university)"},
+  "華夏科技大學": {"lat": 24.98067, "lon": 121.50765, "source": "OpenStreetMap Nominatim, 華夏科技大學 on 工專路"},
+  "仁德醫護管理專科學校": {"lat": 24.62156, "lon": 120.78069, "source": "Wikidata Q10883814"},
+  "聖母醫護管理專科學校": {"lat": 24.665, "lon": 121.70343, "source": "Wikidata Q15940101"},
+  "崇仁醫護管理專科學校": {"lat": 23.6191, "lon": 120.45857, "source": "OpenStreetMap way 天主教崇仁醫專大林校區 (Wikidata Q11052618 points outside 嘉義縣)"},
+  "真理大學": {"lat": 25.17707, "lon": 121.43523, "source": "OpenStreetMap Nominatim, 真理大學 淡水 (Wikidata points to the 麻豆 campus)"},
+  "中國醫藥大學": {"lat": 24.15642, "lon": 120.67976, "source": "OpenStreetMap Nominatim, 中國醫藥大學 學士路 campus (Wikidata point is outside 臺中市)"},
+  "中國科技大學": {"lat": 24.99818, "lon": 121.55479, "source": "OpenStreetMap Nominatim, 中國科技大學 文山 (Wikidata points to the 新竹 campus)"},
+  "中華科技大學": {"lat": 25.0323, "lon": 121.61012, "source": "OpenStreetMap Nominatim, 中華科技大學 南港 (Wikidata points to the 雲林 campus)"}
+}

@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全台音樂祭</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Chiron+GoRound+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  /*
+   * Visual idea: a festival-goer's wristband collection at night. The map is the
+   * festival site under stage lights; every festival found adds a woven fabric
+   * band to the rack. Ended festivals get a faded band stamped with the last
+   * edition, Bonus festivals a foil band.
+   */
+  :root {
+    --night: #121019;
+    --panel: #1c1928;
+    --card: #26223a;
+    --line: #34304a;
+    --line-strong: #4a4463;
+    --ink: #f4f1ea;
+    --ink-soft: #aaa4c2;
+    --sea: #0d1624;
+    --sea-glow: #1f3152;
+    --land: #232036;
+    --border: #3e3858;
+    --pending: #d9d4f2;
+    --lime: #b8f34a;
+    --pink: #ff6fa5;
+    --cyan: #57d3ff;
+    --gold: #ffcc3d;
+    --ended: #7d7891;
+    /* Signage display face for numbers and Latin tags; rounded gothic for Chinese. */
+    --display: "Bungee", "Chiron GoRound TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    --round: "Chiron GoRound TC", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: var(--night);
+    color: var(--ink);
+    font-family: var(--round);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  button, input { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+
+  /* ---------- layout: rack | map | gate over board ---------- */
+  .app {
+    height: 100%;
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr) 340px;
+    grid-template-rows: auto minmax(0, 1fr);
+    grid-template-areas:
+      "rack stage gate"
+      "rack stage board";
+    gap: 14px;
+    padding: 14px;
+  }
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    min-width: 0;
+  }
+  .gate { grid-area: gate; padding: 16px 18px 14px; }
+  .stage { grid-area: stage; }
+  .rack { grid-area: rack; }
+  .board { grid-area: board; }
+
+  /* ---------- gate: title, counters, answer box ---------- */
+  .eyebrow { margin: 0 0 4px; }
+  .eyebrow span {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    padding: 1px 10px 1px 12px;
+    border-radius: 4px;
+    color: var(--night);
+    background-color: var(--pink);
+    background-image: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.16) 0 2px, transparent 2px 4px);
+  }
+  h1 {
+    margin: 0;
+    font-weight: 900;
+    font-size: 30px;
+    line-height: 1.2;
+    letter-spacing: 0.06em;
+  }
+  .sub { margin: 4px 0 0; font-size: 13px; color: var(--ink-soft); }
+
+  .stats {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 14px 0 8px;
+  }
+  .stat { margin: 0; }
+  .stat dt { font-size: 12px; color: var(--ink-soft); }
+  .stat dd {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 24px;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .stat-main dd { font-size: 34px; color: var(--lime); }
+  .stat-main .of { font-size: 18px; color: var(--ink-soft); margin-left: 2px; }
+  #bonusCount { color: var(--gold); }
+  .meter { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; }
+  .meter span { display: block; height: 100%; width: 0; background: var(--lime); transition: width 0.4s ease-out; }
+  .meter-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; margin: 6px 0 0; font-size: 13px; color: var(--ink-soft); }
+  .status { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); font-weight: 700; }
+  .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--ink-soft); }
+  .status.on::before { background: var(--lime); }
+  .status.off::before { background: var(--pink); }
+
+  form { display: flex; gap: 8px; margin-top: 14px; }
+  #guessInput {
+    flex: 1;
+    min-width: 0;
+    font-size: 18px;
+    padding: 9px 14px;
+    border: 1.5px solid var(--line-strong);
+    border-radius: 999px;
+    background: var(--night);
+  }
+  #guessInput::placeholder { color: #7f7999; }
+  #guessInput:focus { outline: none; border-color: var(--lime); box-shadow: 0 0 0 3px rgba(184, 243, 74, 0.25); }
+  #guessInput:disabled { opacity: 0.5; }
+  #guessInput.shake { animation: shake 0.3s; }
+  @keyframes shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+  .btn {
+    border: 1.5px solid var(--line-strong);
+    background: transparent;
+    color: var(--ink);
+    font-weight: 700;
+    padding: 9px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .btn-go, .btn-solid { background: var(--lime); border-color: var(--lime); color: var(--night); }
+  .btn:disabled { opacity: 0.4; cursor: default; }
+  .feedback { min-height: 1.5em; margin-top: 8px; font-size: 15px; font-weight: 700; overflow-wrap: anywhere; }
+  .feedback.ok { color: var(--lime); }
+  .feedback.bonus { color: var(--gold); }
+  .feedback.no { color: var(--pink); }
+  .help { margin: 4px 0 0; font-size: 13px; color: var(--ink-soft); line-height: 1.6; }
+  kbd { font: inherit; font-size: 12px; border: 1px solid var(--line-strong); border-radius: 4px; padding: 0 5px; color: var(--ink); }
+
+  /* ---------- stage: the map ---------- */
+  .stage { position: relative; overflow: hidden; display: flex; flex-direction: column; }
+  .map-wrap {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+    background: radial-gradient(120% 70% at 50% -12%, var(--sea-glow) 0%, var(--sea) 62%);
+  }
+  #map { width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+  #map:active { cursor: grabbing; }
+  .county { fill: var(--land); stroke: var(--border); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .dot { fill: var(--land); stroke: var(--pending); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
+  .dot.pending { cursor: pointer; }
+  .dot.hinted { stroke: var(--cyan); }
+  .dot.selected { stroke: var(--cyan); stroke-width: 3px; animation: blink 1.1s ease-in-out infinite; }
+  @keyframes blink { 50% { stroke-opacity: 0.35; } }
+  .dot:focus { outline: none; }
+  .dot:focus-visible { stroke: var(--cyan); stroke-width: 3.5px; }
+  .dot.found { stroke: var(--night); stroke-width: 1.2px; }
+  .dot.found.active { fill: var(--lime); }
+  .dot.found.ended { fill: var(--ended); stroke: #e1ddf0; stroke-dasharray: 2 1.6; }
+  .dot.found.bonus { fill: var(--gold); }
+  .dot.found.bonus.ended { fill: #b59f55; }
+  .dot.revealed { fill: transparent; stroke: var(--pink); stroke-dasharray: 2 2; }
+  .dot.revealed.bonus { stroke: var(--gold); }
+  .dot.unseen { display: none; }
+  .ripple { fill: none; stroke: var(--lime); vector-effect: non-scaling-stroke; pointer-events: none; }
+  .ripple.bonus { stroke: var(--gold); }
+  .label {
+    font-family: var(--round);
+    font-weight: 700;
+    fill: var(--ink);
+    paint-order: stroke;
+    stroke: var(--night);
+    stroke-linejoin: round;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  .label.show { opacity: 1; }
+  .label.revealed { fill: #ffa9c9; font-weight: 400; }
+  .label.crowded { opacity: 0; }
+
+  .zoom {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .zoom button {
+    width: 38px;
+    height: 38px;
+    border: 1px solid var(--line-strong);
+    border-radius: 50%;
+    background: rgba(28, 25, 40, 0.9);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  /* Under the map rather than over it, so the legend and the region buttons never cover a dot. */
+  .map-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 14px;
+    padding: 8px 12px;
+    border-top: 1px solid var(--line);
+  }
+  .legend {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 14px;
+    font-size: 12.5px;
+    color: var(--ink-soft);
+  }
+  .key { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+  .key.pending { background: var(--land); border: 1.5px solid var(--pending); }
+  .key.active { background: var(--lime); }
+  .key.ended { background: var(--ended); border: 1.5px dashed #e1ddf0; }
+  .key.bonus {
+    width: 12px;
+    height: 12px;
+    border-radius: 0;
+    background: var(--gold);
+    clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  }
+  .regions { display: flex; flex-wrap: wrap; gap: 6px; }
+  .regions button {
+    border: 1px solid var(--line-strong);
+    background: transparent;
+    border-radius: 999px;
+    padding: 4px 13px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  .regions button[aria-pressed="true"] { background: var(--pink); border-color: var(--pink); color: var(--night); font-weight: 700; }
+
+  /*
+   * The band that drops in on every correct answer. Top left is open sea north of
+   * Penghu, so it does not cover Taipei.
+   */
+  .toast {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 3;
+    width: min(400px, calc(100% - 28px));
+    transform: translateY(-28px) rotate(-4deg);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.45s cubic-bezier(0.2, 1.5, 0.4, 1);
+  }
+  .toast.show { opacity: 1; transform: translateY(0) rotate(-1.2deg); }
+  .toast .band { height: 66px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5); }
+  .toast .band-name { font-size: 24px; }
+  .toast .band-meta { font-size: 13px; }
+  .toast-gain { font-family: var(--display); font-size: 14px; }
+  .toast-who { margin-top: 6px; text-align: center; font-size: 14px; font-weight: 700; text-shadow: 0 1px 3px #000; }
+
+  .tip {
+    position: absolute;
+    z-index: 5;
+    pointer-events: none;
+    background: var(--ink);
+    color: var(--night);
+    font-size: 13px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    white-space: nowrap;
+    transform: translate(-50%, calc(-100% - 12px));
+    display: none;
+  }
+  .tip.show { display: block; }
+  .tip small { display: block; color: #4d4863; font-size: 12px; }
+
+  .hint-card {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 4;
+    width: min(290px, calc(100% - 16px));
+    padding: 10px 12px 10px 14px;
+    background: var(--card);
+    border: 1.5px solid var(--cyan);
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+  }
+  .hint-card::after {
+    content: "";
+    position: absolute;
+    left: var(--arrow-x, 50%);
+    bottom: -7px;
+    width: 12px;
+    height: 12px;
+    background: var(--card);
+    border-right: 1.5px solid var(--cyan);
+    border-bottom: 1.5px solid var(--cyan);
+    transform: translateX(-50%) rotate(45deg);
+  }
+  .hint-card.below::after { top: -7px; bottom: auto; transform: translateX(-50%) rotate(225deg); }
+  .hint-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .hint-title { font-weight: 900; color: var(--cyan); }
+  .hint-step { font-family: var(--display); font-size: 12px; color: var(--ink-soft); }
+  .hint-close {
+    margin-left: auto;
+    border: 1px solid var(--line-strong);
+    background: transparent;
+    border-radius: 999px;
+    padding: 1px 10px;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  .hint-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+  .hint-list li { display: grid; }
+  .hint-list li.fresh { animation: hintIn 0.3s ease-out; }
+  @keyframes hintIn { from { opacity: 0; transform: translateY(4px); } }
+  .hint-list .k { font-size: 12px; color: var(--ink-soft); }
+  .hint-list .v { font-size: 15px; font-weight: 700; overflow-wrap: anywhere; }
+  .hint-list .v.mask { font-size: 20px; font-weight: 900; letter-spacing: 0.12em; line-height: 1.3; }
+  .hint-foot { margin: 8px 0 0; font-size: 12px; color: var(--ink-soft); }
+
+  .map-status {
+    position: absolute;
+    inset: 0;
+    z-index: 6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 24px;
+    color: var(--ink-soft);
+    background: var(--sea);
+  }
+  .map-status.error { color: var(--pink); }
+
+  /* ---------- rack: the wristband collection ---------- */
+  .rack { display: flex; flex-direction: column; min-height: 0; padding: 14px 0 0; }
+  .rack-head { display: flex; align-items: baseline; gap: 10px; padding: 0 18px; }
+  .rack h2, .board h2 { margin: 0; font-size: 18px; font-weight: 900; letter-spacing: 0.06em; }
+  .rack-count { margin-left: auto; font-family: var(--display); font-size: 20px; color: var(--lime); }
+  .rack-summary { margin: 2px 0 10px; padding: 0 18px; font-size: 13px; color: var(--ink-soft); }
+  .rack-body { flex: 1; min-height: 0; overflow-y: auto; padding: 4px 16px 16px; }
+  .bands { position: relative; list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+  .bands:empty::before { display: none; }
+  /* The display pole the bands are slid onto; it shows in the gaps between them. */
+  .bands::before {
+    content: "";
+    position: absolute;
+    top: -4px;
+    bottom: -4px;
+    left: 50%;
+    width: 46px;
+    transform: translateX(-50%);
+    border-radius: 23px;
+    background: linear-gradient(90deg, #2b2840, #6c6787 42%, #3a3652 70%, #24213a);
+    pointer-events: none;
+  }
+  .bands .band:nth-child(3n + 1) { --tilt: -0.8deg; }
+  .bands .band:nth-child(3n + 2) { --tilt: 0.7deg; }
+  .bands .band:nth-child(3n) { --tilt: -0.2deg; }
+  .bands .band.latest { animation: bandIn 0.45s cubic-bezier(0.2, 1.4, 0.4, 1); }
+  @keyframes bandIn { from { opacity: 0; transform: translateY(-16px) rotate(-4deg) scale(1.05); } }
+  .rack-empty {
+    position: relative;
+    margin: 6px 0 0;
+    padding: 14px 16px;
+    border: 1.5px dashed var(--line-strong);
+    border-radius: 8px;
+    background: var(--panel);
+    font-size: 13px;
+    color: var(--ink-soft);
+    text-align: center;
+  }
+
+  /* One woven band. Colour comes from the genre; ended and Bonus bands override it. */
+  .band {
+    --band-base: #6b6152;
+    --band-ink: #ffffff;
+    position: relative;
+    display: flex;
+    height: 48px;
+    border-radius: 7px;
+    transform: rotate(var(--tilt, 0deg));
+    box-shadow: 0 2px 0 rgba(0, 0, 0, 0.35);
+  }
+  .g-rock { --band-base: #c22f2a; }
+  .g-indie { --band-base: #1d7658; }
+  .g-electronic { --band-base: #5a3fd6; }
+  .g-jazz { --band-base: #1f4e9c; }
+  .g-indigenous { --band-base: #a24f1b; }
+  .g-pop { --band-base: #bd2d6b; }
+  .g-hiphop { --band-base: #f2c230; --band-ink: #241a00; }
+  .g-mixed { --band-base: #0b7590; }
+  .g-other { --band-base: #6b6152; }
+  .band-fabric {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 38px 0 14px;
+    border-radius: inherit;
+    color: var(--band-ink);
+    background-color: var(--band-base);
+    background-image:
+      linear-gradient(90deg, rgba(0, 0, 0, 0.34), transparent 13%, transparent 87%, rgba(0, 0, 0, 0.34)),
+      repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.08) 0 2px, transparent 2px 4px),
+      repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.12) 0 1px, transparent 1px 3px);
+    overflow: hidden;
+  }
+  /* stitching along both edges */
+  .band-fabric::before {
+    content: "";
+    position: absolute;
+    left: 6px;
+    right: 6px;
+    top: 4px;
+    bottom: 4px;
+    border-top: 1px dashed rgba(255, 255, 255, 0.4);
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.4);
+    pointer-events: none;
+  }
+  .band-name {
+    font-weight: 900;
+    font-size: 15px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .band-meta { display: flex; align-items: center; gap: 7px; min-width: 0; font-size: 11.5px; line-height: 1.4; white-space: nowrap; }
+  .band-year { flex: none; font-family: var(--display); letter-spacing: 0.04em; }
+  .band-who { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; opacity: 0.85; }
+  .band-tag {
+    flex: none;
+    font-family: var(--display);
+    font-size: 10px;
+    letter-spacing: 0.06em;
+    padding: 0 5px;
+    border-radius: 3px;
+    background: var(--night);
+    color: var(--gold);
+  }
+  .band-stamp {
+    flex: none;
+    margin-left: auto;
+    padding: 0 5px;
+    border: 1.5px solid #ffd6c9;
+    border-radius: 3px;
+    color: #ffe2d8;
+    background: rgba(18, 16, 25, 0.45);
+    font-weight: 700;
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+    transform: rotate(-6deg);
+  }
+  .band-clasp {
+    position: absolute;
+    right: 11px;
+    top: 50%;
+    width: 15px;
+    height: 32px;
+    transform: translateY(-50%);
+    border-radius: 4px;
+    background: linear-gradient(90deg, #8d8aa0, #ecebf3 45%, #8d8aa0);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  }
+  .band-clasp::after {
+    content: "";
+    position: absolute;
+    left: 3px;
+    right: 3px;
+    top: 50%;
+    height: 2px;
+    margin-top: -1px;
+    background: rgba(0, 0, 0, 0.35);
+  }
+  /* Ended: the colour washes out and the last edition is stamped on. */
+  .band.ended .band-fabric {
+    color: #f0edf7;
+    background-color: #5a5568;
+    background-color: color-mix(in srgb, var(--band-base) 22%, #534e61);
+  }
+  /* Bonus: holographic foil with a gold edge. */
+  .band.bonus { box-shadow: 0 0 0 2px var(--gold), 0 0 14px rgba(255, 204, 61, 0.35); }
+  .band.bonus .band-fabric {
+    color: #241a00;
+    background-color: #f1d36b;
+    background-image:
+      linear-gradient(90deg, rgba(0, 0, 0, 0.22), transparent 13%, transparent 87%, rgba(0, 0, 0, 0.22)),
+      repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.18) 0 2px, transparent 2px 4px),
+      linear-gradient(115deg, #f6d66f 0%, #f9a8d4 28%, #a5e8ff 52%, #fff0a6 76%, #f6d66f 100%);
+  }
+  .band.bonus .band-fabric::before { border-color: rgba(36, 26, 0, 0.35); }
+  .band.bonus.ended .band-fabric {
+    background-image:
+      linear-gradient(90deg, rgba(0, 0, 0, 0.22), transparent 13%, transparent 87%, rgba(0, 0, 0, 0.22)),
+      repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.14) 0 2px, transparent 2px 4px),
+      linear-gradient(115deg, #cbbf92 0%, #cbb2c0 28%, #adc4cc 52%, #d8d1ab 76%, #cbbf92 100%);
+  }
+  .band.bonus .band-stamp { color: #5a1d10; border-color: #8a3a26; background: rgba(255, 255, 255, 0.45); }
+  /* a sheen sweeps over a Bonus band when it arrives */
+  .band.bonus .band-fabric::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(100deg, transparent 35%, rgba(255, 255, 255, 0.6) 48%, transparent 60%);
+    background-size: 260% 100%;
+    background-position: 130% 0;
+    pointer-events: none;
+  }
+  .toast .band.bonus .band-fabric::after,
+  .bands .band.bonus.latest .band-fabric::after { animation: sheen 1.6s ease-in-out 2; }
+  @keyframes sheen { from { background-position: 130% 0; } to { background-position: -30% 0; } }
+
+  /* A band printed with the festival's image (game.js adds .img and the three picture layers).
+     Layers: picture 0, scrim 1, Bonus foil 2, stitching and sheen 3, text 4. The toast keeps its own height. */
+  .bands .band.img { height: 64px; }
+  .band.img .band-fabric,
+  .band.img.ended .band-fabric,
+  .band.img.bonus .band-fabric,
+  .band.img.bonus.ended .band-fabric {
+    color: #fff;
+    background: #0c0a12;
+  }
+  .band-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+  /* dark scrim on the left so the name stays readable over any picture */
+  .band-scrim {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background:
+      linear-gradient(90deg, rgba(12, 10, 18, 0.88) 0%, rgba(12, 10, 18, 0.62) 42%, rgba(12, 10, 18, 0.12) 78%, rgba(12, 10, 18, 0.35) 100%),
+      repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.14) 0 1px, transparent 1px 3px);
+  }
+  .band.img .band-fabric::before { z-index: 3; border-color: rgba(255, 255, 255, 0.4); }
+  .band.img .band-name { position: relative; z-index: 4; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8); }
+  .band.img .band-meta { position: relative; z-index: 4; }
+  /* ended: the picture fades to grey, the stamp shows the last edition */
+  .band.img.ended .band-img { filter: grayscale(1) brightness(0.7) contrast(0.9); opacity: 0.6; }
+  .band.img.ended .band-name { color: #e4e0ee; }
+  /* Bonus: gold ring plus a holographic foil laid over the picture */
+  .band-foil { display: none; }
+  .band.img.bonus .band-foil {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    mix-blend-mode: overlay;
+    opacity: 0.75;
+    background: linear-gradient(115deg, #f6d66f 0%, #f9a8d4 28%, #a5e8ff 52%, #fff0a6 76%, #f6d66f 100%);
+  }
+  .band.img.bonus .band-fabric::after {
+    z-index: 3;
+    background: linear-gradient(100deg, transparent 35%, rgba(255, 255, 255, 0.55) 48%, transparent 60%);
+    background-size: 260% 100%;
+    background-position: 130% 0;
+  }
+
+  /* ---------- board: ranking, feed, actions ---------- */
+  .board { overflow-y: auto; }
+  .board > section { padding: 14px 18px; }
+  .board > section + section { border-top: 1px solid var(--line); }
+  .board h2 { margin-bottom: 10px; display: flex; align-items: baseline; gap: 8px; }
+  .board h2 .count { margin-left: auto; font-size: 13px; font-weight: 400; letter-spacing: 0; color: var(--ink-soft); }
+  .ranking { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+  .ranking li { display: grid; grid-template-columns: 1.6em minmax(0, 1fr) auto; gap: 4px 8px; align-items: center; font-size: 14px; }
+  .ranking .pos { font-family: var(--display); color: var(--pink); font-size: 15px; }
+  .ranking .who { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ranking .pts { font-family: var(--display); font-size: 13px; }
+  .ranking .bar { grid-column: 2 / 4; height: 5px; border-radius: 3px; background: var(--line); }
+  .ranking .bar span { display: block; height: 100%; border-radius: 3px; background: var(--lime); }
+  .feed { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; }
+  .feed li { display: grid; grid-template-columns: 5.5em minmax(0, 1fr) auto; gap: 8px; font-size: 14px; align-items: baseline; }
+  .feed .who { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed .what { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .feed .mark { font-size: 13px; white-space: nowrap; }
+  .feed .correct .mark { color: var(--lime); font-weight: 700; }
+  .feed .correct.bonus .mark { color: var(--gold); }
+  .feed .already .mark, .feed .wrong .mark { color: var(--ink-soft); }
+  .feed .wrong .what { color: var(--ink-soft); text-decoration: line-through; }
+  .empty { margin: 0; font-size: 13px; color: var(--ink-soft); }
+  .actions { display: flex; gap: 8px; }
+  .actions .btn { flex: 1; }
+  /* The board scrolls when the feed grows, so the two buttons stay pinned to the bottom of the panel. */
+  .board > .actions { position: sticky; bottom: 0; background: var(--panel); }
+  .missed { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; color: var(--ink-soft); }
+  .missed .bonus { color: var(--gold); }
+  .missed b { margin-left: 4px; font-family: var(--display); font-weight: 400; font-size: 10px; }
+
+  /* ---------- report ---------- */
+  .overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background: rgba(8, 7, 12, 0.7);
+  }
+  .overlay.show { display: flex; }
+  .report {
+    width: min(460px, 100%);
+    max-height: 100%;
+    overflow-y: auto;
+    padding: 20px 22px;
+    background: var(--panel);
+    border: 1px solid var(--line-strong);
+    border-radius: 16px;
+  }
+  .report h2 { margin: 0; font-size: 24px; font-weight: 900; letter-spacing: 0.08em; }
+  .report .meta { margin: 4px 0 14px; font-size: 13px; color: var(--ink-soft); }
+  .report .big { height: 58px; margin-bottom: 14px; }
+  .report .big .band-fabric { flex-direction: row; align-items: baseline; justify-content: flex-start; gap: 10px; padding-top: 6px; }
+  .report .big b { font-family: var(--display); font-weight: 400; font-size: 34px; line-height: 1; }
+  .report .big span { font-size: 16px; font-weight: 700; }
+  .report table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+  .report th, .report td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; }
+  .report th { color: var(--ink-soft); font-weight: 400; font-size: 13px; }
+  .report td.n { text-align: right; font-family: var(--display); font-size: 14px; }
+  .report tr.bonus td { color: var(--gold); }
+  .report .rank { margin: 14px 0 16px; font-size: 20px; font-weight: 900; color: var(--lime); }
+  .report .actions { flex-wrap: wrap; }
+  .copy-note { margin: 8px 0 0; font-size: 13px; min-height: 1.4em; color: var(--ink-soft); overflow-wrap: anywhere; }
+
+  /* ---------- narrower screens ---------- */
+  @media (max-width: 1180px) {
+    .app {
+      height: auto;
+      min-height: 100%;
+      grid-template-columns: minmax(0, 1fr) 320px;
+      grid-template-rows: auto auto auto;
+      grid-template-areas:
+        "stage gate"
+        "stage board"
+        "rack rack";
+    }
+    .stage { min-height: 640px; }
+    .board { overflow: visible; }
+    .rack { padding-bottom: 0; }
+    .rack-body { overflow: visible; }
+    .bands::before { display: none; }
+    .bands { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+  }
+  @media (max-width: 760px) {
+    .app {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-areas: "gate" "stage" "rack" "board";
+      gap: 10px;
+      padding: 10px;
+    }
+    .gate { padding: 14px; }
+    h1 { font-size: 24px; }
+    .stat-main dd { font-size: 28px; }
+    .stat dd { font-size: 20px; }
+    .stage { min-height: 0; }
+    .map-wrap { flex: none; aspect-ratio: 8 / 9; max-height: 72vh; }
+    .map-tools { padding: 10px; }
+    .regions button { padding: 4px 11px; font-size: 13px; }
+    .toast .band { height: 54px; }
+    .toast .band-name { font-size: 19px; }
+    .board > section { padding: 12px 14px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .band.img.bonus .band-fabric::after { animation: none; }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="gate panel">
+    <p class="eyebrow"><span>手環收藏</span></p>
+    <h1>全台音樂祭</h1>
+    <p class="sub">地圖上每個空心點都是一個音樂祭，答對就收下一條手環。還有藏起來的 Bonus。</p>
+    <dl class="stats">
+      <div class="stat stat-main">
+        <dt>手環</dt>
+        <dd><span id="foundCount">0</span><span class="of">/<span id="totalCount">0</span></span></dd>
+      </div>
+      <div class="stat">
+        <dt>Bonus</dt>
+        <dd id="bonusCount">0</dd>
+      </div>
+      <div class="stat">
+        <dt>作答時間</dt>
+        <dd id="timer">00:00</dd>
+      </div>
+    </dl>
+    <div class="meter" aria-hidden="true"><span id="meterFill"></span></div>
+    <p class="meter-row"><span>完成 <span id="pctCount">0%</span></span><span>Discord <span class="status" id="discordStatus">連線中</span></span></p>
+    <form id="guessForm" autocomplete="off">
+      <input id="guessInput" type="text" placeholder="輸入音樂祭名稱" aria-label="輸入音樂祭名稱" disabled>
+      <button type="submit" class="btn btn-go" id="guessButton" disabled>作答</button>
+    </form>
+    <div id="feedback" class="feedback" role="status"></div>
+    <p class="help">全名、簡稱、英文名都算，例如春吶、大港、Megaport，台和臺都可以。點地圖上的空心點看提示，按 <kbd>/</kbd> 回到輸入框。</p>
+  </header>
+
+  <section class="stage panel" aria-label="地圖">
+    <div class="map-wrap" id="mapWrap">
+      <svg id="map" role="group" aria-label="台灣音樂祭地圖"></svg>
+      <div class="zoom">
+        <button type="button" id="zoomIn" title="放大" aria-label="放大">+</button>
+        <button type="button" id="zoomOut" title="縮小" aria-label="縮小">−</button>
+      </div>
+      <div class="toast" id="toast" aria-hidden="true">
+        <div class="band" id="toastBand">
+          <span class="band-fabric">
+            <span class="band-name" id="toastName"></span>
+            <span class="band-meta"><span class="band-tag" id="toastTag">BONUS</span><span class="toast-gain" id="toastGain"></span></span>
+          </span>
+          <span class="band-clasp"></span>
+        </div>
+        <div class="toast-who" id="toastWho"></div>
+      </div>
+      <div class="hint-card" id="hintCard" role="group" aria-labelledby="hintTitle" hidden>
+        <div class="hint-head">
+          <span class="hint-title" id="hintTitle">提示卡</span>
+          <span class="hint-step" id="hintStep"></span>
+          <button type="button" class="hint-close" id="hintClose" aria-label="關閉提示卡">關閉</button>
+        </div>
+        <ol class="hint-list" id="hintList" aria-live="polite"></ol>
+        <p class="hint-foot" id="hintFoot"></p>
+      </div>
+      <div class="tip" id="tip"></div>
+      <div class="map-status" id="mapStatus">地圖與音樂祭名單載入中…</div>
+    </div>
+    <div class="map-tools">
+      <ul class="legend" aria-label="圖例">
+        <li><span class="key pending"></span>待答</li>
+        <li><span class="key active"></span>仍在辦</li>
+        <li><span class="key ended"></span>已停辦</li>
+        <li><span class="key bonus"></span>Bonus</li>
+      </ul>
+      <div class="regions" id="regions" role="group" aria-label="快速切換區域"></div>
+    </div>
+  </section>
+
+  <aside class="rack panel" aria-labelledby="rackTitle">
+    <div class="rack-head">
+      <h2 id="rackTitle">手環架</h2>
+      <span class="rack-count" id="rackCount">0 條</span>
+    </div>
+    <p class="rack-summary" id="rackSummary">仍在辦 0 條，已停辦 0 條，其中 Bonus 0 條</p>
+    <div class="rack-body">
+      <ol class="bands" id="bands"></ol>
+      <p class="rack-empty" id="rackEmpty">還沒有手環。答對一個音樂祭，這裡就會多一條。</p>
+    </div>
+  </aside>
+
+  <section class="board panel">
+    <section>
+      <h2>本場排行</h2>
+      <ol class="ranking" id="ranking"></ol>
+      <p class="empty" id="rankingEmpty">第一個答對的人會出現在這裡。</p>
+    </section>
+    <section>
+      <h2>即時作答</h2>
+      <ul class="feed" id="feed"></ul>
+      <p class="empty" id="feedEmpty">還沒有人作答。Discord 或這裡輸入的答案都會列在這裡。</p>
+    </section>
+    <section class="actions">
+      <button type="button" class="btn" id="revealBtn" disabled>公布解答</button>
+      <button type="button" class="btn btn-solid" id="submitBtn" disabled>交卷</button>
+    </section>
+    <section id="missedSection" hidden>
+      <h2>沒找到的 <span class="count" id="missedCount"></span></h2>
+      <div class="missed" id="missed"></div>
+    </section>
+  </section>
+</div>
+
+<div class="overlay" id="reportOverlay" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="report">
+    <p class="eyebrow"><span>手環收藏</span></p>
+    <h2 id="reportTitle">收藏成績單</h2>
+    <p class="meta" id="rpMeta"></p>
+    <div class="band big g-electronic" aria-hidden="true">
+      <span class="band-fabric"><b id="rpBig">0</b><span>條手環</span></span>
+      <span class="band-clasp"></span>
+    </div>
+    <table>
+      <thead><tr><th>類別</th><th>找到</th><th>總數</th></tr></thead>
+      <tbody id="rpRows"></tbody>
+    </table>
+    <p class="rank" id="rpRank"></p>
+    <div class="actions">
+      <button type="button" class="btn" id="rpCopy">複製成績</button>
+      <button type="button" class="btn" id="rpReveal">看沒找到的</button>
+      <button type="button" class="btn btn-solid" id="rpRestart">再玩一次</button>
+    </div>
+    <p class="copy-note" id="copyNote" role="status"></p>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="/shared/gamekit.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

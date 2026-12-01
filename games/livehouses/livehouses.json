@@ -1,0 +1,3299 @@
+{
+ "venues": [
+  {
+   "id": "LH-C-001",
+   "name": "Legacy Taichung",
+   "brand": "Legacy",
+   "branch": "Taichung",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區安和路117號",
+   "lat": 24.1766372,
+   "lon": 120.6232211,
+   "answers": [
+    "legacytaichung",
+    "傳音樂展演空間",
+    "legacy臺中",
+    "legacytaichung傳音樂展演空間",
+    "傳音樂",
+    "legacytaichung傳",
+    "legacytaichung傳音樂"
+   ],
+   "hints": [
+    "Live house，臺中市西屯區",
+    "L○○○○○ ○○○○○○○○",
+    "臺中市西屯區安和路117號"
+   ]
+  },
+  {
+   "id": "LH-C-002",
+   "name": "迴響音樂展演空間",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺中市",
+   "district": "中區",
+   "address": "臺中市中區中山路108號",
+   "lat": 24.1397402,
+   "lon": 120.6811917,
+   "answers": [
+    "迴響音樂展演空間",
+    "soundlivehouse",
+    "迴響",
+    "迴響音樂藝文展演空間",
+    "迴響音樂",
+    "sound",
+    "迴響音樂藝文"
+   ],
+   "hints": [
+    "Live house，臺中市中區",
+    "迴○○○○○○○",
+    "臺中市中區中山路108號"
+   ]
+  },
+  {
+   "id": "LH-C-003",
+   "name": "柱 The Pillars",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺中市",
+   "district": "",
+   "address": "臺中市篤行路13號3樓",
+   "lat": 24.1466427,
+   "lon": 120.6776383,
+   "answers": [
+    "柱thepillars",
+    "thepillars",
+    "thepillarsliveloft",
+    "柱livehouse",
+    "柱之男啤酒吧",
+    "柱",
+    "柱之男啤"
+   ],
+   "hints": [
+    "Live house，臺中市",
+    "柱 ○○○ ○○○○○○○",
+    "臺中市篤行路13號"
+   ]
+  },
+  {
+   "id": "LH-C-004",
+   "name": "Legacy chako",
+   "brand": "Legacy",
+   "branch": "Taichung chako",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區安和路117號（Legacy Taichung 地下室）",
+   "lat": 24.1766372,
+   "lon": 120.6232211,
+   "answers": [
+    "legacychako",
+    "傳車庫",
+    "legacytaichungchako"
+   ],
+   "hints": [
+    "Live house，臺中市西屯區",
+    "L○○○○○ ○○○○○",
+    "臺中市西屯區安和路117號"
+   ]
+  },
+  {
+   "id": "LH-C-005",
+   "name": "福大祿昌文藝展演空間",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "彰化縣",
+   "district": "彰化市",
+   "address": "彰化縣彰化市中華路266號",
+   "lat": 24.0775573,
+   "lon": 120.5375254,
+   "answers": [
+    "福大祿昌文藝展演空間",
+    "福大祿昌",
+    "福大祿昌展演空間",
+    "fdlc",
+    "福大祿昌文藝"
+   ],
+   "hints": [
+    "Live house，彰化縣彰化市",
+    "福○○○○○○○○○",
+    "彰化縣彰化市中華路266號"
+   ]
+  },
+  {
+   "id": "LH-C-006",
+   "name": "藝耕 Live House",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "金門縣",
+   "district": "金湖鎮",
+   "address": "金門縣金湖鎮塔后43號",
+   "lat": 24.437948,
+   "lon": 118.40807,
+   "answers": [
+    "藝耕livehouse",
+    "藝耕",
+    "artcofelivehouse",
+    "artco-felivehouse",
+    "artcofe",
+    "artco-fe"
+   ],
+   "hints": [
+    "Live house，金門縣金湖鎮",
+    "藝○ ○○○○ ○○○○○",
+    "金門縣金湖鎮塔后43號"
+   ]
+  },
+  {
+   "id": "LH-C-007",
+   "name": "紅不讓 LIVE HOUSE",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "苗栗縣",
+   "district": "頭份市",
+   "address": "苗栗縣頭份市（門牌未查到）",
+   "lat": 24.686533,
+   "lon": 120.91266,
+   "answers": [
+    "紅不讓livehouse",
+    "紅不讓"
+   ],
+   "hints": [
+    "Live house，苗栗縣頭份市",
+    "紅○○ ○○○○ ○○○○○",
+    "苗栗縣頭份市"
+   ]
+  },
+  {
+   "id": "LH-C-008",
+   "name": "花聲客廳",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "花蓮縣",
+   "district": "花蓮市",
+   "address": "花蓮縣花蓮市中山路71號",
+   "lat": 23.9747002,
+   "lon": 121.609638,
+   "answers": [
+    "花聲客廳",
+    "花聲",
+    "花生客廳"
+   ],
+   "hints": [
+    "Live house，花蓮縣花蓮市",
+    "花○○○",
+    "花蓮縣花蓮市中山路71號"
+   ]
+  },
+  {
+   "id": "LH-C-009",
+   "name": "奧斯卡音樂餐廳",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "花蓮縣",
+   "district": "花蓮市",
+   "address": "花蓮縣花蓮市林森路403號",
+   "lat": 23.9824634,
+   "lon": 121.6067072,
+   "answers": [
+    "奧斯卡音樂餐廳",
+    "allstarbistro",
+    "allstarbistro&livehouse",
+    "allstarlivehouse",
+    "花蓮allstarlivehouse",
+    "奧斯卡",
+    "allstarbistro&",
+    "allstar",
+    "花蓮allstar"
+   ],
+   "hints": [
+    "Live house，花蓮縣花蓮市",
+    "奧○○○○○○",
+    "花蓮縣花蓮市林森路403號"
+   ]
+  },
+  {
+   "id": "LH-C-010",
+   "name": "臺中洲際棒球場",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "臺中市",
+   "district": "北屯區",
+   "address": "臺中市北屯區崇德路三段835號",
+   "lat": 24.1998776,
+   "lon": 120.6856415,
+   "answers": [
+    "臺中洲際棒球場",
+    "洲際棒球場",
+    "taichungintercontinentalbaseballstadium"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，臺中市北屯區",
+    "臺○○○○○○",
+    "臺中市北屯區崇德路三段835號"
+   ]
+  },
+  {
+   "id": "LH-C-011",
+   "name": "1709音樂吧",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "花蓮縣",
+   "district": "花蓮市",
+   "address": "花蓮縣花蓮市國聯二路40號",
+   "lat": 23.990856,
+   "lon": 121.6038284,
+   "answers": [
+    "1709音樂吧",
+    "1709musicbar",
+    "1709cafe/bar",
+    "1709二館",
+    "文藝復興音樂酒吧",
+    "1709",
+    "1709music",
+    "1709cafe/",
+    "文藝復興",
+    "文藝復興音樂"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，花蓮縣花蓮市",
+    "1○○○○○○",
+    "花蓮縣花蓮市國聯二路40號"
+   ]
+  },
+  {
+   "id": "LH-C-012",
+   "name": "巢吧",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "花蓮縣",
+   "district": "花蓮市",
+   "address": "花蓮縣花蓮市光復街81-1號",
+   "lat": 23.9787444,
+   "lon": 121.6059476,
+   "answers": [
+    "巢吧"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，花蓮縣花蓮市",
+    "巢○",
+    "花蓮縣花蓮市光復街81-1號"
+   ]
+  },
+  {
+   "id": "LH-C-013",
+   "name": "賽博洋行 Cyber bar",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "彰化縣",
+   "district": "彰化市",
+   "address": "彰化縣彰化市公園路一段58號",
+   "lat": 24.0768285,
+   "lon": 120.5459539,
+   "answers": [
+    "賽博洋行cyberbar",
+    "cyberbar",
+    "cyberlivehouse",
+    "cybermusicbar",
+    "賽博洋行",
+    "賽博洋行cyber",
+    "cyber",
+    "cybermusic"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，彰化縣彰化市",
+    "賽○○○ ○○○○○ ○○○",
+    "彰化縣彰化市公園路一段58號"
+   ]
+  },
+  {
+   "id": "LH-C-014",
+   "name": "邁爾斯爵士空間",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺中市",
+   "district": "西區",
+   "address": "臺中市西區向上路一段79巷56號2樓",
+   "lat": 24.1453142,
+   "lon": 120.6641617,
+   "answers": [
+    "邁爾斯爵士空間",
+    "milespacelivejazz",
+    "milespace",
+    "inrizy",
+    "inrizy爵士酒吧",
+    "inrizy爵士"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺中市西區",
+    "邁○○○○○○",
+    "臺中市西區向上路一段79巷56號"
+   ]
+  },
+  {
+   "id": "LH-C-015",
+   "name": "辛巴音樂餐廳",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺中市",
+   "district": "西區",
+   "address": "臺中市西區向上路一段22號",
+   "lat": 24.1468999,
+   "lon": 120.6674259,
+   "answers": [
+    "辛巴音樂餐廳",
+    "辛巴",
+    "simba"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺中市西區",
+    "辛○○○○○",
+    "臺中市西區向上路一段22號"
+   ]
+  },
+  {
+   "id": "LH-C-016",
+   "name": "39號碼頭",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺中市",
+   "district": "中區",
+   "address": "臺中市中區民族路194號",
+   "lat": 24.1427744,
+   "lon": 120.676125,
+   "answers": [
+    "39號碼頭",
+    "號碼頭"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺中市中區",
+    "3○○○○",
+    "臺中市中區民族路194號"
+   ]
+  },
+  {
+   "id": "LH-C-017",
+   "name": "Amuce Plus",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺中市",
+   "district": "中區",
+   "address": "臺中市中區市府路36號",
+   "lat": 24.1396746,
+   "lon": 120.6804157,
+   "answers": [
+    "amuceplus",
+    "amuceplus時尚夜店",
+    "amuce",
+    "時尚夜店"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺中市中區",
+    "A○○○○ ○○○○",
+    "臺中市中區市府路36號"
+   ]
+  },
+  {
+   "id": "LH-C-018",
+   "name": "GALAXY 銀河音樂酒吧",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區安和二街168號",
+   "lat": 24.1766845,
+   "lon": 120.622158,
+   "answers": [
+    "galaxy銀河音樂酒吧",
+    "galaxy",
+    "銀河音樂酒吧",
+    "galaxy銀河",
+    "galaxy銀河音樂",
+    "銀河",
+    "銀河音樂"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺中市西屯區",
+    "G○○○○○ ○○○○○○",
+    "臺中市西屯區安和二街168號"
+   ]
+  },
+  {
+   "id": "LH-C-019",
+   "name": "In The Alley 隱巷",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺中市",
+   "district": "西區",
+   "address": "臺中市西區中興街263巷5號",
+   "lat": 24.1534668,
+   "lon": 120.6626549,
+   "answers": [
+    "inthealley隱巷",
+    "隱巷",
+    "inthealley"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺中市西區",
+    "I○ ○○○ ○○○○○ ○○",
+    "臺中市西區中興街263巷5號"
+   ]
+  },
+  {
+   "id": "LH-C-020",
+   "name": "Wu La La Bar & Music",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺中市",
+   "district": "西區",
+   "address": "臺中市西區忠明南路90號",
+   "lat": 24.154146,
+   "lon": 120.6575052,
+   "answers": [
+    "wulalabar&music",
+    "wulala",
+    "wulala-bar&music"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺中市西區",
+    "W○ ○○ ○○ ○○○ ○ ○○○○○",
+    "臺中市西區忠明南路90號"
+   ]
+  },
+  {
+   "id": "LH-C-021",
+   "name": "微浮酒吧 SWAVE BAR",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "澎湖縣",
+   "district": "馬公市",
+   "address": "澎湖縣馬公市新店路197號B2（澎湖福朋喜來登酒店地下二樓）",
+   "lat": 23.5682507,
+   "lon": 119.5758655,
+   "answers": [
+    "微浮酒吧swavebar",
+    "swavebar",
+    "swave",
+    "澎湖福朋喜來登swavebar",
+    "微浮酒吧swave",
+    "微浮酒吧",
+    "微浮",
+    "福朋喜來登swavebar",
+    "澎湖福朋喜來登swave",
+    "福朋喜來登swave",
+    "澎湖福朋喜來登",
+    "福朋喜來登"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，澎湖縣馬公市",
+    "微○○○ ○○○○○ ○○○",
+    "澎湖縣馬公市新店路197號"
+   ]
+  },
+  {
+   "id": "LH-G-001",
+   "name": "必應創造展演空間 B'IN LIVE SPACE",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "基隆市",
+   "district": "中正區",
+   "address": "基隆市中正區中正路103號3樓",
+   "lat": 25.1407642,
+   "lon": 121.7582518,
+   "answers": [
+    "必應創造展演空間b'inlivespace",
+    "b'inlivespace-keelung",
+    "b'inlivespacekeelung",
+    "基隆必應創造展演空間",
+    "必應創造基隆",
+    "必應創造展演空間",
+    "b'inlivespace",
+    "binlivespace",
+    "基隆必應",
+    "必應基隆",
+    "必應",
+    "基隆必應live",
+    "必應創造基隆展演中心",
+    "必應創造展演空間b'in",
+    "必應創造",
+    "b'in",
+    "基隆必應創造",
+    "bin",
+    "必應live"
+   ],
+   "hints": [
+    "Live house，基隆市中正區",
+    "必○○○○○○○ ○○○○ ○○○○ ○○○○○",
+    "基隆市中正區中正路103號"
+   ]
+  },
+  {
+   "id": "LH-G-002",
+   "name": "密室音樂餐廳 Mix Live House",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "桃園市",
+   "district": "中壢區",
+   "address": "桃園市中壢區中央西路二段30號B1",
+   "lat": 24.9582266,
+   "lon": 121.2175488,
+   "answers": [
+    "密室音樂餐廳mixlivehouse",
+    "mixlivehouse",
+    "密室音樂餐廳",
+    "mixlivehouse中壢",
+    "密室音樂餐廳mix",
+    "密室",
+    "mix",
+    "中壢"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，桃園市中壢區",
+    "密○○○○○ ○○○ ○○○○ ○○○○○",
+    "桃園市中壢區中央西路二段30號"
+   ]
+  },
+  {
+   "id": "LH-G-003",
+   "name": "杯貝咖啡空間",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "新竹縣",
+   "district": "竹北市",
+   "address": "新竹縣竹北市自強北路93號2樓",
+   "lat": 24.8225517,
+   "lon": 121.0300956,
+   "answers": [
+    "杯貝咖啡空間"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，新竹縣竹北市",
+    "杯○○○○○",
+    "新竹縣竹北市自強北路93號"
+   ]
+  },
+  {
+   "id": "LH-G-004",
+   "name": "新竹縣體育館",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "新竹縣",
+   "district": "竹北市",
+   "address": "新竹縣竹北市福興東路一段197號",
+   "lat": 24.8195653,
+   "lon": 121.0205486,
+   "answers": [
+    "新竹縣體育館",
+    "竹北巨蛋",
+    "竹北體育館",
+    "hsinchucountystadium",
+    "audicenter奧迪巨蛋",
+    "新竹體育館",
+    "新竹籃球館",
+    "audi",
+    "center奧迪巨蛋",
+    "籃球館"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，新竹縣竹北市",
+    "新○○○○○",
+    "新竹縣竹北市福興東路一段197號"
+   ]
+  },
+  {
+   "id": "LH-G-005",
+   "name": "山珊roots",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺東縣",
+   "district": "東河鄉",
+   "address": "臺東縣東河鄉都蘭村都蘭138-1號",
+   "lat": 22.874155,
+   "lon": 121.22636,
+   "answers": [
+    "山珊roots",
+    "山珊",
+    "roots"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺東縣東河鄉",
+    "山○○○○○○",
+    "臺東縣東河鄉都蘭村都蘭138-1號"
+   ]
+  },
+  {
+   "id": "LH-G-006",
+   "name": "黑鳥咖啡",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "北投區",
+   "address": "臺北市北投區中和街433號",
+   "lat": 25.143931,
+   "lon": 121.49784,
+   "answers": [
+    "黑鳥咖啡",
+    "blackbirdcoffee",
+    "黑鳥咖啡blackbirdcoffee",
+    "黑鳥"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市北投區",
+    "黑○○○",
+    "臺北市北投區中和街433號"
+   ]
+  },
+  {
+   "id": "LH-G-007",
+   "name": "享象 Rhythmscape",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區忠孝東路四段15號5樓之3",
+   "lat": 25.0418185,
+   "lon": 121.5443819,
+   "answers": [
+    "享象rhythmscape",
+    "享象",
+    "rhythmscape"
+   ],
+   "hints": [
+    "Live house，臺北市大安區",
+    "享○ ○○○○○○○○○○○",
+    "臺北市大安區忠孝東路四段15號"
+   ]
+  },
+  {
+   "id": "LH-G-008",
+   "name": "China Pa Dining & Live Music 中國父",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "松山區",
+   "address": "臺北市松山區南京東路三段285號B1",
+   "lat": 25.0520089,
+   "lon": 121.5458364,
+   "answers": [
+    "chinapadining&livemusic中國父",
+    "chinapa",
+    "中國父音樂餐廳",
+    "中國父",
+    "chinapadining&livemusic"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市松山區",
+    "C○○○○ ○○ ○○○○○○ ○ ○○○○ ○○○○○ ○○○",
+    "臺北市松山區南京東路三段285號"
+   ]
+  },
+  {
+   "id": "LH-G-009",
+   "name": "存在音樂信義店",
+   "brand": "存在音樂",
+   "branch": "信義店",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "信義區",
+   "address": "臺北市信義區莊敬路391巷12號1F",
+   "lat": 25.0281414,
+   "lon": 121.5658279,
+   "answers": [
+    "存在音樂信義店",
+    "存在音樂社beingmusic信義店",
+    "beingmusic信義店",
+    "beingmusicxinyi",
+    "存在音樂",
+    "存在音樂社",
+    "beingmusic",
+    "信義店"
+   ],
+   "hints": [
+    "Live house，臺北市信義區",
+    "存○○○○○○",
+    "臺北市信義區莊敬路391巷12號"
+   ]
+  },
+  {
+   "id": "LH-G-010",
+   "name": "聲島咖啡 BEING CAFE",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區師大路102巷18號1F",
+   "lat": 25.0221066,
+   "lon": 121.5273496,
+   "answers": [
+    "聲島咖啡beingcafe",
+    "聲島咖啡",
+    "beingcafe",
+    "聲島咖啡being",
+    "聲島",
+    "being"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市大安區",
+    "聲○○○ ○○○○○ ○○○○",
+    "臺北市大安區師大路102巷18號"
+   ]
+  },
+  {
+   "id": "LH-G-011",
+   "name": "Zentopia Taipei 禪托邦餐酒館",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區忠孝東路四段289號B1",
+   "lat": 25.0415825,
+   "lon": 121.5547565,
+   "answers": [
+    "zentopiataipei禪托邦餐酒館",
+    "zentopia",
+    "禪托邦餐酒館",
+    "zentopiataipei",
+    "zentopiataipei禪托邦",
+    "禪托邦"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市大安區",
+    "Z○○○○○○○ ○○○○○○ ○○○○○○",
+    "臺北市大安區忠孝東路四段289號"
+   ]
+  },
+  {
+   "id": "LH-N-001",
+   "name": "Legacy Taipei",
+   "brand": "Legacy",
+   "branch": "Taipei",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "中正區",
+   "address": "臺北市中正區八德路一段1號 華山1914創意文化園區中5A館",
+   "lat": 25.0450055,
+   "lon": 121.5294132,
+   "answers": [
+    "legacytaipei",
+    "華山legacy",
+    "legacy臺北",
+    "華山"
+   ],
+   "hints": [
+    "Live house，臺北市中正區",
+    "L○○○○○ ○○○○○○",
+    "臺北市中正區八德路一段1號"
+   ]
+  },
+  {
+   "id": "LH-N-002",
+   "name": "Legacy MAX",
+   "brand": "Legacy",
+   "branch": "MAX",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "信義區",
+   "address": "臺北市信義區松壽路11號6樓",
+   "lat": 25.0360015,
+   "lon": 121.5673635,
+   "answers": [
+    "legacymax",
+    "信義劇場legacymax",
+    "信義劇場"
+   ],
+   "hints": [
+    "Live house，臺北市信義區",
+    "L○○○○○ ○○○",
+    "臺北市信義區松壽路11號"
+   ]
+  },
+  {
+   "id": "LH-N-003",
+   "name": "Legacy mini @ amba",
+   "brand": "Legacy",
+   "branch": "mini @ amba",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "萬華區",
+   "address": "臺北市萬華區武昌街二段77號5樓",
+   "lat": 25.0450535,
+   "lon": 121.5056957,
+   "answers": [
+    "legacymini@amba",
+    "legacymini"
+   ],
+   "hints": [
+    "Live house，臺北市萬華區",
+    "L○○○○○ ○○○○ ○ ○○○○",
+    "臺北市萬華區武昌街二段77號"
+   ]
+  },
+  {
+   "id": "LH-N-004",
+   "name": "Legacy TERA",
+   "brand": "Legacy",
+   "branch": "TERA",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "南港區",
+   "address": "臺北市南港區市民大道八段99號",
+   "lat": 25.0527147,
+   "lon": 121.5984226,
+   "answers": [
+    "legacytera",
+    "tera"
+   ],
+   "hints": [
+    "Live house，臺北市南港區",
+    "L○○○○○ ○○○○",
+    "臺北市南港區市民大道八段99號"
+   ]
+  },
+  {
+   "id": "LH-N-005",
+   "name": "SUB LIVE",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "南港區",
+   "address": "臺北市南港區市民大道八段99號",
+   "lat": 25.0527147,
+   "lon": 121.5984226,
+   "answers": [
+    "sublive",
+    "sub",
+    "sublivehouse"
+   ],
+   "hints": [
+    "Live house，臺北市南港區",
+    "S○○ ○○○○",
+    "臺北市南港區市民大道八段99號"
+   ]
+  },
+  {
+   "id": "LH-N-006",
+   "name": "這牆 The Wall",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "文山區",
+   "address": "臺北市文山區羅斯福路四段200號B1",
+   "lat": 25.0107819,
+   "lon": 121.5366719,
+   "answers": [
+    "這牆thewall",
+    "thewall",
+    "這牆",
+    "thewalllivehouse",
+    "這牆音樂藝文展演空間",
+    "這牆音樂",
+    "這牆音樂藝文"
+   ],
+   "hints": [
+    "Live house，臺北市文山區",
+    "這○ ○○○ ○○○○",
+    "臺北市文山區羅斯福路四段200號"
+   ]
+  },
+  {
+   "id": "LH-N-007",
+   "name": "Revolver",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "中正區",
+   "address": "臺北市中正區羅斯福路一段1-2號",
+   "lat": 25.0342656,
+   "lon": 121.5174376,
+   "answers": [
+    "revolver",
+    "revolvertaipei",
+    "左輪手槍",
+    "revolver左輪手槍"
+   ],
+   "hints": [
+    "Live house，臺北市中正區",
+    "R○○○○○○○",
+    "臺北市中正區羅斯福路一段1-2號"
+   ]
+  },
+  {
+   "id": "LH-N-008",
+   "name": "女巫店",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區新生南路三段56巷7號",
+   "lat": 25.020462,
+   "lon": 121.5336634,
+   "answers": [
+    "女巫店",
+    "witchhouse",
+    "女巫店witchhouse"
+   ],
+   "hints": [
+    "Live house，臺北市大安區",
+    "女○○",
+    "臺北市大安區新生南路三段56巷7號"
+   ]
+  },
+  {
+   "id": "LH-N-009",
+   "name": "PIPE Live Music",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "中正區",
+   "address": "臺北市中正區思源街1號 公館水岸廣場",
+   "lat": 25.0134308,
+   "lon": 121.530543,
+   "answers": [
+    "pipelivemusic",
+    "水管音樂",
+    "pipe"
+   ],
+   "hints": [
+    "Live house，臺北市中正區",
+    "P○○○ ○○○○ ○○○○○",
+    "臺北市中正區思源街1號"
+   ]
+  },
+  {
+   "id": "LH-N-010",
+   "name": "河岸留言 西門紅樓展演館",
+   "brand": "河岸留言",
+   "branch": "西門紅樓",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "萬華區",
+   "address": "臺北市萬華區西寧南路177號",
+   "lat": 25.0421736,
+   "lon": 121.5060809,
+   "answers": [
+    "河岸留言西門紅樓展演館",
+    "河岸留言西門紅樓",
+    "riversidelivehouse",
+    "riversideredhouse",
+    "西門紅樓展演館",
+    "河岸留言",
+    "riverside",
+    "西門紅樓"
+   ],
+   "hints": [
+    "Live house，臺北市萬華區",
+    "河○○○ ○○○○○○○",
+    "臺北市萬華區西寧南路177號"
+   ]
+  },
+  {
+   "id": "LH-N-011",
+   "name": "WESTAR",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "萬華區",
+   "address": "臺北市萬華區漢中街116號8樓",
+   "lat": 25.0427841,
+   "lon": 121.5074677,
+   "answers": [
+    "westar",
+    "westar西門",
+    "西門"
+   ],
+   "hints": [
+    "Live house，臺北市萬華區",
+    "W○○○○○",
+    "臺北市萬華區漢中街116號"
+   ]
+  },
+  {
+   "id": "LH-N-012",
+   "name": "三創 Clapper Studio",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "中正區",
+   "address": "臺北市中正區市民大道三段2號5樓 三創生活園區",
+   "lat": 25.0451854,
+   "lon": 121.5311102,
+   "answers": [
+    "三創clapperstudio",
+    "clapperstudio",
+    "三創",
+    "三創clapper"
+   ],
+   "hints": [
+    "Live house，臺北市中正區",
+    "三○ ○○○○○○○ ○○○○○○",
+    "臺北市中正區市民大道三段2號"
+   ]
+  },
+  {
+   "id": "LH-N-013",
+   "name": "Billboard Live TAIPEI",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "信義區",
+   "address": "臺北市信義區松壽路12號 ATT 4 FUN 7樓",
+   "lat": 25.0356567,
+   "lon": 121.566204,
+   "answers": [
+    "billboardlivetaipei",
+    "billboardlive-taipei",
+    "billboard",
+    "billboardlive"
+   ],
+   "hints": [
+    "Live house，臺北市信義區",
+    "B○○○○○○○○ ○○○○ ○○○○○○",
+    "臺北市信義區松壽路12號"
+   ]
+  },
+  {
+   "id": "LH-N-014",
+   "name": "Corner House 角落文創展演空間",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "南港區",
+   "address": "臺北市南港區忠孝東路六段21號1樓",
+   "lat": 25.0468857,
+   "lon": 121.5826121,
+   "answers": [
+    "cornerhouse角落文創展演空間",
+    "cornerhouse",
+    "角落文創",
+    "cornerhouse角落",
+    "cornerhouse角落文創",
+    "角落文創展演空間"
+   ],
+   "hints": [
+    "Live house，臺北市南港區",
+    "C○○○○○ ○○○○○ ○○○○○○○○",
+    "臺北市南港區忠孝東路六段21號"
+   ]
+  },
+  {
+   "id": "LH-N-015",
+   "name": "CORNER MAX 大角落多功能展演館",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區光復南路102號1樓 華視光復大樓",
+   "lat": 25.0433762,
+   "lon": 121.5575202,
+   "answers": [
+    "cornermax大角落多功能展演館",
+    "cornermax",
+    "大角落",
+    "cornermax大角落",
+    "cornermax大角落多功能",
+    "大角落多功能展演館",
+    "大角落多功能"
+   ],
+   "hints": [
+    "Live house，臺北市大安區",
+    "C○○○○○ ○○○ ○○○○○○○○○",
+    "臺北市大安區光復南路102號"
+   ]
+  },
+  {
+   "id": "LH-N-016",
+   "name": "NUZONE 展演空間",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區市民大道三段198號2樓",
+   "lat": 25.0444023,
+   "lon": 121.5384995,
+   "answers": [
+    "nuzone展演空間",
+    "nuzone",
+    "展演空間"
+   ],
+   "hints": [
+    "Live house，臺北市大安區",
+    "N○○○○○ ○○○○",
+    "臺北市大安區市民大道三段198號"
+   ]
+  },
+  {
+   "id": "LH-N-017",
+   "name": "MOONDOG",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "松山區",
+   "address": "臺北市松山區復興南路一段39號9樓 微風廣場",
+   "lat": 25.0461401,
+   "lon": 121.5441232,
+   "answers": [
+    "moondog",
+    "微風moondog",
+    "微風"
+   ],
+   "hints": [
+    "Live house，臺北市松山區",
+    "M○○○○○○",
+    "臺北市松山區復興南路一段39號"
+   ]
+  },
+  {
+   "id": "LH-N-018",
+   "name": "花漾HANA STAGE",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "中正區",
+   "address": "臺北市中正區仁愛路一段17號10樓",
+   "lat": 25.0392181,
+   "lon": 121.5222283,
+   "answers": [
+    "花漾hanastage",
+    "hanastage",
+    "花漾展演空間",
+    "花漾hana展演空間",
+    "花漾hana",
+    "hana",
+    "花漾",
+    "花樣"
+   ],
+   "hints": [
+    "Live house，臺北市中正區",
+    "花○○○○○ ○○○○○",
+    "臺北市中正區仁愛路一段17號"
+   ]
+  },
+  {
+   "id": "LH-N-019",
+   "name": "杰克音樂 Jack's Studio",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "萬華區",
+   "address": "臺北市萬華區昆明街76號",
+   "lat": 25.0457422,
+   "lon": 121.5055191,
+   "answers": [
+    "杰克音樂jack'sstudio",
+    "jack'sstudio",
+    "杰克音樂",
+    "jacksstudio",
+    "傑克音樂"
+   ],
+   "hints": [
+    "Live house，臺北市萬華區",
+    "杰○○○ ○○○○○○ ○○○○○○",
+    "臺北市萬華區昆明街76號"
+   ]
+  },
+  {
+   "id": "LH-N-020",
+   "name": "野地方 Wild Lab",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "中正區",
+   "address": "臺北市中正區杭州南路一段147號B1",
+   "lat": 25.035952,
+   "lon": 121.5246393,
+   "answers": [
+    "野地方wildlab",
+    "wildlab",
+    "野地方",
+    "小地方展演空間",
+    "小地方"
+   ],
+   "hints": [
+    "Live house，臺北市中正區",
+    "野○○ ○○○○ ○○○",
+    "臺北市中正區杭州南路一段147號"
+   ]
+  },
+  {
+   "id": "LH-N-021",
+   "name": "樂悠悠之口 光復南",
+   "brand": "樂悠悠之口",
+   "branch": "光復南",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區光復南路100號B1",
+   "lat": 25.0435439,
+   "lon": 121.5574917,
+   "answers": [
+    "樂悠悠之口光復南",
+    "樂悠悠之口光復南店",
+    "樂悠悠",
+    "了悠悠之口",
+    "樂悠悠之口"
+   ],
+   "hints": [
+    "Live house，臺北市大安區",
+    "樂○○○○ ○○○",
+    "臺北市大安區光復南路100號"
+   ]
+  },
+  {
+   "id": "LH-N-022",
+   "name": "典空間",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "中山區",
+   "address": "臺北市中山區南京東路三段28號B1",
+   "lat": 25.0517464,
+   "lon": 121.5379105,
+   "answers": [
+    "典空間",
+    "典空間展演空間"
+   ],
+   "hints": [
+    "Live house，臺北市中山區",
+    "典○○",
+    "臺北市中山區南京東路三段28號"
+   ]
+  },
+  {
+   "id": "LH-N-023",
+   "name": "凝聚力展演空間",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "松山區",
+   "address": "臺北市松山區八德路三段106巷1號B1",
+   "lat": 25.0476449,
+   "lon": 121.5537228,
+   "answers": [
+    "凝聚力展演空間",
+    "凝聚力"
+   ],
+   "hints": [
+    "Live house，臺北市松山區",
+    "凝○○○○○○",
+    "臺北市松山區八德路三段106巷1號"
+   ]
+  },
+  {
+   "id": "LH-N-024",
+   "name": "後台 Backstage Café",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區羅斯福路四段1號 臺大綜合體育館2樓206室",
+   "lat": 25.0151009,
+   "lon": 121.5359728,
+   "answers": [
+    "後臺backstagecafe",
+    "backstagecafe",
+    "後臺backstage"
+   ],
+   "hints": [
+    "Live house，臺北市大安區",
+    "後○ ○○○○○○○○○ ○○○○",
+    "臺北市大安區羅斯福路四段1號"
+   ]
+  },
+  {
+   "id": "LH-N-025",
+   "name": "月讀館貝洛音樂中心 StudioLiveHouse PEPEROLL",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "中正區",
+   "address": "臺北市中正區羅斯福路一段94號B1",
+   "lat": 25.0300271,
+   "lon": 121.5199764,
+   "answers": [
+    "月讀館貝洛音樂中心studiolivehousepeperoll",
+    "peperoll",
+    "studiolivehousepeperoll",
+    "月讀館",
+    "貝洛音樂中心",
+    "月讀館貝洛音樂中心"
+   ],
+   "hints": [
+    "Live house，臺北市中正區",
+    "月○○○○○○○○ ○○○○○○○○○○○○○○○ ○○○○○○○○",
+    "臺北市中正區羅斯福路一段94號"
+   ]
+  },
+  {
+   "id": "LH-N-026",
+   "name": "魔法劇場",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "萬華區",
+   "address": "臺北市萬華區武昌街二段21號2樓",
+   "lat": 25.0445207,
+   "lon": 121.5080357,
+   "answers": [
+    "魔法劇場",
+    "魔法劇場magictheater",
+    "magictheater"
+   ],
+   "hints": [
+    "Live house，臺北市萬華區",
+    "魔○○○",
+    "臺北市萬華區武昌街二段21號"
+   ]
+  },
+  {
+   "id": "LH-N-027",
+   "name": "偶遇 Encounter",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "中正區",
+   "address": "臺北市中正區博愛路80號",
+   "lat": 25.0445366,
+   "lon": 121.5113726,
+   "answers": [
+    "偶遇encounter",
+    "encounter",
+    "偶遇"
+   ],
+   "hints": [
+    "Live house，臺北市中正區",
+    "偶○ ○○○○○○○○○",
+    "臺北市中正區博愛路80號"
+   ]
+  },
+  {
+   "id": "LH-N-028",
+   "name": "北流卡夫卡 KAFKA by TMC",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "南港區",
+   "address": "臺北市南港區市民大道八段99號5樓",
+   "lat": 25.0527147,
+   "lon": 121.5984226,
+   "answers": [
+    "北流卡夫卡kafkabytmc",
+    "kafkabytmc",
+    "北流卡夫卡"
+   ],
+   "hints": [
+    "Live house，臺北市南港區",
+    "北○○○○ ○○○○○ ○○ ○○○",
+    "臺北市南港區市民大道八段99號"
+   ]
+  },
+  {
+   "id": "LH-N-029",
+   "name": "台北月見ル君想フ",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區潮州街102號",
+   "lat": 25.0288926,
+   "lon": 121.5256402,
+   "answers": [
+    "臺北月見ル君想フ",
+    "月見ル君想フ臺北",
+    "tsukimirutaipei",
+    "月見ル君想フ"
+   ],
+   "hints": [
+    "Live house，臺北市大安區",
+    "台○○○○○○○",
+    "臺北市大安區潮州街102號"
+   ]
+  },
+  {
+   "id": "LH-N-030",
+   "name": "濕地 Venue B1",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "中山區",
+   "address": "臺北市中山區林森北路107巷10號B1",
+   "lat": 25.0501254,
+   "lon": 121.5254376,
+   "answers": [
+    "濕地venueb1",
+    "濕地",
+    "venueb1",
+    "濕地venue",
+    "venue"
+   ],
+   "hints": [
+    "Live house，臺北市中山區",
+    "濕○ ○○○○○ ○○",
+    "臺北市中山區林森北路107巷10號"
+   ]
+  },
+  {
+   "id": "LH-N-031",
+   "name": "外域 Outland",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺北市",
+   "district": "內湖區",
+   "address": "臺北市內湖區成功路四段61巷8弄6號B1",
+   "lat": 25.0819718,
+   "lon": 121.5928971,
+   "answers": [
+    "外域outland",
+    "outland",
+    "外域"
+   ],
+   "hints": [
+    "Live house，臺北市內湖區",
+    "外○ ○○○○○○○",
+    "臺北市內湖區成功路四段61巷8弄6號"
+   ]
+  },
+  {
+   "id": "LH-N-032",
+   "name": "狀態音樂",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "新北市",
+   "district": "板橋區",
+   "address": "新北市板橋區中山路二段101號B1",
+   "lat": 25.0162529,
+   "lon": 121.4744844,
+   "answers": [
+    "狀態音樂",
+    "fuzzartspace",
+    "狀態音樂fuzz",
+    "fuzz"
+   ],
+   "hints": [
+    "Live house，新北市板橋區",
+    "狀○○○",
+    "新北市板橋區中山路二段101號"
+   ]
+  },
+  {
+   "id": "LH-N-033",
+   "name": "時藝劇場",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "新北市",
+   "district": "三重區",
+   "address": "新北市三重區正義南路86巷2號",
+   "lat": 25.0578624,
+   "lon": 121.4991362,
+   "answers": [
+    "時藝劇場",
+    "時藝劇場shiyitheater",
+    "時翼劇場",
+    "shiyitheater"
+   ],
+   "hints": [
+    "Live house，新北市三重區",
+    "時○○○",
+    "新北市三重區正義南路86巷2號"
+   ]
+  },
+  {
+   "id": "LH-N-034",
+   "name": "美河Live Stage",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "新北市",
+   "district": "新店區",
+   "address": "新北市新店區中央路157號6樓",
+   "lat": 24.9725127,
+   "lon": 121.5305511,
+   "answers": [
+    "美河livestage",
+    "meholivestage",
+    "美河live",
+    "美河",
+    "livestage"
+   ],
+   "hints": [
+    "Live house，新北市新店區",
+    "美○○○○○ ○○○○○",
+    "新北市新店區中央路157號"
+   ]
+  },
+  {
+   "id": "LH-N-035",
+   "name": "Clash New Taipei",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "新北市",
+   "district": "蘆洲區",
+   "address": "新北市蘆洲區重陽一街38號B1之1",
+   "lat": 25.08182,
+   "lon": 121.4811007,
+   "answers": [
+    "clashnewtaipei",
+    "clash",
+    "clash新北"
+   ],
+   "hints": [
+    "Live house，新北市蘆洲區",
+    "C○○○○ ○○○ ○○○○○○",
+    "新北市蘆洲區重陽一街38號"
+   ]
+  },
+  {
+   "id": "LH-N-036",
+   "name": "ThERE CAFE & LIVE HOUsE",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "桃園市",
+   "district": "桃園區",
+   "address": "桃園市桃園區復興路454號B1",
+   "lat": 24.9912645,
+   "lon": 121.3020957,
+   "answers": [
+    "therecafe&livehouse",
+    "therecafe",
+    "there",
+    "therecafe&"
+   ],
+   "hints": [
+    "Live house，桃園市桃園區",
+    "T○○○○ ○○○○ ○ ○○○○ ○○○○○",
+    "桃園市桃園區復興路454號"
+   ]
+  },
+  {
+   "id": "LH-N-037",
+   "name": "風livehouse",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "新竹市",
+   "district": "東區",
+   "address": "新竹市東區東大路一段1號 新竹公園內",
+   "lat": 24.8007509,
+   "lon": 120.9768483,
+   "answers": [
+    "風livehouse",
+    "windlivehouse",
+    "wind"
+   ],
+   "hints": [
+    "Live house，新竹市東區",
+    "風○○○○○○○○○",
+    "新竹市東區東大路一段1號"
+   ]
+  },
+  {
+   "id": "LH-N-038",
+   "name": "彌聲 Mixing Studio",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "新竹市",
+   "district": "東區",
+   "address": "新竹市東區林森路32號7樓",
+   "lat": 24.8018249,
+   "lon": 120.9687306,
+   "answers": [
+    "彌聲mixingstudio",
+    "彌聲",
+    "mixingstudio"
+   ],
+   "hints": [
+    "Live house，新竹市東區",
+    "彌○ ○○○○○○ ○○○○○○",
+    "新竹市東區林森路32號"
+   ]
+  },
+  {
+   "id": "LH-N-039",
+   "name": "臺北小巨蛋",
+   "brand": "",
+   "branch": "",
+   "category": "large_venue",
+   "category_label": "大型演出場館",
+   "city": "臺北市",
+   "district": "松山區",
+   "address": "臺北市松山區南京東路四段2號",
+   "lat": 25.0506985,
+   "lon": 121.5501221,
+   "answers": [
+    "臺北小巨蛋",
+    "taipeiarena",
+    "小巨蛋"
+   ],
+   "hints": [
+    "大型演出場館，臺北市松山區",
+    "臺○○○○",
+    "臺北市松山區南京東路四段2號"
+   ]
+  },
+  {
+   "id": "LH-N-040",
+   "name": "台北流行音樂中心",
+   "brand": "",
+   "branch": "",
+   "category": "large_venue",
+   "category_label": "大型演出場館",
+   "city": "臺北市",
+   "district": "南港區",
+   "address": "臺北市南港區市民大道八段99號",
+   "lat": 25.0516338,
+   "lon": 121.5993892,
+   "answers": [
+    "臺北流行音樂中心",
+    "taipeimusiccenter",
+    "北流",
+    "tmc"
+   ],
+   "hints": [
+    "大型演出場館，臺北市南港區",
+    "台○○○○○○○",
+    "臺北市南港區市民大道八段99號"
+   ]
+  },
+  {
+   "id": "LH-N-041",
+   "name": "Zepp New Taipei",
+   "brand": "",
+   "branch": "",
+   "category": "large_venue",
+   "category_label": "大型演出場館",
+   "city": "新北市",
+   "district": "新莊區",
+   "address": "新北市新莊區新北大道四段3號8樓 宏匯廣場",
+   "lat": 25.0597821,
+   "lon": 121.4494133,
+   "answers": [
+    "zeppnewtaipei",
+    "zepp新北",
+    "zepp"
+   ],
+   "hints": [
+    "大型演出場館，新北市新莊區",
+    "Z○○○ ○○○ ○○○○○○",
+    "新北市新莊區新北大道四段3號"
+   ]
+  },
+  {
+   "id": "LH-N-042",
+   "name": "臺北大巨蛋",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "臺北市",
+   "district": "信義區",
+   "address": "臺北市信義區忠孝東路四段515號",
+   "lat": 25.0424051,
+   "lon": 121.5595809,
+   "answers": [
+    "臺北大巨蛋",
+    "taipeidome",
+    "遠雄巨蛋",
+    "大巨蛋"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，臺北市信義區",
+    "臺○○○○",
+    "臺北市信義區忠孝東路四段515號"
+   ]
+  },
+  {
+   "id": "LH-N-043",
+   "name": "台北國際會議中心 TICC",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "臺北市",
+   "district": "信義區",
+   "address": "臺北市信義區信義路五段1號",
+   "lat": 25.0335834,
+   "lon": 121.56077,
+   "answers": [
+    "臺北國際會議中心ticc",
+    "ticc",
+    "taipeiinternationalconventioncenter",
+    "臺北國際會議中心",
+    "國際會議中心ticc",
+    "國際會議中心"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，臺北市信義區",
+    "台○○○○○○○ ○○○○",
+    "臺北市信義區信義路五段1號"
+   ]
+  },
+  {
+   "id": "LH-N-044",
+   "name": "南港展覽館1館",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "臺北市",
+   "district": "南港區",
+   "address": "臺北市南港區經貿二路1號",
+   "lat": 25.0563626,
+   "lon": 121.617342,
+   "answers": [
+    "南港展覽館1館",
+    "taipeinangangexhibitioncenterhall1",
+    "南港展覽館",
+    "tainex1"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，臺北市南港區",
+    "南○○○○○○",
+    "臺北市南港區經貿二路1號"
+   ]
+  },
+  {
+   "id": "LH-N-045",
+   "name": "林口體育館",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "桃園市",
+   "district": "龜山區",
+   "address": "桃園市龜山區文化一路250號 國立體育大學",
+   "lat": 25.0344562,
+   "lon": 121.3835369,
+   "answers": [
+    "林口體育館",
+    "國立體育大學綜合體育館",
+    "linkougymnasium"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，桃園市龜山區",
+    "林○○○○",
+    "桃園市龜山區文化一路250號"
+   ]
+  },
+  {
+   "id": "LH-N-046",
+   "name": "新北市工商展覽中心",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "新北市",
+   "district": "五股區",
+   "address": "新北市五股區五權路1號",
+   "lat": 25.0648936,
+   "lon": 121.4476357,
+   "answers": [
+    "新北市工商展覽中心",
+    "新北工商展覽中心",
+    "newtaipeicityindustrialandcommercialexhibitioncenter",
+    "五股工商展覽館",
+    "五股工商展覽中心",
+    "五股工商",
+    "五股展覽館",
+    "新北工商",
+    "五股",
+    "五股工商展演中心",
+    "工商展覽中心",
+    "工商"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，新北市五股區",
+    "新○○○○○○○○",
+    "新北市五股區五權路1號"
+   ]
+  },
+  {
+   "id": "LH-N-047",
+   "name": "樂天桃園棒球場",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "桃園市",
+   "district": "中壢區",
+   "address": "桃園市中壢區領航北路一段1號",
+   "lat": 25.0009753,
+   "lon": 121.2003927,
+   "answers": [
+    "樂天桃園棒球場",
+    "rakutentaoyuanbaseballstadium",
+    "桃園棒球場",
+    "棒球場"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，桃園市中壢區",
+    "樂○○○○○○",
+    "桃園市中壢區領航北路一段1號"
+   ]
+  },
+  {
+   "id": "LH-N-048",
+   "name": "桃園會展中心 MESSE TAOYUAN",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "桃園市",
+   "district": "中壢區",
+   "address": "桃園市中壢區領航北路一段99號",
+   "lat": 25.0031764,
+   "lon": 121.2004892,
+   "answers": [
+    "桃園會展中心messetaoyuan",
+    "messetaoyuan",
+    "桃園會展中心",
+    "會展中心messetaoyuan",
+    "會展中心"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，桃園市中壢區",
+    "桃○○○○○ ○○○○○ ○○○○○○○",
+    "桃園市中壢區領航北路一段99號"
+   ]
+  },
+  {
+   "id": "LH-N-049",
+   "name": "新莊體育館",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "新北市",
+   "district": "新莊區",
+   "address": "新北市新莊區中華路一段75號",
+   "lat": 25.0408386,
+   "lon": 121.4517008,
+   "answers": [
+    "新莊體育館",
+    "xinzhuanggymnasium"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，新北市新莊區",
+    "新○○○○",
+    "新北市新莊區中華路一段75號"
+   ]
+  },
+  {
+   "id": "LH-N-050",
+   "name": "臺灣大學綜合體育館",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區羅斯福路四段1號",
+   "lat": 25.0151009,
+   "lon": 121.5359728,
+   "answers": [
+    "臺灣大學綜合體育館",
+    "臺大體育館",
+    "ntusportscenter",
+    "臺大綜合體育館"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，臺北市大安區",
+    "臺○○○○○○○○",
+    "臺北市大安區羅斯福路四段1號"
+   ]
+  },
+  {
+   "id": "LH-N-051",
+   "name": "和平籃球館",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區敦南街76巷28號",
+   "lat": 25.0207433,
+   "lon": 121.5466848,
+   "answers": [
+    "和平籃球館",
+    "hepingbasketballgymnasium",
+    "和平籃球場",
+    "和平體育館",
+    "和平籃球體育館",
+    "和平籃球體育場"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，臺北市大安區",
+    "和○○○○",
+    "臺北市大安區敦南街76巷28號"
+   ]
+  },
+  {
+   "id": "LH-N-052",
+   "name": "天母體育館",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "臺北市",
+   "district": "士林區",
+   "address": "臺北市士林區忠誠路二段101號",
+   "lat": 25.1162216,
+   "lon": 121.536529,
+   "answers": [
+    "天母體育館",
+    "tianmugymnasium"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，臺北市士林區",
+    "天○○○○",
+    "臺北市士林區忠誠路二段101號"
+   ]
+  },
+  {
+   "id": "LH-N-053",
+   "name": "國父紀念館",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "臺北市",
+   "district": "信義區",
+   "address": "臺北市信義區仁愛路四段505號",
+   "lat": 25.0399868,
+   "lon": 121.5602911,
+   "answers": [
+    "國父紀念館",
+    "sunyat-senmemorialhall",
+    "國父紀念館大會堂"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，臺北市信義區",
+    "國○○○○",
+    "臺北市信義區仁愛路四段505號"
+   ]
+  },
+  {
+   "id": "LH-N-054",
+   "name": "Sappho Live Jazz",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "中山區",
+   "address": "臺北市中山區林森北路500號B1",
+   "lat": 25.0618017,
+   "lon": 121.5254269,
+   "answers": [
+    "sappholivejazz",
+    "sappho",
+    "sappholivejazztaipei"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市中山區",
+    "S○○○○○ ○○○○ ○○○○",
+    "臺北市中山區林森北路500號"
+   ]
+  },
+  {
+   "id": "LH-N-055",
+   "name": "台北藍調 Blue Note Taipei",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區羅斯福路三段171號4樓",
+   "lat": 25.0214096,
+   "lon": 121.5276597,
+   "answers": [
+    "臺北藍調bluenotetaipei",
+    "bluenotetaipei",
+    "bluenote",
+    "臺北藍調",
+    "藍調bluenotetaipei",
+    "藍調"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市大安區",
+    "台○○○ ○○○○ ○○○○ ○○○○○○",
+    "臺北市大安區羅斯福路三段171號"
+   ]
+  },
+  {
+   "id": "LH-N-056",
+   "name": "SMEXY音樂餐廳",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "松山區",
+   "address": "臺北市松山區民生東路三段131號B1",
+   "lat": 25.0579464,
+   "lon": 121.5479281,
+   "answers": [
+    "smexy音樂餐廳",
+    "smexy"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市松山區",
+    "S○○○○○○○○",
+    "臺北市松山區民生東路三段131號"
+   ]
+  },
+  {
+   "id": "LH-N-057",
+   "name": "EZ5音樂餐廳",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區安和路二段211號",
+   "lat": 25.0260688,
+   "lon": 121.5501928,
+   "answers": [
+    "ez5音樂餐廳",
+    "ez5",
+    "ez5livehouse"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市大安區",
+    "E○○○○○○",
+    "臺北市大安區安和路二段211號"
+   ]
+  },
+  {
+   "id": "LH-N-058",
+   "name": "Oldie Goodie Live Bar",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區羅斯福路三段171號2樓",
+   "lat": 25.021409,
+   "lon": 121.5276986,
+   "answers": [
+    "oldiegoodielivebar",
+    "oldiegoodie",
+    "oldiegoodielivemusichouse",
+    "oldiegoodielive"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市大安區",
+    "O○○○○ ○○○○○○ ○○○○ ○○○",
+    "臺北市大安區羅斯福路三段171號"
+   ]
+  },
+  {
+   "id": "LH-N-059",
+   "name": "Super 346 Live House",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "中山區",
+   "address": "臺北市中山區松江路25巷40號",
+   "lat": 25.047678,
+   "lon": 121.534572,
+   "answers": [
+    "super346livehouse",
+    "super346"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市中山區",
+    "S○○○○ ○○○ ○○○○ ○○○○○",
+    "臺北市中山區松江路25巷40號"
+   ]
+  },
+  {
+   "id": "LH-N-060",
+   "name": "Music Corner 角落音樂餐廳",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "中山區",
+   "address": "臺北市中山區建國北路一段156號",
+   "lat": 25.0516334,
+   "lon": 121.5364137,
+   "answers": [
+    "musiccorner角落音樂餐廳",
+    "musiccorner",
+    "角落音樂餐廳",
+    "musiccorner角落"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市中山區",
+    "M○○○○ ○○○○○○ ○○○○○○",
+    "臺北市中山區建國北路一段156號"
+   ]
+  },
+  {
+   "id": "LH-N-061",
+   "name": "海馬207 音樂藝文餐坊",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "萬華區",
+   "address": "臺北市萬華區西園路一段145號B2-22",
+   "lat": 25.0361183,
+   "lon": 121.4995112,
+   "answers": [
+    "海馬207音樂藝文餐坊",
+    "海馬207",
+    "音樂藝文餐坊"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市萬華區",
+    "海○○○○ ○○○○○○",
+    "臺北市萬華區西園路一段145號"
+   ]
+  },
+  {
+   "id": "LH-N-062",
+   "name": "dixielane 迪士巷咖啡",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "大同區",
+   "address": "臺北市大同區迪化街一段117號",
+   "lat": 25.0573432,
+   "lon": 121.5098301,
+   "answers": [
+    "dixielane迪士巷咖啡",
+    "dixielane",
+    "dixielanecoffeexjazz",
+    "迪士巷咖啡",
+    "dixielane迪士巷",
+    "迪士巷"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市大同區",
+    "d○○○○○○○○ ○○○○○",
+    "臺北市大同區迪化街一段117號"
+   ]
+  },
+  {
+   "id": "LH-N-063",
+   "name": "ONYX Jazz Club",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "萬華區",
+   "address": "臺北市萬華區康定路19號",
+   "lat": 25.0454023,
+   "lon": 121.5032669,
+   "answers": [
+    "onyxjazzclub",
+    "onyx",
+    "onyxjazz"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市萬華區",
+    "O○○○ ○○○○ ○○○○",
+    "臺北市萬華區康定路19號"
+   ]
+  },
+  {
+   "id": "LH-N-064",
+   "name": "Rev-Now",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "大安區",
+   "address": "臺北市大安區延吉街259號B1",
+   "lat": 25.0343934,
+   "lon": 121.5566692,
+   "answers": [
+    "rev-now",
+    "revnow",
+    "rev-nowtaipei"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市大安區",
+    "R○○○○○○",
+    "臺北市大安區延吉街259號"
+   ]
+  },
+  {
+   "id": "LH-N-065",
+   "name": "Kahu Craft Beer Garden",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺北市",
+   "district": "北投區",
+   "address": "臺北市北投區溫泉路103-1號",
+   "lat": 25.1364166,
+   "lon": 121.5112838,
+   "answers": [
+    "kahucraftbeergarden",
+    "kahu啤酒花園",
+    "kahucraftbeergarden新北投",
+    "新北投"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺北市北投區",
+    "K○○○ ○○○○○ ○○○○ ○○○○○○",
+    "臺北市北投區溫泉路103-1號"
+   ]
+  },
+  {
+   "id": "LH-S-001",
+   "name": "LIVE WAREHOUSE",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區大義街2-5號C10（駁二大義倉庫）",
+   "lat": 22.6183516,
+   "lon": 120.2858955,
+   "answers": [
+    "livewarehouse",
+    "駁二livewarehouse",
+    "高雄livewarehouse",
+    "駁二live",
+    "warehouse",
+    "高雄live"
+   ],
+   "hints": [
+    "Live house，高雄市鹽埕區",
+    "L○○○ ○○○○○○○○○",
+    "高雄市鹽埕區大義街2-5號"
+   ]
+  },
+  {
+   "id": "LH-S-002",
+   "name": "洛克音樂藝文展演空間",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "高雄市",
+   "district": "前金區",
+   "address": "高雄市前金區六合二路145號B1",
+   "lat": 22.6308694,
+   "lon": 120.296442,
+   "answers": [
+    "洛克音樂藝文展演空間",
+    "洛克音樂",
+    "rockmusiclivehouse",
+    "洛克livehouse",
+    "洛克",
+    "洛克音樂藝文",
+    "rockmusic",
+    "洛克live"
+   ],
+   "hints": [
+    "Live house，高雄市前金區",
+    "洛○○○○○○○○○",
+    "高雄市前金區六合二路145號"
+   ]
+  },
+  {
+   "id": "LH-S-003",
+   "name": "百樂門酒館",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "高雄市",
+   "district": "新興區",
+   "address": "高雄市新興區中山一路276號",
+   "lat": 22.6352393,
+   "lon": 120.3026099,
+   "answers": [
+    "百樂門酒館",
+    "百樂門",
+    "paramountbar",
+    "paramount"
+   ],
+   "hints": [
+    "Live house，高雄市新興區",
+    "百○○○○",
+    "高雄市新興區中山一路276號"
+   ]
+  },
+  {
+   "id": "LH-S-004",
+   "name": "後台 Backstage Live",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "高雄市",
+   "district": "苓雅區",
+   "address": "高雄市苓雅區海邊路15-3號（鯨魚堤岸3館）",
+   "lat": 22.6160456,
+   "lon": 120.2924343,
+   "answers": [
+    "後臺backstagelive",
+    "後臺",
+    "backstagelive",
+    "backstage",
+    "高雄後臺"
+   ],
+   "hints": [
+    "Live house，高雄市苓雅區",
+    "後○ ○○○○○○○○○ ○○○○",
+    "高雄市苓雅區海邊路15-3號"
+   ]
+  },
+  {
+   "id": "LH-S-005",
+   "name": "Rocks 岩石音樂",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區平等路152號B1",
+   "lat": 22.6215159,
+   "lon": 120.3516897,
+   "answers": [
+    "rocks岩石音樂",
+    "岩石音樂",
+    "rocks",
+    "rockslivehouse",
+    "岩石空間"
+   ],
+   "hints": [
+    "Live house，高雄市鳳山區",
+    "R○○○○ ○○○○",
+    "高雄市鳳山區平等路152號"
+   ]
+  },
+  {
+   "id": "LH-S-006",
+   "name": "TCRC Livehouse",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺南市",
+   "district": "中西區",
+   "address": "臺南市中西區西門路二段314號B1",
+   "lat": 22.9970216,
+   "lon": 120.2003493,
+   "answers": [
+    "tcrclivehouse",
+    "tcrc",
+    "thecheckeredrecordclub",
+    "前科累累俱樂部",
+    "t.c.r.c.",
+    "臺南tcrc"
+   ],
+   "hints": [
+    "Live house，臺南市中西區",
+    "T○○○ ○○○○○○○○○",
+    "臺南市中西區西門路二段314號"
+   ]
+  },
+  {
+   "id": "LH-S-007",
+   "name": "漂丿白鷺 Live House",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺南市",
+   "district": "東區",
+   "address": "臺南市東區北門路二段16號（臺南文化創意產業園區）",
+   "lat": 22.999129,
+   "lon": 120.21273,
+   "answers": [
+    "漂丿白鷺livehouse",
+    "漂丿白鷺",
+    "臺南文化創意產業園區漂丿白鷺",
+    "漂丿白鷺live",
+    "文化創意產業園區漂丿白鷺"
+   ],
+   "hints": [
+    "Live house，臺南市東區",
+    "漂○○○ ○○○○ ○○○○○",
+    "臺南市東區北門路二段16號"
+   ]
+  },
+  {
+   "id": "LH-S-008",
+   "name": "新城視展演空間",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "臺南市",
+   "district": "中西區",
+   "address": "臺南市中西區民族路三段190號B1-2",
+   "lat": 22.9994376,
+   "lon": 120.1946438,
+   "answers": [
+    "新城視展演空間",
+    "seety新城視展演空間",
+    "seety",
+    "新城視",
+    "seety新城視"
+   ],
+   "hints": [
+    "Live house，臺南市中西區",
+    "新○○○○○○",
+    "臺南市中西區民族路三段190號"
+   ]
+  },
+  {
+   "id": "LH-S-009",
+   "name": "25×40藝文空間",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "嘉義市",
+   "district": "",
+   "address": "嘉義市中正路554號",
+   "lat": 23.4796272,
+   "lon": 120.456738,
+   "answers": [
+    "25×40藝文空間",
+    "25x40藝文空間",
+    "25x40",
+    "25×40"
+   ],
+   "hints": [
+    "Live house，嘉義市",
+    "2○○○○○○○○",
+    "嘉義市中正路554號"
+   ]
+  },
+  {
+   "id": "LH-S-010",
+   "name": "肆·我 MOI.Lab 藝文活動空間",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市勝利路161號",
+   "lat": 22.6790859,
+   "lon": 120.4820499,
+   "answers": [
+    "肆·我moi.lab藝文活動空間",
+    "肆我",
+    "moi.lab",
+    "肆·我",
+    "藝文活動空間"
+   ],
+   "hints": [
+    "Live house，屏東縣屏東市",
+    "肆○○ ○○○○○○○ ○○○○○○",
+    "屏東縣屏東市勝利路161號"
+   ]
+  },
+  {
+   "id": "LH-S-011",
+   "name": "屏東B1music",
+   "brand": "",
+   "branch": "",
+   "category": "livehouse",
+   "category_label": "Live house",
+   "city": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市林森路64號B1",
+   "lat": 22.6727851,
+   "lon": 120.4928365,
+   "answers": [
+    "屏東b1music",
+    "b1music"
+   ],
+   "hints": [
+    "Live house，屏東縣屏東市",
+    "屏○○○○○○○○",
+    "屏東縣屏東市林森路64號"
+   ]
+  },
+  {
+   "id": "LH-S-012",
+   "name": "高雄流行音樂中心",
+   "brand": "",
+   "branch": "",
+   "category": "large_venue",
+   "category_label": "大型演出場館",
+   "city": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區真愛路1號",
+   "lat": 22.6179971,
+   "lon": 120.2885824,
+   "answers": [
+    "高雄流行音樂中心",
+    "高流",
+    "kmc",
+    "kaohsiungmusiccenter",
+    "kaohsiungpopmusiccenter",
+    "海音館",
+    "haiyinhall"
+   ],
+   "hints": [
+    "大型演出場館，高雄市鹽埕區",
+    "高○○○○○○○",
+    "高雄市鹽埕區真愛路1號"
+   ]
+  },
+  {
+   "id": "LH-S-013",
+   "name": "高雄巨蛋",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "高雄市",
+   "district": "左營區",
+   "address": "高雄市左營區博愛二路757號",
+   "lat": 22.6686073,
+   "lon": 120.3019101,
+   "answers": [
+    "高雄巨蛋",
+    "kaohsiungarena"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，高雄市左營區",
+    "高○○○",
+    "高雄市左營區博愛二路757號"
+   ]
+  },
+  {
+   "id": "LH-S-014",
+   "name": "高雄國家體育場",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "高雄市",
+   "district": "左營區",
+   "address": "高雄市左營區世運大道100號",
+   "lat": 22.7028535,
+   "lon": 120.2936331,
+   "answers": [
+    "高雄國家體育場",
+    "世運主場館",
+    "kaohsiungnationalstadium",
+    "nationalstadium",
+    "國家體育場"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，高雄市左營區",
+    "高○○○○○○",
+    "高雄市左營區世運大道100號"
+   ]
+  },
+  {
+   "id": "LH-S-015",
+   "name": "R23糖倉會展中心",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "高雄市",
+   "district": "橋頭區",
+   "address": "高雄市橋頭區糖廠路24號",
+   "lat": 22.7587723,
+   "lon": 120.3136401,
+   "answers": [
+    "r23糖倉會展中心",
+    "r23糖倉",
+    "r23"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，高雄市橋頭區",
+    "R○○○○○○○○",
+    "高雄市橋頭區糖廠路24號"
+   ]
+  },
+  {
+   "id": "LH-S-016",
+   "name": "美德客音樂餐酒館",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區七賢三路43號",
+   "lat": 22.6234647,
+   "lon": 120.2804866,
+   "answers": [
+    "美德客音樂餐酒館",
+    "madkerlivehouse&restaurant",
+    "madker",
+    "美德客",
+    "美德客音樂",
+    "madkerlivehouse&"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，高雄市鹽埕區",
+    "美○○○○○○○",
+    "高雄市鹽埕區七賢三路43號"
+   ]
+  },
+  {
+   "id": "LH-S-017",
+   "name": "藍色狂想音樂餐廳",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "高雄市",
+   "district": "苓雅區",
+   "address": "高雄市苓雅區五福一路111號",
+   "lat": 22.6270135,
+   "lon": 120.313418,
+   "answers": [
+    "藍色狂想音樂餐廳",
+    "藍色狂想",
+    "bluefantasymusicpub&bar",
+    "bluefantasy",
+    "bluefantasymusicpub&"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，高雄市苓雅區",
+    "藍○○○○○○○",
+    "高雄市苓雅區五福一路111號"
+   ]
+  },
+  {
+   "id": "LH-S-018",
+   "name": "馬沙里斯爵士酒館",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "高雄市",
+   "district": "新興區",
+   "address": "高雄市新興區中正四路71號2樓",
+   "lat": 22.6303667,
+   "lon": 120.2996241,
+   "answers": [
+    "馬沙里斯爵士酒館",
+    "marsalisbar",
+    "marsalis",
+    "馬沙里斯"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，高雄市新興區",
+    "馬○○○○○○○",
+    "高雄市新興區中正四路71號"
+   ]
+  },
+  {
+   "id": "LH-S-019",
+   "name": "山寨音樂餐廳",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "高雄市",
+   "district": "前金區",
+   "address": "高雄市前金區新盛二街75號",
+   "lat": 22.6285502,
+   "lon": 120.2970505,
+   "answers": [
+    "山寨音樂餐廳",
+    "山寨"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，高雄市前金區",
+    "山○○○○○",
+    "高雄市前金區新盛二街75號"
+   ]
+  },
+  {
+   "id": "LH-S-020",
+   "name": "On Air播放吧音樂餐廳",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "高雄市",
+   "district": "三民區",
+   "address": "高雄市三民區十全二路188號1樓",
+   "lat": 22.6460191,
+   "lon": 120.2977607,
+   "answers": [
+    "onair播放吧音樂餐廳",
+    "onair",
+    "播放吧",
+    "air播放吧音樂餐廳",
+    "onair播放吧",
+    "air播放吧"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，高雄市三民區",
+    "O○ ○○○○○○○○○○",
+    "高雄市三民區十全二路188號"
+   ]
+  },
+  {
+   "id": "LH-S-021",
+   "name": "爵式",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區真愛路1號2樓",
+   "lat": 22.6179971,
+   "lon": 120.2885824,
+   "answers": [
+    "爵式",
+    "爵式wijazzrecords",
+    "wijazzrecords",
+    "wijazz"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，高雄市鹽埕區",
+    "爵○",
+    "高雄市鹽埕區真愛路1號"
+   ]
+  },
+  {
+   "id": "LH-S-022",
+   "name": "海邊的卡夫卡-高流店",
+   "brand": "海邊的卡夫卡",
+   "branch": "高流店",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區真愛路1號1樓",
+   "lat": 22.6179971,
+   "lon": 120.2885824,
+   "answers": [
+    "海邊的卡夫卡-高流店",
+    "海邊的卡夫卡高流店",
+    "海邊卡夫卡",
+    "海邊的卡夫卡"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，高雄市鹽埕區",
+    "海○○○○○○○○○",
+    "高雄市鹽埕區真愛路1號"
+   ]
+  },
+  {
+   "id": "LH-S-023",
+   "name": "Loi了咖啡 音樂展演空間",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "高雄市",
+   "district": "新興區",
+   "address": "高雄市新興區民主路26號",
+   "lat": 22.6332679,
+   "lon": 120.2999395,
+   "answers": [
+    "loi了咖啡音樂展演空間",
+    "loi了咖啡",
+    "loi了",
+    "loi了咖啡音樂",
+    "音樂展演空間"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，高雄市新興區",
+    "L○○○○○ ○○○○○○",
+    "高雄市新興區民主路26號"
+   ]
+  },
+  {
+   "id": "LH-S-024",
+   "name": "Summertime微醺音樂餐酒館",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "高雄市",
+   "district": "",
+   "address": "高雄市和平一路285號",
+   "lat": 22.6328849,
+   "lon": 120.3167773,
+   "answers": [
+    "summertime微醺音樂餐酒館",
+    "summertime",
+    "微醺音樂餐酒館",
+    "summertime微醺音樂",
+    "微醺音樂"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，高雄市",
+    "S○○○○○○○○○○○○○○○○",
+    "高雄市和平一路285號"
+   ]
+  },
+  {
+   "id": "LH-S-025",
+   "name": "Molynn Piano Bar",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "高雄市",
+   "district": "",
+   "address": "高雄市成功一路234號",
+   "lat": 22.6176953,
+   "lon": 120.2965481,
+   "answers": [
+    "molynnpianobar",
+    "molynn",
+    "molynnpiano"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，高雄市",
+    "M○○○○○ ○○○○○ ○○○",
+    "高雄市成功一路234號"
+   ]
+  },
+  {
+   "id": "LH-S-026",
+   "name": "老拓音樂餐廳",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺南市",
+   "district": "",
+   "address": "臺南市健康路二段351號",
+   "lat": 22.9817998,
+   "lon": 120.1877753,
+   "answers": [
+    "老拓音樂餐廳",
+    "老拓"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺南市",
+    "老○○○○○",
+    "臺南市健康路二段351號"
+   ]
+  },
+  {
+   "id": "LH-S-027",
+   "name": "哩賀音樂酒吧",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺南市",
+   "district": "",
+   "address": "臺南市公園路128之26號",
+   "lat": 22.998893,
+   "lon": 120.20764,
+   "answers": [
+    "哩賀音樂酒吧",
+    "哩賀",
+    "哩賀音樂"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺南市",
+    "哩○○○○○",
+    "臺南市公園路128之26號"
+   ]
+  },
+  {
+   "id": "LH-S-028",
+   "name": "宅·J House 爵士酒吧",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺南市",
+   "district": "中西區",
+   "address": "臺南市中西區西門路二段25巷1號3樓",
+   "lat": 22.9910696,
+   "lon": 120.197583,
+   "answers": [
+    "宅·jhouse爵士酒吧",
+    "jhousecoffeebar&jazz",
+    "宅jhouse",
+    "jhouse",
+    "宅·j",
+    "宅·jhouse",
+    "宅·jhouse爵士",
+    "宅j"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺南市中西區",
+    "宅○○ ○○○○○ ○○○○",
+    "臺南市中西區西門路二段25巷1號"
+   ]
+  },
+  {
+   "id": "LH-S-029",
+   "name": "Midtown Tainan",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺南市",
+   "district": "",
+   "address": "臺南市臨安路一段234號",
+   "lat": 23.001654,
+   "lon": 120.1941534,
+   "answers": [
+    "midtowntainan",
+    "midtowntainanwinebar&livehouse",
+    "midtowntainanwinebar&"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺南市",
+    "M○○○○○○ ○○○○○○",
+    "臺南市臨安路一段234號"
+   ]
+  },
+  {
+   "id": "LH-S-030",
+   "name": "胖廚西式音樂餐廳",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "臺南市",
+   "district": "",
+   "address": "臺南市公園路128-32號",
+   "lat": 22.998893,
+   "lon": 120.20764,
+   "answers": [
+    "胖廚西式音樂餐廳",
+    "胖廚",
+    "胖廚西式"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，臺南市",
+    "胖○○○○○○○",
+    "臺南市公園路128-32號"
+   ]
+  },
+  {
+   "id": "LH-S-031",
+   "name": "碳所音樂餐廳",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "嘉義市",
+   "district": "",
+   "address": "嘉義市湖子內路328號",
+   "lat": 23.4482069,
+   "lon": 120.4416152,
+   "answers": [
+    "碳所音樂餐廳",
+    "碳所"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，嘉義市",
+    "碳○○○○○",
+    "嘉義市湖子內路328號"
+   ]
+  },
+  {
+   "id": "LH-S-032",
+   "name": "BLACK i 黑眼圈 Live & Lounge",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "嘉義市",
+   "district": "",
+   "address": "嘉義市大同路310號",
+   "lat": 23.4769411,
+   "lon": 120.4256284,
+   "answers": [
+    "blacki黑眼圈live&lounge",
+    "黑眼圈",
+    "blacki",
+    "blacki黑眼圈live&",
+    "live&lounge",
+    "live&"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，嘉義市",
+    "B○○○○ ○ ○○○ ○○○○ ○ ○○○○○○",
+    "嘉義市大同路310號"
+   ]
+  },
+  {
+   "id": "LH-S-033",
+   "name": "2F Music Pub",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市林森路121號2樓",
+   "lat": 22.6733761,
+   "lon": 120.490242,
+   "answers": [
+    "2fmusicpub",
+    "2f",
+    "2fmusic"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，屏東縣屏東市",
+    "2○ ○○○○○ ○○○",
+    "屏東縣屏東市林森路121號"
+   ]
+  },
+  {
+   "id": "LH-S-034",
+   "name": "鈕扣倉庫",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "屏東縣",
+   "district": "恆春鎮",
+   "address": "屏東縣恆春鎮恆西路12號",
+   "lat": 22.0028432,
+   "lon": 120.7417443,
+   "answers": [
+    "鈕扣倉庫",
+    "鈕扣倉庫newcutwarehouse",
+    "newcutwarehouse"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，屏東縣恆春鎮",
+    "鈕○○○",
+    "屏東縣恆春鎮恆西路12號"
+   ]
+  },
+  {
+   "id": "LH-S-035",
+   "name": "阿飛衝浪酒吧",
+   "brand": "",
+   "branch": "",
+   "category": "bar",
+   "category_label": "有固定演出的酒吧或咖啡廳",
+   "city": "屏東縣",
+   "district": "恆春鎮",
+   "address": "屏東縣恆春鎮南灣路272號",
+   "lat": 21.9616804,
+   "lon": 120.7622,
+   "answers": [
+    "阿飛衝浪酒吧",
+    "阿飛衝浪酒吧surfbarb&b",
+    "surfbarb&b",
+    "阿飛衝浪"
+   ],
+   "hints": [
+    "有固定演出的酒吧或咖啡廳，屏東縣恆春鎮",
+    "阿○○○○○",
+    "屏東縣恆春鎮南灣路272號"
+   ]
+  },
+  {
+   "id": "LH-U-101",
+   "name": "高雄展覽館",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "高雄市",
+   "district": "前鎮區",
+   "address": "高雄市前鎮區成功二路39號",
+   "lat": 22.6078119,
+   "lon": 120.2984642,
+   "answers": [
+    "高雄展覽館",
+    "kaohsiungexhibitioncenter",
+    "高雄展覽館南館",
+    "高雄展覽館北館",
+    "展覽館南館",
+    "展覽館北館"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，高雄市前鎮區",
+    "高○○○○",
+    "高雄市前鎮區成功二路39號"
+   ]
+  },
+  {
+   "id": "LH-U-102",
+   "name": "桃園巨蛋",
+   "brand": "",
+   "branch": "",
+   "category": "arena",
+   "category_label": "體育館、巨蛋或展覽館",
+   "city": "桃園市",
+   "district": "桃園區",
+   "address": "桃園市桃園區三民路一段1號",
+   "lat": 24.9951325,
+   "lon": 121.3230549,
+   "answers": [
+    "桃園巨蛋",
+    "桃園巨蛋體育館",
+    "桃園體育館",
+    "桃園市立綜合體育館",
+    "桃園市立體育館",
+    "taoyuanarena",
+    "巨蛋體育館",
+    "立綜合體育館",
+    "立體育館"
+   ],
+   "hints": [
+    "體育館、巨蛋或展覽館，桃園市桃園區",
+    "桃○○○",
+    "桃園市桃園區三民路一段1號"
+   ]
+  }
+ ],
+ "brands": {
+  "legacy": "LegacyMAX"
+ }
+}

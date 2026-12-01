@@ -1,0 +1,118 @@
+﻿id,name,keep,extra_aliases,typeable_existing,notes
+FE-B-001,ULTRA Taiwan 超世代音樂節,Y,超世代音樂節|超世代|超世代音樂祭|Ultra|Ultra Music Festival|Ultra台灣,Ultra Taiwan|Road to Ultra Taiwan|Ultra Music Festival Taiwan,
+FE-B-002,S2O Taiwan 潑水音樂節,Y,S2O|潑水音樂節|潑水音樂祭|S2O潑水音樂節|S2O音樂節|S20,S2O Taiwan|S2O Songkran Music Festival Taiwan|S2O台灣潑水音樂節|S2O Taiwan Mix Edition,未加「潑水節」：那是泰國新年的通稱，WATERBOMB（FE-G-019）也是潑水型音樂節。
+FE-B-003,Creamfields Taiwan 奶油田電音節,Y,Creamfields|奶油田電音節|奶油田音樂節|奶油田電音,Creamfields Taiwan|Porsche presents Creamfields Taiwan|奶油田,
+FE-B-004,樂托邦 Looptopia,N,樂托邦|樂托邦音樂節|樂托邦電音節,Looptopia|LOOPTOPIA,
+FE-B-005,日落春浪電子音樂節,N,日落春浪音樂節|日落春浪電音節|日落春浪電子音樂祭,日落春浪電子音樂節|Spring Wave Sunset|SpringWave Sunset|日落春浪,「春浪」指派給 FE-A-021 春浪音樂節，本列只用完整的「日落春浪」。
+FE-B-006,Organik Festival,Y,Organik Fest|Organic|Organic Festival,Organik Festival|Organik|Smoke Machine Organik Festival,Organic 是 Organik 常見的拼法錯誤，也是一般英文字，請決定是否保留。
+FE-B-007,MONSTER E-TIYALAND 台東電音派對,Y,ETIYALAND|Tiyaland|台東電音|台東電音節,E-TIYALAND|台東電音派對|Monster E-Tiyaland,「台東電音」是地名加類型，名單內只有本列符合，請決定是否保留。
+FE-B-008,醒醒音樂節,Y,醒醒|醒醒音樂祭|Awaken|Awaken Festival,醒醒音樂節|Awaken Music Festival,
+FE-B-009,UNITE with Tomorrowland Taiwan,Y,Tomorrowland|Tomorrowland Taiwan|UNITE|UNITE with Tomorrowland|明日世界|明日世界電音節,UNITE with Tomorrowland Taiwan|UNITE Taiwan|Tomorrowland UNITE Taiwan,Tomorrowland、明日世界是母品牌與它的中文譯名，本列只是 UNITE 轉播場；UNITE 單獨是一般英文字。
+FE-G-029,光球音樂祭,Y,光球|光球音樂節|Glowball Fest,光球音樂祭|GLOWBALL FESTIVAL|GLOWBALL,
+FE-A-023,大武門音樂祭,Y,大武門音樂節|Dawumen|大舞門,大武門音樂祭|Dawumen Music Festival|大武門,大舞門是同音錯字（活動有街舞），把握較低。
+FE-A-024,騷底派對,N,騷底|Southiest,騷底派對|Southiest Party|SOUTHIEST PARTY,
+FE-A-025,太空港音樂藝術嘉年華,Y,太空港嘉年華|太空港音樂節|太空港音樂祭|Spaceport Festival,太空港音樂藝術嘉年華|SPACEPORT|太空港|太空港音樂嘉年華,
+FE-A-015,大港開唱,Y,Megaport|大港音樂祭|大港音樂節,大港開唱|Megaport Festival|Megaport Fest|MEGAPORT Festival|大港,
+FE-A-016,浪人祭,Y,浪人|浪人音樂祭|Vagabond|Vagabond Fest,浪人祭|Vagabond Festival,
+FE-A-017,浮現祭,Y,浮現|浮現音樂祭|Emerge|Emerge Festival,浮現祭|Emerge Fest|EMERGE FEST,
+FE-A-018,台灣祭,Y,墾丁台灣祭|屏東台灣祭|Taiwan Fest,台灣祭|Taiwan Music Festival|Taiwan Festival,去掉「祭」只剩「台灣」，太一般，未加入。
+FE-A-019,貴人散步音樂節,Y,貴人散步|貴人散步音樂祭,貴人散步音樂節|LUCfest|LUCfest貴人散步音樂節,
+FE-G-001,台南五月音樂季,Y,五月音樂季|台南五月音樂祭|July Jam|June Jam,台南五月音樂季|Tainan May Jam|May Jam,「台南 July Jam」「台南 June Jam」中英之間有空白打不出來，另加英文部分。
+FE-G-002,搖旗吶喊音樂節,Y,搖旗吶喊音樂祭,搖旗吶喊音樂節|搖旗吶喊|Cishan Rock,
+FE-G-003,九降風音樂節,Y,九降風|九降風音樂祭|東風音樂節,九降風音樂節|東風音樂祭|新竹九降風音樂節|WIND OF SEPTEMBER,舊名東風音樂祭去掉字尾只剩「東風」，太一般，未加入。
+FE-G-004,甘噪祭,N,甘噪|甘噪音樂祭|Sweet Sound|甘燥祭,甘噪祭|Sweet Sound Festival,甘燥祭是形近同音錯字。
+FE-G-005,內地搖滾,Y,內地搖滾音樂節|內地搖滾祭,內地搖滾|內地搖滾音樂祭|Inland Rock,去掉「搖滾」只剩「內地」，太一般，未加入。
+FE-G-006,臺北音樂不斷電,Y,音樂不斷電|不斷電,臺北音樂不斷電|台北音樂不斷電|北流音樂不斷電|Taipei Music Non-Stop,「不斷電」單獨是一般詞（UPS），請決定是否保留。
+FE-G-007,禾火OUT音樂節,Y,禾火|Chill Out|Chill Out Fest|禾火OUT音樂祭|秋OUT|秋OUT音樂節,禾火OUT音樂節|Chill Out Festival|CHILL OUT FESTIVAL,禾火ＯＵＴ是全形字母，打不出來；半形「禾火OUT」經 norm 後與它相同，若建置時保留全形別名的 norm，玩家打半形即可對上，所以未另加。
+FE-G-008,野人祭,Y,野人|野人音樂祭|Savage|Savage Fest,野人祭|Savage Festival,
+FE-G-009,霓虹綠洲音樂祭,Y,霓虹綠洲|霓虹綠洲音樂節|霓紅綠洲|Neon Oasis|Neon Oasis Festival,霓虹綠洲音樂祭|Neon Oasis Fest.|Neon Oasis Fest,霓紅綠洲是常見錯字（虹寫成紅）。
+FE-G-011,巨獸搖滾音樂祭,Y,巨獸|巨獸搖滾音樂節|搖滾巨獸,巨獸搖滾音樂祭|巨獸音樂祭|BeastieRock|Beastie Rock|巨獸搖滾,
+FE-G-013,赤聲躁動音樂祭,Y,赤聲躁動音樂節|赤聲燥動,赤聲躁動音樂祭|赤聲躁動|CARNIVAL FEVER,赤聲燥動是形近同音錯字。
+FE-G-014,漂遊者森林音樂祭,Y,漂遊者|飄遊者|漂遊者音樂祭|飄遊者森林音樂祭|漂遊者森林音樂節|Roving Nation|漫遊者|漂流者,漂遊者森林音樂祭|Roving Nation Festival|漂流者森林音樂祭|漫遊者森林音樂祭,飄遊者是使用者的範例；漫遊者、漂流者是一般名詞（因來源拼法不一而列入），請決定是否保留。
+FE-G-030,PAWER LOVE MUSIC FESTIVAL 流浪祭,Y,流浪|流浪音樂祭|PAWER LOVE MUSIC FESTIVAL|POWER LOVE,流浪祭|PAWER LOVE,POWER LOVE 是 PAWER 的常見誤拼；「流浪」單獨是一般詞。
+FE-G-034,海湧祭,Y,海湧|海湧音樂祭|基隆海湧祭,海湧祭,
+FE-G-037,發春音樂祭,Y,發春|發春音樂節|元智音樂祭,發春音樂祭,「發春」單獨是俚語；元智音樂祭是用校名稱呼，名單內只有這一個元智活動。
+FE-B-012,阿米斯音樂節,Y,阿米斯|阿米斯音樂祭|Amis|Amis Festival,阿米斯音樂節|Amis Music Festival,Amis、阿米斯也是阿美族的稱呼，請決定是否保留。
+FE-B-013,原住民族國際音樂節 PASIWALI,Y,PASIWALI|PASIWALI Festival|PASIWALI音樂節|原住民族國際音樂節|原民國際音樂節,Taiwan PASIWALI Festival|PASIWALI原民國際音樂節|PASIWALI原住民族國際音樂節,名稱中英之間有空白打不出來。
+FE-B-014,斜坡上的藝術節,Y,斜坡上|斜坡藝術節|斜坡音樂祭|斜坡上的音樂節,斜坡上的藝術節|斜坡上的音樂祭|斜坡上的藝術祭|Slope Art Festival,
+FE-B-015,祭義 Lregiyan Senay 音樂祭,N,祭義|Lregiyan Senay|祭義音樂節,祭義音樂祭|Lregiyan Senay Music Festival,名稱中英之間有空白打不出來。
+FE-B-010,臺中爵士音樂節,Y,臺中爵士|臺中爵士節|臺中爵士音樂祭|Taichung Jazz,臺中爵士音樂節|Taichung Jazz Festival|台中爵士音樂節,「爵士音樂節」「Jazz Festival」同時對應多列，列在報告的歧義區。
+FE-B-011,臺北爵士音樂節,Y,臺北爵士|臺北爵士節|臺北爵士音樂祭|Taipei Jazz,臺北爵士音樂節|Taipei Jazz Festival|台北爵士音樂節,「爵士音樂節」「Jazz Festival」同時對應多列，列在報告的歧義區。
+FE-A-020,簡單生活節,Y,簡單生活|簡單生活音樂節|Simple Urban,簡單生活節|Simple Life Festival|Simple Life|a Simple Day|Simple Life Original,Simple Urban+ 含 + 打不出來，另加 Simple Urban。
+FE-B-017,太魯閣峽谷音樂節,Y,太魯閣音樂節|太魯閣音樂祭|太魯閣峽谷音樂祭,太魯閣峽谷音樂節|太魯閣峽谷藝術音樂季|Taroko Music Festival|Taroko Gorge Music Festival,「太魯閣」「Taroko」單獨是地名，未加入。
+FE-B-018,泡泡音樂節,Y,泡泡|泡泡趴|泡泡音樂祭|泡沫派對,泡泡音樂節|墾丁泡泡趴|Foam Party|Foam Music Festival,「泡泡」「泡沫派對」偏一般詞，請決定是否保留。
+FE-B-019,臺南夏日音樂節-將軍吼,Y,將軍吼音樂節|馬沙溝音樂節|臺南夏日音樂祭,臺南夏日音樂節|將軍吼|台南夏日音樂節|Tainan Summer Music Festival|台南馬沙溝音樂節,名稱含 - 打不出來，要靠別名作答。
+FE-B-020,屏東三大日音樂節,Y,三大日音樂節|屏東三大日|屏東三大日音樂祭,屏東三大日音樂節|Pingtung Spring Music Festival|三大日,
+FE-B-021,花蓮夏戀嘉年華,Y,夏戀|花蓮夏戀|花蓮夏戀花火,花蓮夏戀嘉年華|夏戀嘉年華|Hualien Summer Festival,
+FE-B-022,東浪嘉年華,Y,東浪音樂節|東浪音樂祭|Donglang,東浪嘉年華|東浪|Donglang Carnival,
+FE-B-023,雲西海洋音樂季,Y,雲西海洋|雲西音樂季|雲林海洋音樂季|雲西海洋音樂節|雲林海洋,雲西海洋音樂季|雲林海洋音樂祭|雲西海洋音樂祭|Yunxi Ocean Music Festival,
+FE-B-024,澎湖追風音樂燈光節,Y,澎湖追風|追風音樂節|追風音樂燈光節|Penghu Chasing Wind|澎湖追光|澎湖追光音樂祭,澎湖追風音樂燈光節|澎湖追風音樂節,與 FE-A-014 逐風音樂祭字義相近，玩家可能混用；英文別名超過 40 字打不出來。
+FE-B-025,基隆浪曲嘉年華,Y,浪曲|基隆浪曲|Keelung Lounge,基隆浪曲嘉年華|Keelung Lounge Festival|浪曲嘉年華,
+FE-B-026,金曲國際音樂節,Y,金曲音樂祭|金曲國際音樂祭|金曲國際,金曲國際音樂節|金曲音樂節|金曲音樂週|Golden Melody Festival|GMF,「金曲」單獨多指金曲獎，未加入。
+FE-B-028,苗春祭,Y,苗春|苗春音樂祭|Sprouts Festival,苗春祭|Sprouts Art Festival|苗春祭野生藝術行動,
+FE-B-029,雨山祭,Y,雨山|雨山音樂祭|政大音樂祭,雨山祭|政大音樂節|NCCU Music Festival,
+FE-B-030,卡卡音樂祭,Y,卡卡|KAKA|卡卡音樂節|桃園卡卡音樂節,卡卡音樂祭|KAKA Music Festival|中央大學卡卡音樂祭,「中央大學音樂祭」同時對應 FE-G-036，列在歧義區。
+FE-B-031,灣流音樂祭,Y,灣流|灣流音樂節|台大灣流|Wanliu,灣流音樂祭|Wanliu Music Festival|台大灣流音樂祭,
+FE-B-032,東石海之夏,Y,海之夏,東石海之夏|Dongshi Summer,只想到一個；「東石」單獨是地名，未加入。
+FE-G-015,台秋祭,Y,台秋|台秋音樂祭|TaiChill,台秋祭|TaiChill City Festival|TAICHILL CITY FESTIVAL|台中台秋祭,
+FE-G-017,大彩虹音樂節,N,大彩虹音樂祭|Rainbow Bay,大彩虹音樂節|Rainbow Bay Festival|大彩虹,
+FE-G-022,桃園珍珠海岸國際音樂節,Y,珍珠海岸音樂節|珍珠海岸音樂祭|桃園珍珠海岸音樂節|珍珠海岸國際音樂節|Pearl Coast Music Festival|Taoyuan Pearl Coast,桃園珍珠海岸國際音樂節,英文別名超過 40 字打不出來；「珍珠海岸」單獨是桃園海岸的觀光名稱，未加入，要的話可自行補上。
+FE-G-023,桃園好客海洋音樂季,N,好客海洋|好客音樂季|好客海洋音樂祭,桃園好客海洋音樂季|好客海洋音樂季|2013桃園好客海洋音樂季,
+FE-G-025,澎大海沙灘音樂祭,Y,澎大海音樂祭|澎大海沙灘音樂節|沙灘狂想曲|胖大海|Penghai,澎大海沙灘音樂祭|Penghai Beach Music Festival|澎湖國際沙灘狂想曲|澎大海,胖大海是同音的中藥名，活動名稱本身就是這個諧音。
+FE-G-028,超犀利趴,Y,犀利趴|超犀利派對|Slippa,超犀利趴|Super Slippa|SUPER SLIPPA,
+FE-G-032,好望角音樂節,Y,好望角音樂祭|後龍好望角音樂節|苗栗好望角音樂節|好望角,好望角音樂節|苗栗後龍好望角音樂節,「好望角」單獨是地名，未加入。
+FE-G-033,愛之日常音樂節,Y,愛之日常音樂祭|愛的日常,愛之日常音樂節|愛之日常,愛的日常是「之」寫成「的」的常見說法。
+FE-G-035,空間音樂節,Y,空間音樂祭|北市大空間音樂節|市大空間音樂節,空間音樂節|臺北市立大學空間音樂節,「空間」單獨太一般，未加入。
+FE-G-036,上岸音樂節,Y,上岸,上岸音樂節|上岸音樂祭,「上岸」單獨是一般詞（也指考試上榜）；「中央大學音樂祭」同時對應 FE-B-030，列在歧義區。
+FE-B-033,嘉義市國際管樂節,N,嘉義管樂節|嘉義國際管樂節,嘉義市國際管樂節|Chiayi City International Band Festival|嘉管節|嘉義市管樂節,「管樂節」同時對應 FE-G-021，列在歧義區。
+FE-B-034,桃園合唱藝術節,N,桃園合唱|桃園合唱節|Taoyuan Vocal Festival,桃園合唱藝術節|Vocal Festival In Taoyuan,
+FE-B-035,衛武營國際音樂節,N,衛武營音樂節|衛武營國際音樂祭|Weiwuying Music Festival|衛武營,衛武營國際音樂節|Weiwuying International Music Festival,「衛武營」單獨是場館名，未加入。
+FE-B-036,臺南國際音樂節,N,臺南國際音樂祭,臺南國際音樂節|Tainan International Music Festival,「臺南音樂節」同時對應多列，列在歧義區。
+FE-B-037,台灣國際打擊樂節,N,台灣打擊樂節|國際打擊樂節|Taiwan Percussion Convention,台灣國際打擊樂節|TIPC|台北國際打擊樂節,英文別名超過 40 字打不出來。
+FE-B-038,恆春民謠音樂節,N,恆春民謠|恆春民謠節|恆春民謠音樂祭|半島歌謠|半島世界歌謠祭|半島歌謠祭,恆春民謠音樂節|半島歌謠祭|半島世界歌謠祭|恆春國際民謠音樂節|Hengchun Folk Music Festival,用「恆」的異體字（U+6052）寫的恆春，norm 不會轉成「恆」，未加入，見報告第五節。
+FE-G-020,國際阿卡貝拉音樂藝術節,N,阿卡貝拉音樂節|阿卡貝拉藝術節|國際阿卡貝拉藝術節|Vocal Asia,國際阿卡貝拉音樂藝術節|Vocal Asia Festival|VAF|新竹國際阿卡貝拉藝術節,
+FE-G-021,桃園管樂嘉年華,N,桃園管樂|桃園管樂節|管樂嘉年華,桃園管樂嘉年華|桃園市管樂嘉年華|Taoyuan Wind Band Carnival,「桃園國際管樂節」可能是同一活動但未確認，未加入；「管樂節」列在歧義區。
+FE-G-026,北港國際音樂文化藝術節,N,北港音樂節|北港國際音樂節,北港國際音樂文化藝術節|Beigang International Music Festival|北港愛樂季,
+FE-A-021,春浪音樂節,Y,春浪|春浪音樂祭|Spring Wave Festival,春浪音樂節|Spring Wave Music and Art Festival|Spring Wave|墾丁春浪|春浪山線,「春浪」也是 FE-B-005 日落春浪名稱的一部分，暫時指派給本列。
+FE-A-022,風神祭,Y,風神|風神音樂節|Wind Top,風神祭|風神音樂祭|Wind Top Fest,
+FE-G-016,玖壹壹南北貳路音樂節,Y,南北貳路|南北貳路音樂祭|南北二路|南北二路音樂節|911南北貳路|911音樂節|玖壹壹音樂節,玖壹壹南北貳路音樂節|南北貳路音樂節|玖壹壹南北貳路音樂節2025,南北二路是「貳」寫成「二」的常見寫法；911、玖壹壹是團名。
+FE-G-018,高雄啤酒音樂節,Y,高雄啤酒音樂祭|711啤酒音樂節|711啤酒節|Kaohsiung Beer Rock,高雄啤酒音樂節|7-ELEVEN高雄啤酒音樂節|高雄啤酒節|Kaohsiung Beer Rock Festival,7-11 寫法（含 -）打不出來，改用 711；「啤酒音樂節」同時對應 FE-A-012，列在歧義區。
+FE-G-019,WATERBOMB Kaohsiung 水炸彈音樂節,Y,WATERBOMB|WATERBOMB Kaohsiung|水炸彈|水炸彈音樂節|水炸彈音樂祭,,現有名稱與別名全部打不出來，作答要靠新增別名（去空白或轉半形後的 WATERBOMBKaohsiung水炸彈音樂節、WATERBOMB高雄、2026WATERBOMB高雄 經 norm 可對上）。
+FE-G-024,新月沙灣海洋音樂祭,Y,新月沙灣音樂祭|新月沙灘海洋音樂祭|竹北海洋音樂祭|新月沙灣海洋音樂節|竹北新月沙灣|竹北新月沙灣音樂祭|新月沙灣,新月沙灣海洋音樂祭|竹北新月沙灘海洋音樂嘉年華|新月沙灘白色海洋三部曲|繽紛竹北海洋音樂嘉年華|竹北雙月海洋音樂季,「新月沙灣」單獨是海灘名，未加入。
+FE-G-031,潮派鹿港音樂祭,Y,鹿港音樂祭|潮派鹿港音樂節|潮派音樂祭,潮派鹿港音樂祭|Lukang Music Festival|潮派鹿港,
+FE-G-038,CENTRAL MUSIC & ENTERTAINMENT FESTIVAL in Taipei,Y,CENTRAL|CENTRAL MUSIC|CENTRAL MUSIC FESTIVAL|CENTRAL MUSIC&ENTERTAINMENT FESTIVAL,,名稱含單獨的 &、別名含全形＆，就算這兩個符號能打，英文也超過 40 字。現有名稱與別名全部打不出來，作答要靠新增別名。CENTRAL 單獨是一般英文字，請決定是否保留。
+FE-A-001,野台開唱,Y,野台音樂祭|Formoz Fest,野台開唱|Formoz Festival|Formoz|Wild Stage Rock|野台,
+FE-A-002,春天吶喊,Y,春天吶喊音樂祭|墾丁春吶|Spring Scream Festival,春天吶喊|Spring Scream|春吶,
+FE-A-003,貢寮海洋音樂祭,Y,貢寮|貢寮海洋|海洋祭|貢寮海洋音樂節|Ho-Hai-Yan|河海音樂祭|河海|海祭,貢寮海洋音樂祭|貢寮國際海洋音樂祭|海洋音樂祭|Hohaiyan Rock Festival|Ho-Hai-Yan Rock Festival|Hohaiyan,「貢寮」是地名，依使用者範例加入。
+FE-A-004,火球祭,Y,火球|火球音樂祭|Fireball|Fireball Fest|Fireball Festival,火球祭|FireBall Fest.|FIREBALL Fest.,
+FE-A-005,搖滾台中,Y,搖滾台中音樂節|搖滾台中音樂祭,搖滾台中|搖滾臺中|搖滾台中無限自由音樂節|搖滾台中樂團節|Rock Taichung,「無限自由」同時對應 FE-U-204，列在歧義區。
+FE-A-006,覺醒音樂祭,Y,覺醒|覺醒音樂節,覺醒音樂祭|Wake Up Festival|Wake Up Fest|Wake Up|起來音樂祭|Wake Up Music Festival,「覺醒」與 FE-B-008 醒醒音樂節（英文 Awaken）字義相近。
+FE-A-007,諸羅搖滾音樂祭,Y,諸羅搖滾音樂節|嘉義搖滾音樂祭|搖滾嘉義,諸羅搖滾音樂祭|嘉義市搖滾音樂祭|諸羅搖滾,「諸羅」「諸羅音樂祭」同時對應 FE-U-202 諸羅祭，列在歧義區；嘉義搖滾音樂祭也可能被聯想到 FE-A-006 覺醒音樂祭。
+FE-A-008,蚵寮漁村小搖滾,Y,蚵寮|蚵仔寮小搖滾|蚵寮搖滾|Oyster Rock|蚵仔寮|蚵仔寮音樂祭|蚵寮漁村,蚵寮漁村小搖滾|蚵寮小搖滾|Small Oyster Rock,「蚵寮」是地名，比照「貢寮」加入。
+FE-A-009,桃園鐵玫瑰音樂節,Y,鐵玫瑰|桃園鐵玫瑰|鐵玫瑰音樂祭|Iron Rose,桃園鐵玫瑰音樂節|桃園鐵玫瑰國際音樂節|鐵玫瑰音樂節|Taoyuan Iron Rose Festival,
+FE-A-010,愛嶼搖滾音樂祭,Y,愛嶼|愛嶼搖滾音樂節|愛與搖滾|Love Rock Festival,愛嶼搖滾音樂祭|愛嶼搖滾|LOVE ROCK,愛與搖滾是同音錯字（嶼寫成與）。
+FE-A-011,濱海搖滾音樂祭,Y,濱海搖滾|濱海音樂祭|濱海搖滾音樂節|OurSea|濱海,濱海搖滾音樂祭|濱海祭|OurSea Chill Fest|2024濱海祭,
+FE-A-012,龜山啤酒搖滾音樂節,Y,龜山啤酒|龜山啤酒節|龜山啤酒搖滾,龜山啤酒搖滾音樂節|High龜山啤酒搖滾音樂節|龜山啤酒音樂節,「啤酒音樂節」同時對應 FE-G-018，列在歧義區。
+FE-A-013,打狗祭,Y,打狗音樂祭|打狗音樂節|Takao Rock Festival,打狗祭|Takao Rock|TTXC Takao Rock,「打狗」「Takao」單獨是高雄舊名，未加入。
+FE-A-014,逐風音樂祭,N,逐風|逐風音樂節|新竹逐風音樂祭,逐風音樂祭,未加「追風」：那是 FE-B-024 澎湖追風的名稱。
+FE-G-010,爛泥發芽,Y,爛泥發芽音樂節|Breaking Mud,爛泥發芽|Breaking Mud Fest|爛泥發芽音樂祭|Muddy Sprouts,
+FE-G-012,山海屯音樂節,Y,山海屯音樂祭|山海屯搖滾祭|Heart Town,山海屯音樂節|Heart Town Festival|HEART TOWN FESTIVAL|山海屯,山海屯搖滾祭出自 FE-U-201 的 notes。
+FE-G-027,台灣魂演唱會,N,台灣魂|正義無敵,台灣魂演唱會|正義無敵音樂會|Spirit of Taiwan|SAY YES TO TAIWAN,「台灣魂」單獨是常見詞，請決定是否保留。
+FE-U-001,北醫音樂祭,Y,TMUSIC|TMUSIC FEST|北醫音樂節,北醫音樂祭|TMUSIC FESTIVAL|第一屆北醫音樂祭|臺北醫學大學音樂祭,「北醫」單獨是校名，未加入。
+FE-U-101,破風祭,Y,破風|破風季|破風音樂祭|ProWind|交大破風祭,破風祭|ProWind Festival|Prowind Fest.|交大日破風祭音樂節,破風季是活動網頁網址裡的寫法。
+FE-U-102,湖畔音樂季,Y,湖畔|湖畔音樂節|興大湖畔|Lakeside|Lakeside Fest,湖畔音樂季|湖畔音樂祭|Lakeside Fest.|興大湖畔音樂季|中興大學湖畔音樂季,「湖畔」「Lakeside」偏一般詞，請決定是否保留。
+FE-U-103,桃園本色祭,Y,本色|本色音樂季|本色音樂祭|水某,桃園本色祭|本色祭|水某音樂節,「本色」也是主辦廠牌本色音樂的名稱；「水某」是前身水某音樂節去掉字尾。
+FE-U-104,叭叭嘉年華,Y,叭叭|叭叭音樂節|街聲叭叭|Park Park,叭叭嘉年華|Park Park Carnival|StreetVoice Park Park Carnival|街聲叭叭嘉年華,「叭叭」單獨偏一般詞。
+FE-U-105,喔北搖,Y,喔北搖音樂祭|烏白搖|Oh Shake It|Oh Shake It Music Festival|喔北遙|歐北遙|歐北搖,喔北搖|喔北搖音樂節,英文別名含 ! 打不出來；烏白搖是臺語原詞的漢字寫法。
+FE-U-106,JAM JAM ASIA 亞洲音樂節,Y,JAM JAM|JAM JAM Festival|JAM JAM ASIA Music Festival,JAM JAM ASIA,「亞洲音樂節」太一般，未加入。
+FE-U-107,臺南爵士嘉年華,Y,臺南爵士|臺南爵士節|臺南爵士音樂節|Tainan Jazz,臺南爵士嘉年華|台南爵士嘉年華|Tainan Jazz Festival,
+FE-U-108,龐克折返跑,Y,龐克折返跑音樂節|龐克折返跑音樂祭|Punk Strike|Punk Strike Fest,龐克折返跑|台灣龐克折返跑|台灣龐克折返跑音樂節|Punk Strike Festival|Punk Strike Fes,「折返跑」單獨是一般詞，未加入。
+FE-U-109,自由路上音樂節,Y,自由路上|自由路上音樂祭,自由路上音樂節|自由路上藝術節|自由路上音樂會,
+FE-U-201,搖滾連續祭,Y,搖滾連續|搖滾連續音樂祭|Combo Rock Fest,搖滾連續祭|Combo Rock Festival|Combo Rock,
+FE-U-202,諸羅祭,Y,侏羅祭|嘉大諸羅祭|Jurassic|Jurassic Fest,諸羅祭|Jurassic Festival|嘉義大學諸羅祭,侏羅祭是同音錯字（侏羅紀）；「諸羅」「諸羅音樂祭」同時對應 FE-A-007，列在歧義區。
+FE-U-203,臺南城市音樂節,Y,臺南城市音樂祭|Tainan City Music Festival,臺南城市音樂節|台南城市音樂節,
+FE-U-204,無限自由音樂藝術節,Y,無限自由音樂祭|無限自由藝術節|Unlimited Freedom|無限自由,無限自由音樂藝術節|無限自由音樂節|Unlimited Freedom Festival,「無限自由」同時對應 FE-A-005 的舊名，列在歧義區。
+FE-U-205,屏東海口祭,Y,海口音樂祭|車城海口祭,屏東海口祭|海口祭,「海口」單獨是地名，未加入。
+FE-U-206,洄潮計畫,Y,洄潮|洄潮計劃|回巢計畫|回巢計劃|回潮計畫|東華音樂祭|Palirroia|洄潮音樂祭|洄朝音樂祭,洄潮計畫|洄潮計畫音樂祭|洄潮音樂祭|Palirroia Fest|Palirroia Project,回巢計畫是使用者原本的寫法；洄潮計劃出自售票頁；東華音樂祭出自首屆公告標題。
+FE-U-207,呼聲 VOICES,Y,呼聲|呼聲音樂祭,呼聲音樂節,「VOICES」單獨太一般，未加入。
+FE-U-208,恆春熱,Y,恆春熱音樂節|恆春熱國際音樂祭|SSR|South Sound Rock Festival|恆春祭,恆春熱|SSR恆春熱|SSR恆春熱國際音樂祭|恆春熱音樂祭|South Sound Rock,SSR 單獨偏短，請決定是否保留。
